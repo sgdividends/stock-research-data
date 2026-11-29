@@ -1,7 +1,35 @@
 {
   "ticker": "AMD",
-  "generated_at": "2026-11-29T12:52:08.251039+00:00",
+  "generated_at": "2026-11-29T22:25:20.710138+00:00",
   "items": [
+    {
+      "title": "Microsoft CEO Satya Nadella Says Jensen Huang Is a Unique Talent, but Founders Are \u2018Not Gods\u2019",
+      "summary": "Satya Nadella has a blunt test for any legendary founder, and NVIDIA just took it while Jensen Huang was away. Microsoft also happens to be spreading its chip spending beyond NVIDIA, which makes his praise worth a closer look.",
+      "pub_date": "2026-11-29T16:57:36Z",
+      "source": "24/7 Wall St.",
+      "url": "https://finance.yahoo.com/technology/articles/microsoft-ceo-satya-nadella-says-165736941.html"
+    },
+    {
+      "title": "Not Nvidia. Not AMD. This Is the Artificial Intelligence (AI) Chip Stock I'd Buy Before 2027.",
+      "summary": "This chipmaker is expecting AI revenue to double in both 2027 and 2028.",
+      "pub_date": "2026-11-29T14:32:02Z",
+      "source": "Motley Fool",
+      "url": "https://finance.yahoo.com/technology/ai/articles/not-nvidia-not-amd-artificial-143202483.html"
+    },
+    {
+      "title": "Musk Says Superintelligent AI Erases Software Moats. What That Means for Nvidia\u2019s CUDA Edge.",
+      "summary": "Elon Musk says a smart enough AI wipes out any company's software advantage, and Nvidia's most valuable lock-in sits squarely in the crosshairs. The real danger may arrive in a number Wall Street watches far less than sales.",
+      "pub_date": "2026-11-29T13:46:53Z",
+      "source": "24/7 Wall St.",
+      "url": "https://finance.yahoo.com/technology/ai/articles/musk-says-superintelligent-ai-erases-134653734.html"
+    },
+    {
+      "title": "Democrats target \u2019GRATs\u2019 tax loophole favored by US tech billionaires, FT reports",
+      "summary": "Investing.com - U.S. Democratic Senator Ron Wyden has vowed to close a lucrative estate-tax loophole widely used by technology billionaires as Democrats prepare to take control of Congress in January, the Financial Times reported on Sunday.",
+      "pub_date": "2026-11-29T13:22:19Z",
+      "source": "Investing.com",
+      "url": "https://finance.yahoo.com/economy/policy/articles/democrats-target-grats-tax-loophole-132219624.html"
+    },
     {
       "title": "Musk: Super Intelligent AI \u201cEliminates Any Company\u2019s Software Advantage.\u201d That\u2019s a Warning for Nvidia\u2019s CUDA Moat",
       "summary": "Key TakeawaysElon Musk said super intelligent AI \u201celiminates any company\u2019s software advantage,\u201d after benchmarks showed Amazon\u2019s chips beating NVIDIA\u2019s GPUs on performance per dollar. If AI can move the code that ties buyers to NVIDIA\u2019s CUDA software, AMD\u2019s chips and custom accelerators can compete on price and performance alone.",
@@ -29,34 +57,6 @@
       "pub_date": "2026-11-28T15:20:19Z",
       "source": "TIKR",
       "url": "https://finance.yahoo.com/markets/stocks/articles/bloom-energy-rose-nearly-7-152019322.html"
-    },
-    {
-      "title": "Why Is Advanced Micro Devices (AMD) Powering A New U.S. AI Factory?",
-      "summary": "Advanced Micro Devices (NasdaqGS:AMD) hardware now powers the Lux SI + HPC supercomputer at Oak Ridge National Laboratory. Lux is described as the first dedicated U.S. AI Factory for the Department of Energy's Genesis Mission. The system combines AMD EPYC CPUs, Instinct GPUs, Pensando networking, and ROCm software in a single AI and HPC platform. The Lux SI + HPC deployment for the Genesis Mission gives AMD new visibility in U.S. government scale AI infrastructure, but the wider AMD story...",
-      "pub_date": "2026-11-28T15:11:09Z",
-      "source": "Simply Wall St.",
-      "url": "https://finance.yahoo.com/technology/ai/articles/why-advanced-micro-devices-amd-151109684.html"
-    },
-    {
-      "title": "Intel Is Up 56% in a Year but 59% Off Its June High: Sell, or Load Up?",
-      "summary": "Key TakeawaysIntel stock is up 56% in a year but sits 59% below its June 30 closing high, after a fourth-quarter outlook that came in about $1. 6 billion under consensus.",
-      "pub_date": "2026-11-28T14:34:48Z",
-      "source": "TIKR",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/intel-56-59-off-june-143448665.html"
-    },
-    {
-      "title": "Marvell Stock Heads Into Tuesday\u2019s Earnings on Pace for Its Worst November Since 2000",
-      "summary": "Wall Street keeps raising its estimates while Marvell's shares keep sinking, and Tuesday's earnings report could decide which side is wrong. One piece of guidance may matter more than the quarter itself.",
-      "pub_date": "2026-11-28T13:17:29Z",
-      "source": "24/7 Wall St.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/marvell-stock-heads-tuesday-earnings-131729171.html"
-    },
-    {
-      "title": "\u201cDemand Is Higher Than Supply\u201d: AMD Just Dropped 24% in a Month. Is It Time to Sell, or Load Up?",
-      "summary": "Key TakeawaysAMD stock is down 24% in the month through Nov. 27 as an AI chip selloff hit Nvidia, Intel and Dell even harder, weeks after AMD\u2019s record third quarter.",
-      "pub_date": "2026-11-28T12:50:20Z",
-      "source": "TIKR",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/demand-higher-supply-amd-just-125020546.html"
     }
   ]
 }

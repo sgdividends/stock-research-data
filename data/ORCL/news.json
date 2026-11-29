@@ -1,7 +1,14 @@
 {
   "ticker": "ORCL",
-  "generated_at": "2026-11-29T12:53:12.659154+00:00",
+  "generated_at": "2026-11-29T22:26:18.902299+00:00",
   "items": [
+    {
+      "title": "Microsoft (MSFT) Drawn Into US Air Force Cloud One Breach Questions",
+      "summary": "Microsoft (NasdaqGS:MSFT) is part of the US Air Force's Cloud One platform that hackers recently breached, alongside Amazon, Oracle, and Alphabet infrastructure. The intrusion targeted Cloud One, which hosts sensitive Air Force workloads, raising concerns over security practices across its commercial cloud providers. The US Air Force is assessing the scope of the Cloud One breach to determine which systems and data were accessed. The Cloud One cyber breach involving Microsoft infrastructure...",
+      "pub_date": "2026-11-29T18:06:23Z",
+      "source": "Simply Wall St.",
+      "url": "https://finance.yahoo.com/technology/articles/microsoft-msft-drawn-us-air-180623231.html"
+    },
     {
       "title": "OpenAI May Not Make the \u201cLikely Survivor List,\u201d per Steve Jurvetson. That\u2019s a Big Problem for Oracle",
       "summary": "Key TakeawaysFuture Ventures co-founder Steve Jurvetson named SpaceX, Anthropic and Google as AI\u2019s three long-run winners, leaving out OpenAI. That\u2019s a problem for Oracle, since S&P estimated in July that OpenAI makes up about half of its backlog.",
@@ -50,13 +57,6 @@
       "pub_date": "2026-11-27T23:22:41Z",
       "source": "TIKR",
       "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-hits-lowest-p-e-232241068.html"
-    },
-    {
-      "title": "3 Undervalued Stocks Trading Up To 40% Below Cash Flow Value",
-      "summary": "Oil prices are climbing again as fresh attacks on Saudi refineries revive worries about energy supply. Higher energy costs can pressure profits for many listed companies, which is where cash generation becomes a useful filter. This article looks at US businesses that produce strong cash flows yet trade below an internally assessed fair value. You will see three stocks from this discounted cash flow list that may merit a closer look. The three stocks highlighted below are only a small sample...",
-      "pub_date": "2026-11-27T22:13:48Z",
-      "source": "Simply Wall St.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/3-undervalued-stocks-trading-40-221348295.html"
     }
   ]
 }

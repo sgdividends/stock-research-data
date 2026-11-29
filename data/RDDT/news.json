@@ -1,7 +1,14 @@
 {
   "ticker": "RDDT",
-  "generated_at": "2026-11-29T12:53:21.517844+00:00",
+  "generated_at": "2026-11-29T22:26:24.434325+00:00",
   "items": [
+    {
+      "title": "$40K/mo founder stopped marketing at $100 MRR and spent 6 months fixing churn instead \ud83d\ude2e",
+      "summary": "Meet the guy Filip. He built Bazzly, a tool that promotes your SaaS on Reddit on autopilot. Cold DMs on X plus dogfooding on Reddit got him to $100 MRR in his first month.Then he looked at his numbers.\u201cMy churn was 40% and my trial to paid was 2%.\u201dHe knew he \u201cwould have a really hard time growing with this kind of funnel.\u201d So instead of doing more marketing, he:Talked to users who churnedTalked to users who signed up but didn\u2019t convertUsed those insights to improve his core offerRepositioned with a new offer after six monthsThe result:Churn: 40% \u2192 25%Trial to paid: 2% \u2192 14%Full video: https://www.youtube.com/watch?v=Ce_wXQ1BJjE",
+      "pub_date": "2026-11-29T19:34:49Z",
+      "source": "Starter Story",
+      "url": "https://finance.yahoo.com/video/40k-mo-founder-stopped-marketing-193449021.html"
+    },
     {
       "title": "Reddit Dropped 31% in a Month After Huffman Warned \u201cAI Mode Does Not Drive Traffic.\u201d Time to Load Up?",
       "summary": "Key TakeawaysReddit stock is down 31% in the past month after warning that Alphabet\u2019s Google is sending it fewer visitors. Revenue still grew 53%, and the logged-in and app users who matter most for ads kept growing.",
@@ -50,13 +57,6 @@
       "pub_date": "2026-11-28T11:36:25Z",
       "source": "TIKR",
       "url": "https://finance.yahoo.com/markets/stocks/articles/needham-cut-reddit-target-150-113625516.html"
-    },
-    {
-      "title": "What Will Decide Reddit Stock Over The Next Six Months?",
-      "summary": "Today's big story: Anthropic Broke Its $83 IPO Price. What Did Facebook Do Next.",
-      "pub_date": "2026-11-27T12:05:31Z",
-      "source": "Trefis",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/decide-reddit-stock-over-next-120531109.html"
     }
   ]
 }
