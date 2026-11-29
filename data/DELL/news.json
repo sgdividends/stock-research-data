@@ -1,7 +1,14 @@
 {
   "ticker": "DELL",
-  "generated_at": "2026-11-29T01:00:03.994915+00:00",
+  "generated_at": "2026-11-29T12:52:29.585206+00:00",
   "items": [
+    {
+      "title": "Nvidia faces a troubling new threat in four countries",
+      "summary": "New US export restrictions disrupt AI server shipments, raising questions about Nvidia\u2019s international growth.",
+      "pub_date": "2026-11-29T01:03:00Z",
+      "source": "TheStreet",
+      "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-faces-troubling-threat-four-010300902.html"
+    },
     {
       "title": "Dell Technologies (DELL) Pauses AI Server Shipments To Southeast Asia",
       "summary": "Dell Technologies (NYSE:DELL) has been told by Nvidia to halt shipments of certain AI servers to several Southeast Asian markets under new US export controls. The pause affects Dell and other manufacturing partners supplying Nvidia-based AI systems into countries now covered by tightened US rules. Management is facing potential order disruptions and timing uncertainty for AI infrastructure projects in the impacted Southeast Asian regions. The Nvidia directed halt to Southeast Asia AI server...",
@@ -50,13 +57,6 @@
       "pub_date": "2026-11-27T23:23:55Z",
       "source": "TIKR",
       "url": "https://finance.yahoo.com/technology/articles/plot-twist-nvidia-vera-rubin-232355877.html"
-    },
-    {
-      "title": "How NVIDIA\u2019s new export restrictions could impact neoclouds like CoreWeave, Nebius",
-      "summary": "NVIDIA suppliers have reportedly suspended AI server shipments to Singapore, Malaysia, Thailand, and Indonesia following new US export restrictions targeting Chinese access to advanced computing infrastructure overseas. The measures could\u2026",
-      "pub_date": "2026-11-27T21:03:59Z",
-      "source": "Blockspace",
-      "url": "https://finance.yahoo.com/video/nvidia-export-restrictions-could-impact-210359017.html"
     }
   ]
 }

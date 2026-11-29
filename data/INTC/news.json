@@ -1,7 +1,14 @@
 {
   "ticker": "INTC",
-  "generated_at": "2026-11-29T01:00:33.790961+00:00",
+  "generated_at": "2026-11-29T12:52:52.795380+00:00",
   "items": [
+    {
+      "title": "Taiwan Semiconductor Manufacturing (TSM) Reached Version 0.9 Of Its A14 Process Kit",
+      "summary": "Taiwan Semiconductor Manufacturing (NYSE:TSM) released version 0.9 of its A14 1.4nm-class Process Design Kit for customers. The A14 PDK milestone allows chip designers to start new projects using TSMC's next-generation manufacturing technology ahead of risk production. The update places TSMC in an advanced position as peers like Intel work on comparable leading-edge process technologies. The A14 1.4nm-class PDK progress matters, but investors should weigh it alongside other Taiwan...",
+      "pub_date": "2026-11-29T12:09:19Z",
+      "source": "Simply Wall St.",
+      "url": "https://finance.yahoo.com/technology/articles/taiwan-semiconductor-manufacturing-tsm-reached-120919876.html"
+    },
     {
       "title": "Broadcom vs. Intel: Which Technology Stock Is a Better Buy for 2027?",
       "summary": "Broadcom's networking dominance and Intel's costly foundry pivot pull in opposite directions, and the numbers behind each make the choice sharper than it looks.",
@@ -50,13 +57,6 @@
       "pub_date": "2026-11-27T17:15:07Z",
       "source": "Benzinga",
       "url": "https://finance.yahoo.com/markets/options/articles/tested-more-100-trading-strategies-171507159.html"
-    },
-    {
-      "title": "Skyworks (SWKS) Stock Is Up 6.5% Today Along With Chip Rally",
-      "summary": "On Friday, Nov. 27, Skyworks rose 6.5% as chip stocks rallied, without company-specific news",
-      "pub_date": "2026-11-27T16:45:37Z",
-      "source": "GuruFocus.com",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/skyworks-swks-stock-6-5-164537166.html"
     }
   ]
 }

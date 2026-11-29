@@ -1,7 +1,21 @@
 {
   "ticker": "COIN",
-  "generated_at": "2026-11-29T00:59:57.389276+00:00",
+  "generated_at": "2026-11-29T12:52:25.063166+00:00",
   "items": [
+    {
+      "title": "Coinbase Says Client Assets Are Safe Amid 'Rumors' That AI Cracked Modern Encryption",
+      "summary": "Coinbase said it is developing a custody system that supports quantum-resistant signatures, and has suggested a phased transition to new signatures.",
+      "pub_date": "2026-11-29T10:23:46Z",
+      "source": "Stocktwits",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-says-client-assets-safe-102346289.html"
+    },
+    {
+      "title": "Binance Widens Stock Trading in Push Into Traditional Finance",
+      "summary": "Binance plans to offer trading in Hong Kong-listed equities and exchange-traded funds, deepening its push into traditional finance as the world\u2019s largest cryptocurrency exchange seeks to expand beyond digital assets.",
+      "pub_date": "2026-11-29T04:10:17Z",
+      "source": "Bloomberg",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/binance-widens-stock-trading-push-041017548.html"
+    },
     {
       "title": "Chainlink launches 24/7 pricing feeds for tokenized assets",
       "summary": "Chainlink has launched Chainlink 24/7, a service that keeps price data for tokenized real-world assets flowing on weekends and holidays, when the traditional stock markets tracking those assets are closed. The company announced the service on November 26, 2026, in a post on X, writing: \u201cThe stock market is closed. ...",
@@ -43,20 +57,6 @@
       "pub_date": "2026-11-28T13:27:21Z",
       "source": "24/7 Wall St.",
       "url": "https://finance.yahoo.com/markets/crypto/articles/could-bitcoin-reach-brian-armstrong-132721732.html"
-    },
-    {
-      "title": "DraftKings Sinks 14% in a Month on Predictions Spending, but Its CEO Sees \u201cNo Discernible Impact\u201d on the Sportsbook",
-      "summary": "Key TakeawaysDraftKings stock is down 14% in the past month after it more than doubled its Predictions budget and cut its 2026 adjusted EBITDA guidance. Robinhood and Coinbase are chasing the same traders, but DraftKings\u2019 CEO says the sportsbook hasn\u2019t felt it.",
-      "pub_date": "2026-11-28T10:36:15Z",
-      "source": "TIKR",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/draftkings-sinks-14-month-predictions-103615614.html"
-    },
-    {
-      "title": "Coinbase CEO Brian Armstrong Scales Back Bitcoin Prediction, Still Sees Nearly 7x Upside By 2030",
-      "summary": "Armstrong said the low of this cycle is still approximately four times the low of the last cycle.",
-      "pub_date": "2026-11-28T05:18:47Z",
-      "source": "Stocktwits",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-ceo-brian-armstrong-scales-051847326.html"
     }
   ]
 }
