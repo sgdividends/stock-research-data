@@ -1,6 +1,6 @@
 {
   "ticker": "HPE",
-  "generated_at": "2026-11-28T16:33:51.298193+00:00",
+  "generated_at": "2026-11-29T01:00:29.923335+00:00",
   "items": [
     {
       "title": "Dell Stock Shrugged Off the Nvidia Shipment Pause Reports and Jumped 6.7%",
@@ -8,6 +8,13 @@
       "pub_date": "2026-11-28T14:32:00Z",
       "source": "24/7 Wall St.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/dell-stock-shrugged-off-nvidia-143200803.html"
+    },
+    {
+      "title": "HPE Stock: 105% Earnings Growth and Strong Orders Strengthen the Buy Case",
+      "summary": "Strong order growth, an expanding backlog, and growing profitability should support the share price of HPE stock",
+      "pub_date": "2026-11-28T14:00:03Z",
+      "source": "Barchart",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/hpe-stock-105-earnings-growth-140003151.html"
     },
     {
       "title": "Dell Soars 14% in a Week, Nvidia Up 20%, as Jensen Huang Returns. Dell\u2019s Record Quarter Wasn\u2019t Why",
@@ -50,13 +57,6 @@
       "pub_date": "2026-11-27T06:59:43Z",
       "source": "TIKR",
       "url": "https://finance.yahoo.com/markets/stocks/articles/dell-operating-costs-fell-lowest-065943379.html"
-    },
-    {
-      "title": "DELL's AI Server Sales Surge: Can the Growth Momentum Continue?",
-      "summary": "Dell's AI server revenues surge 291% to $22 billion, with a record $132.3 billion backlog and rising AI demand fueling growth prospects beyond fiscal 2027.",
-      "pub_date": "2026-11-26T16:01:00Z",
-      "source": "Zacks",
-      "url": "https://finance.yahoo.com/technology/ai/articles/dells-ai-server-sales-surge-160100190.html"
     }
   ]
 }

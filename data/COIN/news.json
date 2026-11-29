@@ -1,7 +1,21 @@
 {
   "ticker": "COIN",
-  "generated_at": "2026-11-28T16:33:28.273604+00:00",
+  "generated_at": "2026-11-29T00:59:57.389276+00:00",
   "items": [
+    {
+      "title": "Chainlink launches 24/7 pricing feeds for tokenized assets",
+      "summary": "Chainlink has launched Chainlink 24/7, a service that keeps price data for tokenized real-world assets flowing on weekends and holidays, when the traditional stock markets tracking those assets are closed. The company announced the service on November 26, 2026, in a post on X, writing: \u201cThe stock market is closed. ...",
+      "pub_date": "2026-11-28T23:21:14Z",
+      "source": "Coinspeaker",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/chainlink-launches-24-7-pricing-232114479.html"
+    },
+    {
+      "title": "Coinbase Global (COIN) Is Scanning All Production Code With AI",
+      "summary": "Coinbase Global (NasdaqGS:COIN) is using AI to scan all production code, according to CEO Brian Armstrong in recent comments. Security firm Blockaid announced a partnership with Coinbase to provide real-time blockchain transaction simulation aimed at flagging fraud before execution. The collaboration focuses on screening user transactions for malicious contracts and phishing attempts across supported crypto networks in real time. AI-driven code review and Blockaid's live transaction checks...",
+      "pub_date": "2026-11-28T17:08:25Z",
+      "source": "Simply Wall St.",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-global-coin-scanning-production-170825075.html"
+    },
     {
       "title": "The Tech Market Correction Is Over, According to Morgan Stanley. Here Are 2 Crypto Stocks to Watch in 2027.",
       "summary": "Coinbase and Strategy offer two different ways to invest if crypto stocks recover.",
@@ -43,20 +57,6 @@
       "pub_date": "2026-11-28T05:18:47Z",
       "source": "Stocktwits",
       "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-ceo-brian-armstrong-scales-051847326.html"
-    },
-    {
-      "title": "US Fintech Weekly: Payment Networks Rally Into Black Friday As Wedbush Backs Brokerages",
-      "summary": "Holiday retail momentum lifted payment infrastructure stocks during the Thanksgiving-shortened week of November 23\u201327, 2026.",
-      "pub_date": "2026-11-28T00:01:26Z",
-      "source": "Stocktwits",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/us-fintech-weekly-payment-networks-000126510.html"
-    },
-    {
-      "title": "Anthropic vs. Coinbase: One Stock Is Overhyped, One Is Oversold, Says Top Investor",
-      "summary": "Crypto bulls spent the fall waiting for fresh money to find its way back to them. Some of it may have gone to the year\u2019s most anticipated listing instead. Days before Anthropic (NASDAQ:ANT) made its Nasdaq debut on Nov. 19, an executive at Coinbase (NASDAQ:COIN) called the idea that AI IPOs are drawing risk capital away from bitcoin \u201ca reasonable argument.\u201d Neither stock has had much to cheer about since. Anthropic closed below its $83 IPO price in the two sessions before Thanksgiving, then clim",
-      "pub_date": "2026-11-27T22:12:05Z",
-      "source": "TipRanks",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-vs-coinbase-one-stock-221205035.html"
     }
   ]
 }

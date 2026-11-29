@@ -1,6 +1,6 @@
 {
   "ticker": "SMCI",
-  "generated_at": "2026-11-28T16:34:35.523236+00:00",
+  "generated_at": "2026-11-29T01:01:08.968373+00:00",
   "items": [
     {
       "title": "Dell Stock Shrugged Off the Nvidia Shipment Pause Reports and Jumped 6.7%",
@@ -22,6 +22,13 @@
       "pub_date": "2026-11-28T09:07:55Z",
       "source": "Simply Wall St.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/super-micro-computer-fell-while-090755957.html"
+    },
+    {
+      "title": "How NVIDIA\u2019s new export restrictions could impact neoclouds like CoreWeave, Nebius",
+      "summary": "NVIDIA suppliers have reportedly suspended AI server shipments to Singapore, Malaysia, Thailand, and Indonesia following new US export restrictions targeting Chinese access to advanced computing infrastructure overseas. The measures could\u2026",
+      "pub_date": "2026-11-27T21:03:59Z",
+      "source": "Blockspace",
+      "url": "https://finance.yahoo.com/video/nvidia-export-restrictions-could-impact-210359017.html"
     },
     {
       "title": "Dell Faces AI Server Shipment Halt as Nvidia Tightens Asia Restrictions",
@@ -50,13 +57,6 @@
       "pub_date": "2026-11-27T14:29:41Z",
       "source": "Stocktwits",
       "url": "https://finance.yahoo.com/technology/articles/jensen-huang-said-blackwell-racks-142941391.html"
-    },
-    {
-      "title": "Dell, Super Micro Under Pressure as Nvidia Halts Shipments to 4 Asian Countries",
-      "summary": "Server orders bound for four Southeast Asian countries are reportedly stuck, and a new U.S. export rule has a 90-day clock running. Which AI server maker has the room to wait out the delay, and which one does not?",
-      "pub_date": "2026-11-27T12:22:03Z",
-      "source": "24/7 Wall St.",
-      "url": "https://finance.yahoo.com/technology/articles/dell-super-micro-under-pressure-122203030.html"
     }
   ]
 }

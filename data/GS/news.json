@@ -1,7 +1,14 @@
 {
   "ticker": "GS",
-  "generated_at": "2026-11-28T16:33:47.722151+00:00",
+  "generated_at": "2026-11-29T01:00:26.299715+00:00",
   "items": [
+    {
+      "title": "Goldman Sachs just flagged a worrying divide in the market",
+      "summary": "Hedge funds are making a silent move that regular savers need to see.",
+      "pub_date": "2026-11-29T00:07:00Z",
+      "source": "TheStreet",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-just-flagged-worrying-000700358.html"
+    },
     {
       "title": "Goldman Sachs Expects US Data Centre Expansion to Boost Electricity and Natural Gas Demand Through 2028",
       "summary": "Goldman Sachs expects rapid growth in US data centre capacity to continue through 2028, increasing demand for electricity and natural gas as artificial intelligence investment drives the development of larger and more energy-intensive facilities. The investment bank estimates that an additional 52 gigawatts (GW) of data centre power capacity could become operational in 2028, potentially placing further pressure on US electricity markets.",
@@ -50,13 +57,6 @@
       "pub_date": "2026-11-27T13:54:16Z",
       "source": "Benzinga Prediction Markets",
       "url": "https://finance.yahoo.com/technology/ai/articles/spacex-wants-ai-data-centers-135416449.html"
-    },
-    {
-      "title": "Implied Volatility Surging for Goldman Sachs BDC Stock Options",
-      "summary": "Investors need to pay close attention to GSBD stock based on the movements in the options market lately.",
-      "pub_date": "2026-11-27T12:21:00Z",
-      "source": "Zacks",
-      "url": "https://finance.yahoo.com/markets/options/articles/implied-volatility-surging-goldman-sachs-122100120.html"
     }
   ]
 }
