@@ -1,7 +1,14 @@
 {
   "ticker": "FDS",
-  "generated_at": "2026-11-30T05:43:28.779662+00:00",
+  "generated_at": "2026-11-30T20:43:38.976269+00:00",
   "items": [
+    {
+      "title": "S&P 500 Third-Quarter Earnings Growth Rises to 33%, Oppenheimer Says",
+      "summary": "S&P 500 third-quarter earnings and revenue growth ticked higher over the past week, driven by sharp",
+      "pub_date": "2026-11-30T15:53:05Z",
+      "source": "MT Newswires",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-third-quarter-earnings-155305210.html"
+    },
     {
       "title": "FactSet (FDS) Stock Could Be 27% Undervalued On Excess Returns",
       "summary": "FactSet Research Systems has rewarded shareholders over the past year, yet its longer term record has been much weaker. This raises a sharp question about whether the current US$324.55 share price lines up with the returns the business earns on its capital. For anyone considering the stock today, the key issue is how those underlying economics compare with what the market is now willing to pay. The share price has fallen 26.1% over 5 years, which puts the focus squarely on whether the...",
@@ -50,13 +57,6 @@
       "pub_date": "2026-11-25T12:41:00Z",
       "source": "Zacks",
       "url": "https://finance.yahoo.com/technology/ai/articles/mco-embeds-connected-intelligence-ai-124100043.html"
-    },
-    {
-      "title": "Deere Quarterly Profit Falls as Large Agricultural Equipment Sales Decline",
-      "summary": "Deere recorded lower profit in the latest quarter as sales in its large agricultural equipment business declined amid broader pressures on the U.S. farm economy.",
-      "pub_date": "2026-11-25T12:30:00Z",
-      "source": "The Wall Street Journal",
-      "url": "https://www.wsj.com/business/earnings/deere-quarterly-profit-falls-as-large-agricultural-equipment-sales-decline-b81221d8?siteid=yhoof2&yptr=yahoo"
     }
   ]
 }
