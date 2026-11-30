@@ -1,14 +1,7 @@
 {
   "ticker": "INTC",
-  "generated_at": "2026-11-29T22:26:00.915259+00:00",
+  "generated_at": "2026-11-30T05:43:55.815185+00:00",
   "items": [
-    {
-      "title": "Which strategies performed best and worst in Q3 2026?",
-      "summary": "Investing.com - Hedge funds expanded their technology allocations in the third quarter, yet remain deeply underweight the sector relative to the S&P 500 as top managers split sharply over artificial intelligence and megacap tech names, according to an analysis of Q3 13F filings by Pictet Trading & Sales.",
-      "pub_date": "2026-11-29T21:20:33Z",
-      "source": "Investing.com",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/strategies-performed-best-worst-q3-191141931.html"
-    },
     {
       "title": "Billionaire Steve Cohen\u2019s Point72 Grew Its Microsoft Stake From 31,522 Shares to 2.06 Million",
       "summary": "Point72 piled into Microsoft last quarter, yet the move barely registers inside its enormous portfolio. What does a multi-manager giant know about sizing a big AI bet, and what can everyday retirement investors borrow from it?",
@@ -57,6 +50,13 @@
       "pub_date": "2026-11-28T14:34:48Z",
       "source": "TIKR",
       "url": "https://finance.yahoo.com/markets/stocks/articles/intel-56-59-off-june-143448665.html"
+    },
+    {
+      "title": "Intel (INTC) Expands Foundry Deal With A Major Cloud Customer",
+      "summary": "Intel (NasdaqGS: INTC) expanded its alliance with Microsoft, making Azure the first adopter of Intel Foundry advanced packaging technology. The agreement includes the use of Intel EMIB packaging and custom Intel Xeon chips tailored for Microsoft Azure cloud and AI workloads. The multi-year arrangement creates added visibility for Intel Foundry as a supplier for next generation cloud and AI infrastructure. Intel's deeper Azure partnership around EMIB and custom Xeon should not be the only...",
+      "pub_date": "2026-11-28T13:08:53Z",
+      "source": "Simply Wall St.",
+      "url": "https://finance.yahoo.com/technology/articles/intel-intc-expands-foundry-deal-130853190.html"
     }
   ]
 }
