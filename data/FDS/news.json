@@ -1,7 +1,21 @@
 {
   "ticker": "FDS",
-  "generated_at": "2026-11-30T20:43:38.976269+00:00",
+  "generated_at": "2026-12-01T13:41:46.411055+00:00",
   "items": [
+    {
+      "title": "The Bond Market Is Flashing a New Warning on AI",
+      "summary": "Seemingly calm credit markets are concealing underlying troubles.",
+      "pub_date": "2026-12-01T10:30:00Z",
+      "source": "The Wall Street Journal",
+      "url": "https://www.wsj.com/finance/investing/the-bond-market-is-flashing-a-new-warning-on-ai-dc4572d0?siteid=yhoof2&yptr=yahoo"
+    },
+    {
+      "title": "ETF League Tables: Goldman Gains",
+      "summary": "<p>Table below reflects daily flows on November 27, 2026 and asset totals as of that date.</p>",
+      "pub_date": "2026-11-30T23:25:37Z",
+      "source": "etf.com",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/etf-league-tables-goldman-gains-232537096.html"
+    },
     {
       "title": "S&P 500 Third-Quarter Earnings Growth Rises to 33%, Oppenheimer Says",
       "summary": "S&P 500 third-quarter earnings and revenue growth ticked higher over the past week, driven by sharp",
@@ -43,20 +57,6 @@
       "pub_date": "2026-11-25T16:14:42Z",
       "source": "MT Newswires",
       "url": "https://finance.yahoo.com/markets/stocks/articles/ambarella-facing-broader-memory-squeeze-161442572.html"
-    },
-    {
-      "title": "Deere Fiscal Fourth-Quarter Earnings Unexpectedly Decline; Issues Weak Full-Year Profit Outlook",
-      "summary": "Deere's (DE) fiscal fourth-quarter earnings unexpectedly declined year over year, while the agricult",
-      "pub_date": "2026-11-25T14:31:35Z",
-      "source": "MT Newswires",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/deere-fiscal-fourth-quarter-earnings-143135097.html"
-    },
-    {
-      "title": "MCO Embeds Connected Intelligence in AI Platforms to Support Growth",
-      "summary": "Moody's integrates proprietary intelligence into AI platforms via zero-copy data sharing & MCP connectors, aiming to expand analytics engagement & monetization.",
-      "pub_date": "2026-11-25T12:41:00Z",
-      "source": "Zacks",
-      "url": "https://finance.yahoo.com/technology/ai/articles/mco-embeds-connected-intelligence-ai-124100043.html"
     }
   ]
 }

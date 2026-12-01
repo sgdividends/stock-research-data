@@ -1,7 +1,21 @@
 {
   "ticker": "CSCO",
-  "generated_at": "2026-11-30T20:43:31.812369+00:00",
+  "generated_at": "2026-12-01T13:41:35.474328+00:00",
   "items": [
+    {
+      "title": "Cisco launches Splunk SecOps security operations solution on AWS",
+      "summary": "The security solution aims to support threat detection, investigation and response within AWS environments.",
+      "pub_date": "2026-12-01T11:12:19Z",
+      "source": "Verdict",
+      "url": "https://finance.yahoo.com/news/cisco-launches-splunk-secops-security-111219304.html"
+    },
+    {
+      "title": "What Could Cisco (CSCO) Gain From Its New AI Security Push?",
+      "summary": "Cisco Systems (NasdaqGS: CSCO) launched Splunk SecOps on Amazon Web Services as an AI-enabled security operations platform. The new software-as-a-service product combines Splunk security tools with AWS infrastructure to automate incident response and threat detection. Cisco and AWS are targeting cloud-focused enterprises that want unified visibility across security workflows hosted on Amazon's public cloud. The arrival of Splunk SecOps on AWS is a fresh factor to weigh alongside the rest of...",
+      "pub_date": "2026-12-01T03:11:02Z",
+      "source": "Simply Wall St.",
+      "url": "https://finance.yahoo.com/technology/ai/articles/could-cisco-csco-gain-ai-031102676.html"
+    },
     {
       "title": "Wall Street\u2019s AI Borrowing Binge Looks Like the Telecom Boom. Here\u2019s How That One Ended.",
       "summary": "AI borrowing has jumped fivefold since 2023, and the last time companies took on debt this fast to build ahead of demand, the lenders collected first. Which of today's spenders look most like the telecom casualties, and which have the cash to survive?",
@@ -43,20 +57,6 @@
       "pub_date": "2026-11-30T13:10:04Z",
       "source": "Stocktwits",
       "url": "https://finance.yahoo.com/markets/stocks/articles/tom-lee-says-2027-best-131004533.html"
-    },
-    {
-      "title": "Is Cisco Systems Stock Outperforming the S&P 500?",
-      "summary": "While Cisco Systems has outpaced the S&P 500 Index over the past year, analysts are cautiously optimistic about the stock\u2019s prospects.",
-      "pub_date": "2026-11-30T12:51:51Z",
-      "source": "Barchart",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/cisco-systems-stock-outperforming-p-125151924.html"
-    },
-    {
-      "title": "Nvidia And AI Infrastructure Stocks Worth Watching For Data Center Demand",
-      "summary": "Artificial intelligence infrastructure is back in the spotlight after Nvidia reinstated Jensen Huang as CEO, paired with a sharply higher long-term revenue outlook and huge FY 2027 numbers that have refocused attention on the plumbing behind AI. Investors who ignore the hardware and data center layer risk missing where a lot of value could concentrate. This article spotlights three stocks exposed to that same news story. The three stocks below are just a sample of the idea, and the full...",
-      "pub_date": "2026-11-28T06:10:03Z",
-      "source": "Simply Wall St.",
-      "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-ai-infrastructure-stocks-worth-061003955.html"
     }
   ]
 }

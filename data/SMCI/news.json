@@ -1,7 +1,42 @@
 {
   "ticker": "SMCI",
-  "generated_at": "2026-11-30T20:43:54.288125+00:00",
+  "generated_at": "2026-12-01T13:42:33.128134+00:00",
   "items": [
+    {
+      "title": "Which stocks carry the highest fair value upside into year end?",
+      "summary": "Investing.com -- Among U.S.-listed companies above $10B in market cap, the screen returned 164 matches with fair value upside above 20%. The top names are below. Values are screener snapshots and may lag live prices.",
+      "pub_date": "2026-12-01T12:44:17Z",
+      "source": "Investing.com",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/stocks-carry-highest-fair-value-124417377.html"
+    },
+    {
+      "title": "Supermicro Begins High-Volume Production and Delivery of Expanded AI Data Centre Infrastructure Portfolio",
+      "summary": "Super Micro Computer, Inc. (NASDAQ:SMCI) has announced the high-volume production and delivery of its expanded Data Center Building Block Solutions (DCBBS) portfolio, integrating validated hardware, its SuperCloud software suite and enhanced Proactive Services.",
+      "pub_date": "2026-12-01T11:11:40Z",
+      "source": "InvestorsHub",
+      "url": "https://finance.yahoo.com/technology/ai/articles/supermicro-begins-high-volume-production-111140187.html"
+    },
+    {
+      "title": "Scott Galloway: Nvidia\u2019s Board \u201cMay Go Down as the Second Worst Board in History.\u201d Here\u2019s What It Missed",
+      "summary": "Key TakeawaysScott Galloway says Nvidia\u2019s board failed to ask hard questions about Singapore, where its subsidiary booked $104 billion in 2025. Huang faces Congress this week as Nvidia halts server shipments to four Southeast Asian countries.",
+      "pub_date": "2026-12-01T06:41:23Z",
+      "source": "TIKR",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/scott-galloway-nvidia-board-may-064123108.html"
+    },
+    {
+      "title": "Trump Rules Out Blackwell Chips for China Days Before Huang Testifies. Here\u2019s What Nvidia Still Has at Stake",
+      "summary": "Key TakeawaysTrump said China shouldn\u2019t have Nvidia\u2019s Blackwell chips, days before Jensen Huang faces Congress. Nvidia\u2019s outlook already excludes China data-center sales.",
+      "pub_date": "2026-12-01T04:52:09Z",
+      "source": "TIKR",
+      "url": "https://finance.yahoo.com/technology/articles/trump-rules-blackwell-chips-china-045209105.html"
+    },
+    {
+      "title": "Nvidia Tightens Export Controls a Day Before Huang Faces Lawmakers Who Are \u201cTogether Livid\u201d About It",
+      "summary": "Key TakeawaysNvidia expanded its export-control compliance programs on Monday, days after it reportedly told Dell and Supermicro to stop shipping servers to four Southeast Asian countries. Nvidia is now enforcing the new Commerce Department rule itself, so the $44 billion to $62 billion Jefferies sees at risk next year looks gone for good.",
+      "pub_date": "2026-11-30T23:15:02Z",
+      "source": "TIKR",
+      "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-tightens-export-controls-day-231502984.html"
+    },
     {
       "title": "What Would Make Super Micro Stock A Buy Now?",
       "summary": "Today's big story: Will The Nasdaq Jump Before Dec 31.",
@@ -22,41 +57,6 @@
       "pub_date": "2026-11-29T18:07:22Z",
       "source": "Simply Wall St.",
       "url": "https://finance.yahoo.com/economy/policy/articles/tariffs-could-hit-arista-hpe-180722405.html"
-    },
-    {
-      "title": "Nvidia faces a troubling new threat in four countries",
-      "summary": "New US export restrictions disrupt AI server shipments, raising questions about Nvidia\u2019s international growth.",
-      "pub_date": "2026-11-29T01:03:00Z",
-      "source": "TheStreet",
-      "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-faces-troubling-threat-four-010300902.html"
-    },
-    {
-      "title": "Dell Stock Shrugged Off the Nvidia Shipment Pause Reports and Jumped 6.7%",
-      "summary": "Nvidia reportedly told Dell to hold shipments to four Asian countries, yet investors piled in anyway. One price level on Monday will reveal whether the market sees a brief hiccup or a lasting break in the AI buildout.",
-      "pub_date": "2026-11-28T14:32:00Z",
-      "source": "24/7 Wall St.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/dell-stock-shrugged-off-nvidia-143200803.html"
-    },
-    {
-      "title": "Dan Ives Calls Nvidia\u2019s China and Asia Exposure a \u201cContainable 15% to 20%\u201d of Revenue. Huang Faces Congress Next Week",
-      "summary": "Key TakeawaysDan Ives called China and the Southeast Asia loophole a \u201ccontainable\u201d 15% to 20% of Nvidia\u2019s revenue. Even after losing a fifth of its earnings, Nvidia would trade at about 13x, against a five-year average of 35x.",
-      "pub_date": "2026-11-28T11:46:08Z",
-      "source": "TIKR",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/dan-ives-calls-nvidia-china-114608796.html"
-    },
-    {
-      "title": "Super Micro Computer Fell While Profit Rose",
-      "summary": "If you bought into Super Micro Computer as AI enthusiasm surged and analysts talked up its Data Center Building Block Solutions, you probably expected a smoother ride. Holding Super Micro Computer over the past year would have meant a 29.8% loss, including dividends. If you had committed fresh capital back on 27 November 2025, how far did that thesis really account for customer concentration, export-control risk, and the gap between forecast demand and actual deployment timing? Super Micro...",
-      "pub_date": "2026-11-28T09:07:55Z",
-      "source": "Simply Wall St.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/super-micro-computer-fell-while-090755957.html"
-    },
-    {
-      "title": "How NVIDIA\u2019s new export restrictions could impact neoclouds like CoreWeave, Nebius",
-      "summary": "NVIDIA suppliers have reportedly suspended AI server shipments to Singapore, Malaysia, Thailand, and Indonesia following new US export restrictions targeting Chinese access to advanced computing infrastructure overseas. The measures could\u2026",
-      "pub_date": "2026-11-27T21:03:59Z",
-      "source": "Blockspace",
-      "url": "https://finance.yahoo.com/video/nvidia-export-restrictions-could-impact-210359017.html"
     }
   ]
 }
