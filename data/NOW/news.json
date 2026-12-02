@@ -1,13 +1,55 @@
 {
   "ticker": "NOW",
-  "generated_at": "2026-12-01T13:42:17.636196+00:00",
+  "generated_at": "2026-12-02T13:28:19.931709+00:00",
   "items": [
     {
-      "title": "Bernstein Initiates Palantir Stock At Buy. AI Platform To Fuel Enterprise Growth.",
+      "title": "ServiceNow expands AWS partnership for AI agent governance",
+      "summary": "The integration is part of an expanded partnership between ServiceNow and AWS, linking the Super Intelligence Control Tower with Amazon Bedrock AgentCore.",
+      "pub_date": "2026-12-02T12:34:56Z",
+      "source": "Verdict",
+      "url": "https://finance.yahoo.com/news/servicenow-expands-aws-partnership-ai-123456926.html"
+    },
+    {
+      "title": "Okta\u2019s 139% Stock Surge Left Zero Room for Less Than Outstanding Results",
+      "summary": "Okta reported fiscal third-quarter earnings after Tuesday\u2019s stock market close.",
+      "pub_date": "2026-12-01T21:51:00Z",
+      "source": "Barrons.com",
+      "url": "https://www.barrons.com/articles/okta-earnings-stock-price-fbecfb27?siteid=yhoof2&yptr=yahoo"
+    },
+    {
+      "title": "ServiceNow, Amazon Expand AI Agent Monitoring Partnership",
+      "summary": "The expanded integration aims to help enterprises monitor and manage AI agents across multiple platforms.",
+      "pub_date": "2026-12-01T18:37:12Z",
+      "source": "GuruFocus.com",
+      "url": "https://finance.yahoo.com/technology/ai/articles/servicenow-amazon-expand-ai-agent-183712772.html"
+    },
+    {
+      "title": "ServiceNow (NOW) Integrates Pay Transparency Compliance Into HR Workflows",
+      "summary": "ServiceNow (NYSE: NOW) has partnered with workplace equity platform Syndio to embed pay transparency compliance tools into ServiceNow HR workflows. The integration is designed for multinational employers that need to align with emerging pay transparency rules across Europe and the US. The new tools automate parts of pay data analysis and documentation that large employers must produce for regulators and internal oversight. The ServiceNow and Syndio pay transparency integration arrives in a...",
+      "pub_date": "2026-12-01T18:07:24Z",
+      "source": "Simply Wall St.",
+      "url": "https://finance.yahoo.com/technology/articles/servicenow-now-integrates-pay-transparency-180724212.html"
+    },
+    {
+      "title": "63% Upside for Palantir? Bernstein Thinks So, and Here\u2019s How",
+      "summary": "Key TakeawaysBernstein initiated coverage of Palantir with an Outperform rating and a $274 price target, 63% above the current price. Bernstein\u2019s case is that Palantir becomes the AI decision-making platform for some of the world\u2019s largest companies, and it models 54% revenue growth and a 69% free cash flow margin a year out.",
+      "pub_date": "2026-12-01T17:07:02Z",
+      "source": "TIKR",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/63-upside-palantir-bernstein-thinks-170702488.html"
+    },
+    {
+      "title": "Palantir Wins Buy Ratings From Bernstein, Stifel On AI Enterprise Outlook",
       "summary": "Bernstein Research initiated coverage of Palantir stock with a buy rating on a rosy outlook for AI-driven enterprise growth over 10 years.",
-      "pub_date": "2026-12-01T13:20:43Z",
+      "pub_date": "2026-12-01T16:10:52Z",
       "source": "Investor's Business Daily",
       "url": "https://www.investors.com/news/technology/bernstein-initiates-palantir-stock-buy-artificial-intelligence-platform-enterprise-growth/?src=A00220&yptr=yahoo"
+    },
+    {
+      "title": "Datadog vs. ServiceNow: Which Technology Stock Is a Better Buy for 2027?",
+      "summary": "Datadog's cloud-native platform is growing fast, but ServiceNow carries the cheaper valuation, and the 2027 call hinges on which one fits your portfolio.",
+      "pub_date": "2026-12-01T14:40:02Z",
+      "source": "Motley Fool",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/datadog-vs-servicenow-technology-stock-144002930.html"
     },
     {
       "title": "Citi Cut Its Salesforce Target to $198 Ahead of Earnings. What to Expect",
@@ -15,48 +57,6 @@
       "pub_date": "2026-12-01T13:04:07Z",
       "source": "24/7 Wall St.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/citi-cut-salesforce-target-198-130407767.html"
-    },
-    {
-      "title": "Benioff Counts 30.95 Million Agentforce Conversations and Actions Before Salesforce Reports. Now Comes the ARR Test",
-      "summary": "Key TakeawaysMarc Benioff\u2019s Cyber Week tallies show 30. 95 million Agentforce conversations and actions, up from 24.",
-      "pub_date": "2026-12-01T12:35:26Z",
-      "source": "TIKR",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/benioff-counts-30-95-million-123526552.html"
-    },
-    {
-      "title": "Anthropic Will \u201cReplace as Many Third-Party Dependencies as We Can.\u201d That\u2019s a Big Problem for Salesforce and ServiceNow",
-      "summary": "Key TakeawaysAnthropic CEO Dario Amodei wrote on Monday that the company is working to replace as many third-party dependencies as it can with software it builds itself. He framed it as a security step, giving any large software buyer a ready case for fewer outside vendors.",
-      "pub_date": "2026-12-01T02:46:38Z",
-      "source": "TIKR",
-      "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-replace-many-third-party-024638401.html"
-    },
-    {
-      "title": "3 US Stocks Built To Handle Higher Rates Better Than Most",
-      "summary": "Fed policy is back in the driver\u2019s seat, and rate decisions are now reshaping which U.S. stocks feel pressure and which ones quietly gain an edge. Higher for longer borrowing costs, recession risk and the chance of a sharp policy pivot create a rare crossroads for investors who care about resilience as much as returns. This article unpacks three U.S. rate sensitive and defensive stocks exposed to this story and explains why each may warrant closer attention. The three U.S. stocks highlighted...",
-      "pub_date": "2026-11-30T23:19:04Z",
-      "source": "Simply Wall St.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/3-us-stocks-built-handle-231904162.html"
-    },
-    {
-      "title": "How a Single Line in an Anthropic Blog Post Sparked a 12% Rally\u2014and a Software Downturn",
-      "summary": "Dario Amodei said Anthropic is using Claude to replace some third-party software as part of a security push. That has implications for software vendors.",
-      "pub_date": "2026-11-30T20:35:00Z",
-      "source": "Barrons.com",
-      "url": "https://www.barrons.com/articles/anthropic-claude-in-house-software-stocks-c41a215a?siteid=yhoof2&yptr=yahoo"
-    },
-    {
-      "title": "FRSH Eyes Enterprise Expansion Through AI & Multi-Product Adoption",
-      "summary": "Freshworks is accelerating enterprise expansion through AI innovation, strategic acquisitions and rising multi-product adoption in a competitive SaaS market.",
-      "pub_date": "2026-11-30T11:20:00Z",
-      "source": "Zacks",
-      "url": "https://finance.yahoo.com/technology/ai/articles/frsh-eyes-enterprise-expansion-ai-112000410.html"
-    },
-    {
-      "title": "Has Buying The Dip In ServiceNow Stock Paid Off?",
-      "summary": "For questions about this article or underlying research, email help@trefis.com.",
-      "pub_date": "2026-11-30T11:04:00Z",
-      "source": "Trefis",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/buying-dip-servicenow-stock-paid-110400912.html"
     }
   ]
 }

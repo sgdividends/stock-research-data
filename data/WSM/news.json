@@ -1,7 +1,14 @@
 {
   "ticker": "WSM",
-  "generated_at": "2026-12-01T13:42:51.730138+00:00",
+  "generated_at": "2026-12-02T13:28:44.714868+00:00",
   "items": [
+    {
+      "title": "Williams-Sonoma reports port congestion in the US, higher transport costs",
+      "summary": "The retailer has increased its expedited shipping for customers due to delays from rail and port congestion, leading to elevated fuel expenses.",
+      "pub_date": "2026-12-01T15:41:59Z",
+      "source": "Supply Chain Dive",
+      "url": "https://finance.yahoo.com/economy/policy/articles/williams-sonoma-reports-port-congestion-154159036.html"
+    },
     {
       "title": "LOVE or WSM: Which Is the Better Value Stock Right Now?",
       "summary": "LOVE vs. WSM: Which Stock Is the Better Value Option?",
@@ -50,13 +57,6 @@
       "pub_date": "2026-11-24T20:53:00Z",
       "source": "Zacks",
       "url": "https://finance.yahoo.com/markets/stocks/articles/top-analyst-reports-apple-philip-205300421.html"
-    },
-    {
-      "title": "Williams-Sonoma seeks efficiencies, personalization through AI",
-      "summary": "The company\u2019s in-house tech stack is helping it weather economic headwinds this year ahead of holiday shopping, its CEO Laura Alber said.",
-      "pub_date": "2026-11-23T21:13:44Z",
-      "source": "CIO Dive",
-      "url": "https://finance.yahoo.com/technology/ai/articles/williams-sonoma-seeks-efficiencies-personalization-211344371.html"
     }
   ]
 }

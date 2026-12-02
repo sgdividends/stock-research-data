@@ -1,13 +1,48 @@
 {
   "ticker": "IBM",
-  "generated_at": "2026-12-01T13:41:55.972821+00:00",
+  "generated_at": "2026-12-02T13:28:03.801679+00:00",
   "items": [
+    {
+      "title": "Learn Why The Bull Case For IBM Stock Could Change Following Lightwell Marketplace Expansion",
+      "summary": "International Business Machines and Red Hat have expanded enterprise access to the Lightwell Network through both Microsoft Marketplace and AWS Marketplace, giving customers additional routes to procure remediated open source packages with security metadata integrated into existing development workflows. The broadened Lightwell distribution, alongside IBM\u2019s role in quantum computing projects and privacy focused AI deployments, points to a business increasingly embedded in clients\u2019 core...",
+      "pub_date": "2026-12-01T19:09:06Z",
+      "source": "Simply Wall St.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/learn-why-bull-case-ibm-190906795.html"
+    },
+    {
+      "title": "Are You Overpaying For Palantir Stock Versus Its Rivals?",
+      "summary": "Palantir Technologies is the most expensive stock in a group of five large technology companies, and also the fastest-growing. At Monday's close of about $168, you are paying roughly 110 times its past year's profit. That profit got a lift from income outside the business, because Palantir's net income of about $3.7 billion was above its operating profit of about $3.3 billion. The question for your money is what that premium actually buys.",
+      "pub_date": "2026-12-01T17:24:39Z",
+      "source": "Trefis",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/overpaying-palantir-stock-versus-rivals-172439713.html"
+    },
+    {
+      "title": "Banks should prepare now for quantum future: BMO exec",
+      "summary": "\u201cI think people are choosing to ignore quantum because that hardware moment has not arrived yet, and that\u2019s a mistake,\u201d said BMO\u2019s chief AI and quantum officer.",
+      "pub_date": "2026-12-01T15:12:50Z",
+      "source": "Banking Dive",
+      "url": "https://finance.yahoo.com/technology/ai/articles/banks-prepare-now-quantum-future-151250820.html"
+    },
+    {
+      "title": "Anthropic Says Unreleased Claude Models Found a Theoretical Attack on Post-Quantum Encryption",
+      "summary": "Anthropic's stock jumped 15.86% before four lattice cryptography papers went public, and the company credits an unnamed internal Claude model with the math. Cryptographers have a blunt message for anyone worried, but it carries a catch.",
+      "pub_date": "2026-12-01T13:53:25Z",
+      "source": "24/7 Wall St.",
+      "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-says-unreleased-claude-models-135325484.html"
+    },
     {
       "title": "AI may have found a crack in quantum-proof encryption",
       "summary": "A rumor that an AI lab had broken RSA spread over Thanksgiving week, but the reported result targets something else: the lattice math behind post-quantum encryption. Host Ejaaz Ahamadeen breaks down how encryption works, why quantum computers threaten it, why our security was only ever tested by humans, and three bets on what happens next.",
       "pub_date": "2026-12-01T12:00:00Z",
       "source": "Yahoo Finance Video",
       "url": "https://finance.yahoo.com/video/ai-may-found-crack-quantum-120000638.html"
+    },
+    {
+      "title": "Is International Business Machines Stock Underperforming the Nasdaq?",
+      "summary": "Despite underperforming the broader Nasdaq Composite over the past year, International Business Machines continues to garner a moderately optimistic outlook from Wall Street analysts.",
+      "pub_date": "2026-12-01T09:41:27Z",
+      "source": "Barchart",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/international-business-machines-stock-underperforming-094127602.html"
     },
     {
       "title": "Here's What Would Make Me Sour on IBM Stock",
@@ -22,41 +57,6 @@
       "pub_date": "2026-11-30T17:16:43Z",
       "source": "Simply Wall St.",
       "url": "https://finance.yahoo.com/technology/ai/articles/international-business-machines-ibm-deepens-171643195.html"
-    },
-    {
-      "title": "Should You Pick Palantir Stock Over Its Competitors?",
-      "summary": "Today's big story: Will The Nasdaq Jump Before Dec 31.",
-      "pub_date": "2026-11-30T15:25:45Z",
-      "source": "Trefis",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/pick-palantir-stock-over-competitors-152545851.html"
-    },
-    {
-      "title": "Quantum Computing Has a Manufacturing Problem. Inside Washington\u2019s Push to Fix It.",
-      "summary": "Leaders from Infleqtion and IQM say moving from research prototypes to commercial scale is the quantum computing industry\u2019s toughest test yet.",
-      "pub_date": "2026-11-30T15:11:00Z",
-      "source": "Barrons.com",
-      "url": "https://www.barrons.com/articles/quantum-computing-manufacturing-44cd36ef?siteid=yhoof2&yptr=yahoo"
-    },
-    {
-      "title": "Ken Fisher and 5 Other Big Funds Bought IBM Last Quarter, While 10 Sold. Who\u2019s Right?",
-      "summary": "Key TakeawaysOf 460 big funds that have filed 13Fs for the quarter ended Sept. 30, 6 bought IBM, Ken Fisher\u2019s Fisher Investments among them, and 10 sold.",
-      "pub_date": "2026-11-30T14:50:37Z",
-      "source": "TIKR",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/ken-fisher-5-other-big-145037470.html"
-    },
-    {
-      "title": "Everpure Gains From Enterprise Modernization: More Upside Ahead?",
-      "summary": "P is gaining from enterprise modernization as AI-driven storage demand, cloud adoption and energy-efficient infrastructure fuel its growth prospects.",
-      "pub_date": "2026-11-30T14:27:00Z",
-      "source": "Zacks",
-      "url": "https://finance.yahoo.com/technology/articles/everpure-gains-enterprise-modernization-more-142700822.html"
-    },
-    {
-      "title": "Here is What to Know Beyond Why International Business Machines Corporation (IBM) is a Trending Stock",
-      "summary": "IBM (IBM) has been one of the stocks most watched by Zacks.com users lately. So, it is worth exploring what lies ahead for the stock.",
-      "pub_date": "2026-11-30T13:00:06Z",
-      "source": "Zacks",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/know-beyond-why-international-business-130006510.html"
     }
   ]
 }

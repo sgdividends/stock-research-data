@@ -1,7 +1,28 @@
 {
   "ticker": "CBRE",
-  "generated_at": "2026-12-01T13:41:29.345988+00:00",
+  "generated_at": "2026-12-02T13:27:26.991378+00:00",
   "items": [
+    {
+      "title": "Harbor District office, industrial buildings sold for $11.25 million",
+      "summary": "The 92,781-square-foot office and industrial portfolio, located at 1930-2020 S. Fourth St., was sold to an affiliate of Prism Real Estate Services.",
+      "pub_date": "2026-12-02T11:04:50Z",
+      "source": "Milwaukee Journal Sentinel",
+      "url": "https://finance.yahoo.com/real-estate/articles/harbor-district-office-industrial-buildings-110450986.html"
+    },
+    {
+      "title": "Cabot Buys 1.7M SF South Dallas Industrial Portfolio",
+      "summary": "Cabot Properties acquired a fully leased, 1.7 million SF South Dallas industrial portfolio comprising three buildings completed in 2023.",
+      "pub_date": "2026-12-01T16:25:51Z",
+      "source": "CRE Daily",
+      "url": "https://finance.yahoo.com/real-estate/articles/cabot-buys-1-7m-sf-162551156.html"
+    },
+    {
+      "title": "Trophy Office Thrives While Commodity Space Lags, Op-Ed Says",
+      "summary": "CenterSquare's Patrick Wilson says trophy office space is tightening while commodity buildings struggle, citing Colliers and CBRE data.",
+      "pub_date": "2026-12-01T16:16:58Z",
+      "source": "CRE Daily",
+      "url": "https://finance.yahoo.com/real-estate/articles/trophy-office-thrives-while-commodity-161658050.html"
+    },
     {
       "title": "ValueAct Capital Sold Out of Roblox and CBRE and Opened a $182 Million Agilent Stake",
       "summary": "ValueAct dumped two household names and bet on a lab-equipment maker that already rallied hard. The filing stays silent on why, so the real clues sit in earnings reports, tariff refunds, and one margin test that could decide everything.",
@@ -10,18 +31,18 @@
       "url": "https://finance.yahoo.com/markets/stocks/articles/valueact-capital-sold-roblox-cbre-185654212.html"
     },
     {
-      "title": "Opendoor (OPEN) Stock Is Up 11.8% Today: Real Estate Stocks Rally",
-      "summary": "Opendoor shares rose 11.8% on Wednesday, Nov. 25, as real estate stocks rallied, with no company-specific news.",
-      "pub_date": "2026-11-25T20:00:19Z",
-      "source": "GuruFocus.com",
-      "url": "https://finance.yahoo.com/real-estate/articles/opendoor-open-stock-11-8-200019940.html"
-    },
-    {
       "title": "Hotel101 Global (HBNB) Stock Is Up 13.7% Today Without Company News",
       "summary": "On Wednesday, Nov. 25, the shares rose 13.7% without company-specific news",
       "pub_date": "2026-11-25T20:00:19Z",
       "source": "GuruFocus.com",
       "url": "https://finance.yahoo.com/markets/stocks/articles/hotel101-global-hbnb-stock-13-200019494.html"
+    },
+    {
+      "title": "Opendoor (OPEN) Stock Is Up 11.8% Today: Real Estate Stocks Rally",
+      "summary": "Opendoor shares rose 11.8% on Wednesday, Nov. 25, as real estate stocks rallied, with no company-specific news.",
+      "pub_date": "2026-11-25T20:00:19Z",
+      "source": "GuruFocus.com",
+      "url": "https://finance.yahoo.com/real-estate/articles/opendoor-open-stock-11-8-200019940.html"
     },
     {
       "title": "U.S. Apartment Buyers Want 8% Off Deals They Already Signed. Most Sellers Are Saying No",
@@ -36,27 +57,6 @@
       "pub_date": "2026-11-24T20:45:33Z",
       "source": "GuruFocus.com",
       "url": "https://finance.yahoo.com/markets/stocks/articles/costar-csgp-stock-7-8-204533055.html"
-    },
-    {
-      "title": "Corporate real estate leaders expect shakeup due to AI, economy: reports",
-      "summary": "One change already happening is an increase in outsourcing of real estate management services that were previously done by internal teams, according to CBRE.",
-      "pub_date": "2026-11-24T16:26:32Z",
-      "source": "Facilities Dive",
-      "url": "https://finance.yahoo.com/real-estate/articles/corporate-real-estate-leaders-expect-162632074.html"
-    },
-    {
-      "title": "CBRE Group Eyes Mid-Double-Digit Growth as Data Center and Infrastructure Demand Builds",
-      "summary": "CBRE Group (NYSE:CBRE) expects to grow in the \u201cmid-double digits\u201d next year and finish the current year strongly, Chairman, CEO and President Bob Sulentic said at JPMorgan\u2019s Ultimate Services Investor Conference. Sulentic said the company\u2019s outlook remains largely consistent with what it articulate",
-      "pub_date": "2026-11-24T08:12:15Z",
-      "source": "MarketBeat",
-      "url": "https://finance.yahoo.com/real-estate/articles/cbre-group-eyes-mid-double-081215598.html"
-    },
-    {
-      "title": "Jim Cramer Saw Two Ways Quanta Could Profit From AI. Its Latest Outlook Shows Why",
-      "summary": "We just published Jim Cramer\u2019s AI Hyperscale List: 10 Core Infrastructure Stocks for 2027, and Quanta Services, Inc. (NYSE:PWR) ranked 7th on this list. When a cloud company orders thousands of AI servers, the date it can put them to work often depends on when the local utility can deliver power. Contractors prepare the site [\u2026]",
-      "pub_date": "2026-11-19T11:02:55Z",
-      "source": "Insider Monkey",
-      "url": "https://finance.yahoo.com/technology/ai/articles/jim-cramer-saw-two-ways-110255367.html"
     }
   ]
 }
