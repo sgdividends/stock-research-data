@@ -1,8 +1,8 @@
 {
   "ticker": "CINF",
-  "price": 181.19,
-  "beta": 0.528,
-  "market_cap": 27814535168,
+  "price": 188.03,
+  "beta": 0.484,
+  "market_cap": 28864544768,
   "ocf_ttm": 3508000000.0,
   "capex_ttm": 19000000.0,
   "da_ttm": 152000000.0,
@@ -12,5 +12,5 @@
   "shares": 153510324,
   "rev_cagr": 0.2439,
   "latest_rev_yoy": -0.182,
-  "last_updated": "2026-11-01 -- auto-refreshed via GitHub Actions (refresh_fundamentals.py); sbc_est needs manual patch from the 10-K before use in enhanced_iv.py"
+  "last_updated": "2026-12-02 -- auto-refreshed via GitHub Actions (refresh_fundamentals.py); sbc_est needs manual patch from the 10-K before use in enhanced_iv.py"
 }

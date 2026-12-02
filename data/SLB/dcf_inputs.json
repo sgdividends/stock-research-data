@@ -1,8 +1,8 @@
 {
   "ticker": "SLB",
-  "price": 53.74,
-  "beta": 0.839,
-  "market_cap": 79321833472,
+  "price": 49.58,
+  "beta": 0.792,
+  "market_cap": 73181552640,
   "ocf_ttm": 6361000000.0,
   "capex_ttm": 2095000000.0,
   "da_ttm": 2293000000.0,
@@ -12,5 +12,5 @@
   "shares": 1476029613,
   "rev_cagr": 0.0833,
   "latest_rev_yoy": 0.058,
-  "last_updated": "2026-11-01 -- auto-refreshed via GitHub Actions (refresh_fundamentals.py); sbc_est needs manual patch from the 10-K before use in enhanced_iv.py"
+  "last_updated": "2026-12-02 -- auto-refreshed via GitHub Actions (refresh_fundamentals.py); sbc_est needs manual patch from the 10-K before use in enhanced_iv.py"
 }

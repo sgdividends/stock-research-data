@@ -1,16 +1,16 @@
 {
   "ticker": "ROP",
-  "price": 466.6,
-  "beta": 0.751,
-  "market_cap": 46147145728,
-  "ocf_ttm": 2669100000.0,
-  "capex_ttm": 108100000.0,
-  "da_ttm": 922400000.0,
+  "price": 482.82,
+  "beta": 0.662,
+  "market_cap": 47816769536,
+  "ocf_ttm": 2620200000.0,
+  "capex_ttm": 106500000.0,
+  "da_ttm": 927000000.0,
   "sbc_est": null,
   "cash": 311000000,
   "debt": 9719700480,
-  "shares": 98900874,
+  "shares": 99036429,
   "rev_cagr": 0.1373,
   "latest_rev_yoy": 0.076,
-  "last_updated": "2026-11-01 -- auto-refreshed via GitHub Actions (refresh_fundamentals.py); sbc_est needs manual patch from the 10-K before use in enhanced_iv.py"
+  "last_updated": "2026-12-02 -- auto-refreshed via GitHub Actions (refresh_fundamentals.py); sbc_est needs manual patch from the 10-K before use in enhanced_iv.py"
 }

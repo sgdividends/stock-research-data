@@ -1,16 +1,16 @@
 {
   "ticker": "MDT",
-  "price": 82.01,
-  "beta": 0.583,
-  "market_cap": 104976506880,
-  "ocf_ttm": 7330000000.0,
-  "capex_ttm": 1904000000.0,
-  "da_ttm": 2958000000.0,
+  "price": 93.11,
+  "beta": 0.568,
+  "market_cap": 119100530688,
+  "ocf_ttm": 8035000000.0,
+  "capex_ttm": 1903000000.0,
+  "da_ttm": 2939000000.0,
   "sbc_est": null,
-  "cash": 9219999744,
-  "debt": 29148999680,
-  "shares": 1280045190,
+  "cash": 8819000320,
+  "debt": 28152999936,
+  "shares": 1279137890,
   "rev_cagr": 0.0521,
-  "latest_rev_yoy": 0.099,
-  "last_updated": "2026-07-24 -- auto-refreshed via GitHub Actions (refresh_fundamentals.py); sbc_est needs manual patch from the 10-K before use in enhanced_iv.py"
+  "latest_rev_yoy": 0.045,
+  "last_updated": "2026-12-02 -- auto-refreshed via GitHub Actions (refresh_fundamentals.py); sbc_est needs manual patch from the 10-K before use in enhanced_iv.py"
 }

@@ -1,8 +1,8 @@
 {
   "ticker": "VLO",
-  "price": 399.66,
-  "beta": 0.592,
-  "market_cap": 111458942976,
+  "price": 351.43,
+  "beta": 0.552,
+  "market_cap": 98008350720,
   "ocf_ttm": 15959000000.0,
   "capex_ttm": 881000000.0,
   "da_ttm": 3078000000.0,
@@ -12,5 +12,5 @@
   "shares": 278884400,
   "rev_cagr": -0.114,
   "latest_rev_yoy": 0.465,
-  "last_updated": "2026-11-01 -- auto-refreshed via GitHub Actions (refresh_fundamentals.py); sbc_est needs manual patch from the 10-K before use in enhanced_iv.py"
+  "last_updated": "2026-12-02 -- auto-refreshed via GitHub Actions (refresh_fundamentals.py); sbc_est needs manual patch from the 10-K before use in enhanced_iv.py"
 }

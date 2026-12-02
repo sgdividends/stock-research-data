@@ -1,8 +1,8 @@
 {
   "ticker": "WM",
-  "price": 233.45,
-  "beta": 0.43,
-  "market_cap": 92827869184,
+  "price": 242.16,
+  "beta": 0.386,
+  "market_cap": 96291274752,
   "ocf_ttm": 6565000000.0,
   "capex_ttm": 2825000000.0,
   "da_ttm": 2037000000.0,
@@ -12,5 +12,5 @@
   "shares": 397634916,
   "rev_cagr": 0.0856,
   "latest_rev_yoy": 0.063,
-  "last_updated": "2026-11-01 -- auto-refreshed via GitHub Actions (refresh_fundamentals.py); sbc_est needs manual patch from the 10-K before use in enhanced_iv.py"
+  "last_updated": "2026-12-02 -- auto-refreshed via GitHub Actions (refresh_fundamentals.py); sbc_est needs manual patch from the 10-K before use in enhanced_iv.py"
 }

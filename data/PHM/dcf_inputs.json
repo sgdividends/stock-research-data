@@ -1,16 +1,16 @@
 {
   "ticker": "PHM",
-  "price": 124.74,
-  "beta": 1.164,
-  "market_cap": 23761266688,
+  "price": 127.15,
+  "beta": 1.179,
+  "market_cap": 23406630912,
   "ocf_ttm": 1408093000.0,
   "capex_ttm": 109536000.0,
   "da_ttm": 113584000.0,
   "sbc_est": null,
   "cash": 1370588032,
   "debt": 2414220032,
-  "shares": 190486353,
+  "shares": 184086754,
   "rev_cagr": 0.0266,
   "latest_rev_yoy": -0.098,
-  "last_updated": "2026-11-01 -- auto-refreshed via GitHub Actions (refresh_fundamentals.py); sbc_est needs manual patch from the 10-K before use in enhanced_iv.py"
+  "last_updated": "2026-12-02 -- auto-refreshed via GitHub Actions (refresh_fundamentals.py); sbc_est needs manual patch from the 10-K before use in enhanced_iv.py"
 }

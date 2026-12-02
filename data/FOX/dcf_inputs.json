@@ -1,16 +1,16 @@
 {
   "ticker": "FOX",
-  "price": 49.18,
-  "beta": 0.55,
-  "market_cap": 20650713088,
-  "ocf_ttm": 2616000000.0,
-  "capex_ttm": 480000000.0,
-  "da_ttm": 401000000.0,
+  "price": 61.02,
+  "beta": 0.623,
+  "market_cap": 25738321920,
+  "ocf_ttm": 2716000000.0,
+  "capex_ttm": 511000000.0,
+  "da_ttm": 430000000.0,
   "sbc_est": null,
-  "cash": 3600999936,
-  "debt": 7574000128,
-  "shares": 419900652,
-  "rev_cagr": 0.0527,
-  "latest_rev_yoy": -0.086,
-  "last_updated": "2026-07-24 -- auto-refreshed via GitHub Actions (refresh_fundamentals.py); sbc_est needs manual patch from the 10-K before use in enhanced_iv.py"
+  "cash": 4536000000,
+  "debt": 7578999808,
+  "shares": 421801414,
+  "rev_cagr": 0.0472,
+  "latest_rev_yoy": 0.223,
+  "last_updated": "2026-12-02 -- auto-refreshed via GitHub Actions (refresh_fundamentals.py); sbc_est needs manual patch from the 10-K before use in enhanced_iv.py"
 }

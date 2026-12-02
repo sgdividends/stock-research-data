@@ -1,16 +1,16 @@
 {
   "ticker": "TSLA",
-  "price": 399.81,
-  "beta": 1.916,
-  "market_cap": 1580341002240,
+  "price": 424.46,
+  "beta": 1.743,
+  "market_cap": 1677787660288,
   "ocf_ttm": 18710000000.0,
   "capex_ttm": 15414000000.0,
   "da_ttm": 6704000000.0,
   "sbc_est": null,
   "cash": 45447000064,
   "debt": 16444999680,
-  "shares": 3952730153,
+  "shares": 3952757946,
   "rev_cagr": 0.0519,
   "latest_rev_yoy": -0.002,
-  "last_updated": "2026-11-01 -- auto-refreshed via GitHub Actions (refresh_fundamentals.py); sbc_est needs manual patch from the 10-K before use in enhanced_iv.py"
+  "last_updated": "2026-12-02 -- auto-refreshed via GitHub Actions (refresh_fundamentals.py); sbc_est needs manual patch from the 10-K before use in enhanced_iv.py"
 }

@@ -1,16 +1,16 @@
 {
   "ticker": "SYY",
-  "price": 82.9,
-  "beta": 0.64,
-  "market_cap": 40779665408,
-  "ocf_ttm": 2638000000.0,
-  "capex_ttm": 700000000.0,
-  "da_ttm": 1129000000.0,
+  "price": 80.69,
+  "beta": 0.647,
+  "market_cap": 39721328640,
+  "ocf_ttm": 2830000000.0,
+  "capex_ttm": 637000000.0,
+  "da_ttm": 1162000000.0,
   "sbc_est": null,
-  "cash": 1787000064,
-  "debt": 15052000256,
-  "shares": 491913960,
+  "cash": 3171000064,
+  "debt": 15463999488,
+  "shares": 492270756,
   "rev_cagr": 0.0347,
-  "latest_rev_yoy": 0.047,
-  "last_updated": "2026-11-01 -- auto-refreshed via GitHub Actions (refresh_fundamentals.py); sbc_est needs manual patch from the 10-K before use in enhanced_iv.py"
+  "latest_rev_yoy": 0.028,
+  "last_updated": "2026-12-02 -- auto-refreshed via GitHub Actions (refresh_fundamentals.py); sbc_est needs manual patch from the 10-K before use in enhanced_iv.py"
 }

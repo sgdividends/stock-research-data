@@ -1,16 +1,16 @@
 {
   "ticker": "NKE",
-  "price": 40.99,
-  "beta": 1.128,
-  "market_cap": 60808617984,
-  "ocf_ttm": 2868000000.0,
-  "capex_ttm": 684000000.0,
-  "da_ttm": 797000000.0,
+  "price": 35.36,
+  "beta": 1.031,
+  "market_cap": 52520521728,
+  "ocf_ttm": 2781000000.0,
+  "capex_ttm": 676000000.0,
+  "da_ttm": 801000000.0,
   "sbc_est": null,
-  "cash": 9027000320,
-  "debt": 11043000320,
-  "shares": 1483498703,
+  "cash": 8368000000,
+  "debt": 11125000192,
+  "shares": 1485308829,
   "rev_cagr": -0.0324,
-  "latest_rev_yoy": -0.011,
-  "last_updated": "2026-07-24 -- auto-refreshed via GitHub Actions (refresh_fundamentals.py); sbc_est needs manual patch from the 10-K before use in enhanced_iv.py"
+  "latest_rev_yoy": -0.043,
+  "last_updated": "2026-12-02 -- auto-refreshed via GitHub Actions (refresh_fundamentals.py); sbc_est needs manual patch from the 10-K before use in enhanced_iv.py"
 }

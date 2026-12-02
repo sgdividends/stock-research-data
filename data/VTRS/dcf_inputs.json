@@ -1,16 +1,16 @@
 {
   "ticker": "VTRS",
-  "price": 19.035,
-  "beta": 0.858,
-  "market_cap": 21863426048,
-  "ocf_ttm": 2330800000.0,
-  "capex_ttm": 518600000.0,
-  "da_ttm": 2803700000.0,
+  "price": 19.43,
+  "beta": 0.871,
+  "market_cap": 22275616768,
+  "ocf_ttm": 2485300000.0,
+  "capex_ttm": 507500000.0,
+  "da_ttm": 2812400000.0,
   "sbc_est": null,
-  "cash": 1510499968,
-  "debt": 13623700480,
-  "shares": 1148590864,
+  "cash": 2006300032,
+  "debt": 13579299840,
+  "shares": 1146454729,
   "rev_cagr": -0.042,
-  "latest_rev_yoy": 0.049,
-  "last_updated": "2026-11-01 -- auto-refreshed via GitHub Actions (refresh_fundamentals.py); sbc_est needs manual patch from the 10-K before use in enhanced_iv.py"
+  "latest_rev_yoy": -0.003,
+  "last_updated": "2026-12-02 -- auto-refreshed via GitHub Actions (refresh_fundamentals.py); sbc_est needs manual patch from the 10-K before use in enhanced_iv.py"
 }

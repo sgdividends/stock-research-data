@@ -1,16 +1,16 @@
 {
   "ticker": "LYV",
-  "price": 176.06,
-  "beta": 1.107,
-  "market_cap": 40971415552,
-  "ocf_ttm": 2412900000.0,
-  "capex_ttm": 1207724000.0,
-  "da_ttm": 658713000.0,
+  "price": 189.09,
+  "beta": 1.157,
+  "market_cap": 44567859200,
+  "ocf_ttm": 2046690000.0,
+  "capex_ttm": 1209122000.0,
+  "da_ttm": 705862000.0,
   "sbc_est": null,
-  "cash": 9077847040,
-  "debt": 10583402496,
-  "shares": 232712799,
+  "cash": 8257467904,
+  "debt": 11905175552,
+  "shares": 235696543,
   "rev_cagr": 0.1474,
-  "latest_rev_yoy": 0.122,
-  "last_updated": "2026-07-24 -- auto-refreshed via GitHub Actions (refresh_fundamentals.py); sbc_est needs manual patch from the 10-K before use in enhanced_iv.py"
+  "latest_rev_yoy": 0.189,
+  "last_updated": "2026-12-02 -- auto-refreshed via GitHub Actions (refresh_fundamentals.py); sbc_est needs manual patch from the 10-K before use in enhanced_iv.py"
 }

@@ -1,16 +1,16 @@
 {
   "ticker": "EXE",
-  "price": 91.73,
-  "beta": 0.326,
-  "market_cap": 21944463360,
-  "ocf_ttm": 5881000000.0,
-  "capex_ttm": 3079000000.0,
-  "da_ttm": 2980000000.0,
+  "price": 87.78,
+  "beta": 0.37,
+  "market_cap": 20273434624,
+  "ocf_ttm": 5631000000.0,
+  "capex_ttm": 3174000000.0,
+  "da_ttm": 2942000000.0,
   "sbc_est": null,
-  "cash": 2220000000,
-  "debt": 5058999808,
-  "shares": 239228849,
+  "cash": 118000000,
+  "debt": 4670000128,
+  "shares": 230957348,
   "rev_cagr": 0.0213,
-  "latest_rev_yoy": 0.41,
-  "last_updated": "2026-07-24 -- auto-refreshed via GitHub Actions (refresh_fundamentals.py); sbc_est needs manual patch from the 10-K before use in enhanced_iv.py"
+  "latest_rev_yoy": 0.116,
+  "last_updated": "2026-12-02 -- auto-refreshed via GitHub Actions (refresh_fundamentals.py); sbc_est needs manual patch from the 10-K before use in enhanced_iv.py"
 }

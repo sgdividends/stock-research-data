@@ -1,16 +1,17 @@
 {
   "ticker": "PPL",
-  "price": 35.65,
-  "beta": 0.577,
-  "market_cap": 26828224512,
-  "ocf_ttm": 2654000000.0,
-  "capex_ttm": 4646000000.0,
-  "da_ttm": 1499000000.0,
+  "price": 35.2,
+  "beta": 0.56,
+  "market_cap": 26496724992,
+  "ocf_ttm": 2604000000.0,
+  "capex_ttm": 4692000000.0,
+  "da_ttm": 1540000000.0,
   "sbc_est": null,
-  "cash": 332000000,
-  "debt": 20376000512,
-  "shares": 752544841,
+  "cash": 393000000,
+  "debt": 20941000704,
+  "shares": 752747825,
   "rev_cagr": 0.0459,
-  "latest_rev_yoy": 0.042,
-  "last_updated": "2026-11-01 -- auto-refreshed via GitHub Actions (refresh_fundamentals.py); sbc_est needs manual patch from the 10-K before use in enhanced_iv.py"
+  "latest_rev_yoy": 0.115,
+  "last_updated": "2026-12-02 -- auto-refreshed via GitHub Actions (refresh_fundamentals.py); sbc_est needs manual patch from the 10-K before use in enhanced_iv.py"
+}
 }

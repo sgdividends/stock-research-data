@@ -1,16 +1,16 @@
 {
   "ticker": "STE",
-  "price": 227.12,
-  "beta": 0.925,
-  "market_cap": 22144225280,
-  "ocf_ttm": 1288500000.0,
-  "capex_ttm": 362900000.0,
-  "da_ttm": 490900000.0,
+  "price": 255.17,
+  "beta": 0.856,
+  "market_cap": 24778799104,
+  "ocf_ttm": 1289700000.0,
+  "capex_ttm": 352500000.0,
+  "da_ttm": 494800000.0,
   "sbc_est": null,
-  "cash": 482300000,
-  "debt": 2044499968,
-  "shares": 97500110,
+  "cash": 531100000,
+  "debt": 2049600000,
+  "shares": 97107020,
   "rev_cagr": 0.0938,
-  "latest_rev_yoy": 0.073,
-  "last_updated": "2026-11-01 -- auto-refreshed via GitHub Actions (refresh_fundamentals.py); sbc_est needs manual patch from the 10-K before use in enhanced_iv.py"
+  "latest_rev_yoy": 0.088,
+  "last_updated": "2026-12-02 -- auto-refreshed via GitHub Actions (refresh_fundamentals.py); sbc_est needs manual patch from the 10-K before use in enhanced_iv.py"
 }

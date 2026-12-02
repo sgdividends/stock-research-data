@@ -1,16 +1,16 @@
 {
   "ticker": "XOM",
-  "price": 187.25,
-  "beta": 0.209,
-  "market_cap": 763792785408,
-  "ocf_ttm": 59727000000.0,
-  "capex_ttm": 29174000000.0,
-  "da_ttm": 29650000000.0,
+  "price": 162.11,
+  "beta": 0.141,
+  "market_cap": 661282750464,
+  "ocf_ttm": 70589000000.0,
+  "capex_ttm": 27625000000.0,
+  "da_ttm": 29978000000.0,
   "sbc_est": null,
   "cash": 12152999936,
   "debt": 34250000384,
-  "shares": 4079000000,
+  "shares": 4079222444,
   "rev_cagr": -0.0669,
   "latest_rev_yoy": 0.326,
-  "last_updated": "2026-11-01 -- auto-refreshed via GitHub Actions (refresh_fundamentals.py); sbc_est needs manual patch from the 10-K before use in enhanced_iv.py"
+  "last_updated": "2026-12-02 -- auto-refreshed via GitHub Actions (refresh_fundamentals.py); sbc_est needs manual patch from the 10-K before use in enhanced_iv.py"
 }

@@ -1,16 +1,16 @@
 {
   "ticker": "UHS",
-  "price": 176.05,
-  "beta": 1.029,
-  "market_cap": 10375774208,
-  "ocf_ttm": 1800302000.0,
-  "capex_ttm": 989561000.0,
-  "da_ttm": 641158000.0,
+  "price": 176.57,
+  "beta": 1.108,
+  "market_cap": 10179634176,
+  "ocf_ttm": 2056180000.0,
+  "capex_ttm": 962506000.0,
+  "da_ttm": 660943000.0,
   "sbc_est": null,
   "cash": 168748992,
   "debt": 6176318976,
-  "shares": 58936515,
+  "shares": 57652117,
   "rev_cagr": 0.0903,
   "latest_rev_yoy": 0.053,
-  "last_updated": "2026-11-01 -- auto-refreshed via GitHub Actions (refresh_fundamentals.py); sbc_est needs manual patch from the 10-K before use in enhanced_iv.py"
+  "last_updated": "2026-12-02 -- auto-refreshed via GitHub Actions (refresh_fundamentals.py); sbc_est needs manual patch from the 10-K before use in enhanced_iv.py"
 }

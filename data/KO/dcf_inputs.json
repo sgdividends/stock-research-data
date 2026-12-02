@@ -1,16 +1,16 @@
 {
   "ticker": "KO",
-  "price": 81.17,
-  "beta": 0.349,
-  "market_cap": 349232496640,
-  "ocf_ttm": 14631000000.0,
-  "capex_ttm": 2069000000.0,
-  "da_ttm": 1047000000.0,
+  "price": 93.98,
+  "beta": 0.269,
+  "market_cap": 404292796416,
+  "ocf_ttm": 16227000000.0,
+  "capex_ttm": 1945000000.0,
+  "da_ttm": 1019000000.0,
   "sbc_est": null,
-  "cash": 13820000256,
-  "debt": 44646998016,
-  "shares": 4302482418,
+  "cash": 16595000320,
+  "debt": 42477998080,
+  "shares": 4301902335,
   "rev_cagr": 0.0369,
-  "latest_rev_yoy": 0.121,
-  "last_updated": "2026-07-24 -- auto-refreshed via GitHub Actions (refresh_fundamentals.py); sbc_est needs manual patch from the 10-K before use in enhanced_iv.py"
+  "latest_rev_yoy": 0.074,
+  "last_updated": "2026-12-02 -- auto-refreshed via GitHub Actions (refresh_fundamentals.py); sbc_est needs manual patch from the 10-K before use in enhanced_iv.py"
 }
