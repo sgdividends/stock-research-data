@@ -1,7 +1,21 @@
 {
   "ticker": "NXPI",
-  "generated_at": "2026-12-02T13:28:21.759416+00:00",
+  "generated_at": "2026-12-03T17:44:57.880967+00:00",
   "items": [
+    {
+      "title": "Goldman shuffles chip ratings: Micron, MKS up; NXP, Onsemi, Camtek down",
+      "summary": "Investing.com -- Goldman Sachs reshuffled its semiconductor ratings in its 2027 outlook, upgrading Micron Technology, MKS and Texas Instruments while downgrading Seagate Technology, NXP Semiconductors, Onsemi and Camtek.",
+      "pub_date": "2026-12-03T13:59:16Z",
+      "source": "Investing.com",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/goldman-shuffles-chip-ratings-micron-135916467.html"
+    },
+    {
+      "title": "NXP Semiconductors Vs Micron: Which Stock Is The Better Buy?",
+      "summary": "NXP Semiconductors and Micron Technology are both bets that chips stay scarce enough for chipmakers to charge more. On the figures both companies report, Micron leads on almost every count, but that lead rests on a profit margin that was thin two years ago. Choosing between them comes down to how long scarce memory lasts.",
+      "pub_date": "2026-12-03T11:45:12Z",
+      "source": "Trefis",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nxp-semiconductors-vs-micron-stock-114512877.html"
+    },
     {
       "title": "Will AI Accelerator Launch Change NXP Semiconductors' (NXPI) Narrative",
       "summary": "Ezurio previously announced the GW16168, a USA made M.2 AI accelerator using NXP Semiconductors' Ara240 neural processing unit, offered with the GW11062 evaluation kit for on device AI workloads without cloud connectivity. This design win highlights demand for NXP Semiconductors' dedicated AI hardware in edge deployments, where customers want to keep inference local for latency, privacy and bandwidth reasons. Next, the focus shifts to how NXP Semiconductors' Ara240 powered edge AI...",
@@ -43,20 +57,6 @@
       "pub_date": "2026-11-27T17:25:00Z",
       "source": "Trefis",
       "url": "https://finance.yahoo.com/markets/stocks/articles/adi-stock-still-worth-owning-172500661.html"
-    },
-    {
-      "title": "ETFs Are Net Sellers of NXP Semiconductors (NXPI) on Nov. 25",
-      "summary": "ETFs sold $38.1 million of NXP Semiconductors (NXPI) on Nov. 25.",
-      "pub_date": "2026-11-27T11:02:04Z",
-      "source": "GuruFocus.com",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/etfs-net-sellers-nxp-semiconductors-110204408.html"
-    },
-    {
-      "title": "NXP (NXPI) Down 3.5% Since Last Earnings Report: Can It Rebound?",
-      "summary": "NXP (NXPI) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues.",
-      "pub_date": "2026-11-26T15:30:15Z",
-      "source": "Zacks",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/nxp-nxpi-down-3-5-153015864.html"
     }
   ]
 }
