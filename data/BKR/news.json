@@ -1,7 +1,14 @@
 {
   "ticker": "BKR",
-  "generated_at": "2026-12-04T10:04:13.963524+00:00",
+  "generated_at": "2026-12-04T20:13:04.641111+00:00",
   "items": [
+    {
+      "title": "U.S. Oil, Gas Rig Count Still Stuck in the Mud",
+      "summary": "The total number of active drilling rigs for oil and gas in the United States stayed the same for the second week in a row, according to new data that Baker Hughes published Friday.",
+      "pub_date": "2026-12-04T18:32:00Z",
+      "source": "Oilprice.com",
+      "url": "https://finance.yahoo.com/energy/articles/u-oil-gas-rig-count-183200156.html"
+    },
     {
       "title": "Can Venture Global's AI Data Center Strategy Open New Growth Avenues?",
       "summary": "VG is tapping into rising AI data center power demand with integrated infrastructure plans that are likely to diversify revenues and boost long-term earnings.",
@@ -50,13 +57,6 @@
       "pub_date": "2026-11-27T17:15:15Z",
       "source": "GuruFocus.com",
       "url": "https://finance.yahoo.com/markets/stocks/articles/flowco-floc-stock-6-3-171515711.html"
-    },
-    {
-      "title": "C3.ai vs. UiPath: Which Technology Stock Is a Better Buy for 2027?",
-      "summary": "UiPath is profitable and growing at a steady pace, though rivals are crowding into AI agents. C3.ai is rebuilding under its founder, but its sales are shrinking and it still loses money.",
-      "pub_date": "2026-11-27T16:57:26Z",
-      "source": "Motley Fool",
-      "url": "https://finance.yahoo.com/technology/ai/articles/c3-ai-vs-uipath-technology-165726738.html"
     }
   ]
 }

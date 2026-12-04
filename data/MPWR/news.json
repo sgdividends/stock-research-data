@@ -1,7 +1,14 @@
 {
   "ticker": "MPWR",
-  "generated_at": "2026-12-04T10:04:58.674098+00:00",
+  "generated_at": "2026-12-04T20:13:52.807169+00:00",
   "items": [
+    {
+      "title": "Intel Sinks 6% as Report That OpenAI Missed Its Revenue Target Hits AI Chip Stocks",
+      "summary": "Key TakeawaysIntel fell 6% today on a report that OpenAI\u2019s revenue stalled nearly 20% below its internal target, and Astera Labs, Monolithic Power Systems and Lam Research fell with it. Intel\u2019s CFO said this week that doubling its server chip capacity in 2027 still won\u2019t meet demand.",
+      "pub_date": "2026-12-04T14:49:02Z",
+      "source": "TIKR",
+      "url": "https://finance.yahoo.com/technology/ai/articles/intel-sinks-6-report-openai-144902988.html"
+    },
     {
       "title": "ASE Technology Soars 5%, Amkor Up 5% as Chip Stocks Rebound",
       "summary": "Key TakeawaysASE Technology rose 5% today in a broad chip rally, alongside Amkor, NXP and Monolithic Power. ASE had no news of its own: the rally followed Goldman Sachs\u2019s new chip calls and a forecast of a longer memory shortage.",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-02T15:30:15Z",
       "source": "Zacks",
       "url": "https://finance.yahoo.com/markets/stocks/articles/why-semiconductor-corp-down-0-153015454.html"
-    },
-    {
-      "title": "Navitas Soars 28% in a Week With Chip Stocks, but It\u2019s Still Down 76% From Its June High",
-      "summary": "Key TakeawaysNavitas stock gained 28% in the past week as an AI chip rebound also lifted Monolithic Power and onsemi. Beyond a $5 million patent purchase, Navitas had no real news of its own.",
-      "pub_date": "2026-12-02T06:42:33Z",
-      "source": "TIKR",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/navitas-soars-28-week-chip-064233093.html"
     }
   ]
 }

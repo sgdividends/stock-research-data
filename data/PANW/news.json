@@ -1,62 +1,62 @@
 {
   "ticker": "PANW",
-  "generated_at": "2026-12-04T10:05:05.699734+00:00",
+  "generated_at": "2026-12-04T20:13:58.778760+00:00",
   "items": [
     {
-      "title": "Dow Jones Futures Fall, Techs Tumble On OpenAI News; Anthropic, Palo Alto Lead New Buys",
-      "summary": "Tech futures tumble as OpenAI news hits AI stocks after Anthropic and cybersecurity stocks soared. The jobs report looms.",
-      "pub_date": "2026-12-04T09:50:04Z",
+      "title": "Cybersecurity stocks are cashing in on a Y2K-style scramble to fix Washington's quantum problem: Chart of the Day",
+      "summary": "The Y2K computer fix cost $100 billion. Cyber stocks just added more than that in a day.",
+      "pub_date": "2026-12-04T11:00:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/article/cybersecurity-stocks-are-cashing-in-on-a-y2k-style-scramble-to-fix-washingtons-quantum-problem-chart-of-the-day-110000188.html"
+    },
+    {
+      "title": "CrowdStrike, Palo Alto Networks to benefit from cybersecurity capacity crunch, says Wedbush",
+      "summary": "Wedbush expects a surge in artificial intelligence-powered cyberattacks to accelerate demand for automated security products, identifying CrowdStrike Holdings Inc (NASDAQ:CRWD) and Palo Alto Networks Inc (NASDAQ:PANW, XETRA:5AP) as potential long-term winners. Analyst Steven Wahrhaftig said...",
+      "pub_date": "2026-12-04T19:25:00Z",
+      "source": "Proactive",
+      "url": "https://finance.yahoo.com/technology/articles/crowdstrike-palo-alto-networks-benefit-192500245.html"
+    },
+    {
+      "title": "Palo Alto Networks Stocks Rise as Encryption Warning Keeps Security in Focus",
+      "summary": "Palo Alto held its gains after the NSA urged encryption upgrades against AI-era threats, while peer SentinelOne beat expectations.",
+      "pub_date": "2026-12-04T18:58:09Z",
+      "source": "GuruFocus.com",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/palo-alto-networks-stocks-rise-185809934.html"
+    },
+    {
+      "title": "This Cybersecurity Stock With A Difference Tests Entry As Earnings Surge Amid New AI Fears",
+      "summary": "Cybersecurity stocks are back in vogue. This particular play is flirting with an entry after surging amid growing AI fears.",
+      "pub_date": "2026-12-04T18:26:46Z",
       "source": "Investor's Business Daily",
-      "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nvidia-ceo-jensen-huang-crowdstrike-palo-alto-anthropic-jobs-report/?src=A00220&yptr=yahoo"
+      "url": "https://www.investors.com/stock-lists/stock-spotlight/cybersecurity-stock-cloudflare-net-tests-entry-ai-fears-earnings-surge/?src=A00220&yptr=yahoo"
     },
     {
-      "title": "NSA and Big Tech sound alarm over AI threat to encryption",
-      "summary": "WASHINGTON, Dec 3 (Reuters) - A coalition of US tech companies made an extraordinary late-night call for organizations to urgently adopt an advanced form of encryption \"as soon as possible,\" with one executive warning, \"Do not ignore this.\" OpenAI, Anthropic, Apple, Alphabet's Google, Oracle and Cloudflare said in near-identical messages on Wednesday that they were members of the \u200cgroup urging organizations to adopt post-quantum cryptography, a standard meant to resist potential efforts to deco",
-      "pub_date": "2026-12-04T01:16:15Z",
-      "source": "Reuters",
-      "url": "https://finance.yahoo.com/news/us-tech-companies-tell-organizations-052829924.html"
-    },
-    {
-      "title": "Stocks to Watch Recap: Strategy, Coinbase, Nvidia, Palo Alto",
-      "summary": "\u2198\ufe0f Nvidia (NVDA): CEO Jensen Huang returned to Congress for a public hearing.",
-      "pub_date": "2026-12-03T23:20:40Z",
-      "source": "The Wall Street Journal",
-      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-03-2026/card/stocks-to-watch-nvidia-strategy-palo-alto-v5wKPENh4o85mt3a71mB?siteid=yhoof2&yptr=yahoo"
-    },
-    {
-      "title": "I Identified 7 Cybersecurity Stocks in September. The NSA Just Changed the Investment Thesis",
-      "summary": "A federal advisory and a coalition of tech giants just rewrote the cybersecurity playbook, and the stocks I trusted most in September are not the ones winning. One profitable laggard may now hold the better setup.",
-      "pub_date": "2026-12-03T22:34:42Z",
+      "title": "90% of AI Apps Remain Unsecured\u2014Why Palo Alto Looks Ready for $510 in 2027",
+      "summary": "Palo Alto stock has already blown past the Street's price target, yet a surge in AI threats and a flood of software vulnerabilities may keep customers writing checks. What would it take for the rally to survive a sky-high valuation?",
+      "pub_date": "2026-12-04T17:45:54Z",
       "source": "24/7 Wall St.",
-      "url": "https://finance.yahoo.com/technology/ai/articles/identified-7-cybersecurity-stocks-september-223442659.html"
+      "url": "https://finance.yahoo.com/technology/ai/articles/90-ai-apps-remain-unsecured-174554603.html"
     },
     {
-      "title": "Bitcoin slides after encryption alert, Nvidia dips as CEO grilled",
-      "summary": "Bitcoin slumped more than 12 percent Thursday after US security agencies urged upgrades to encryption systems, while Wall Street stocks finished mixed after digesting a Senate grilling of Nvidia CEO Jensen Huang.Bitcoin prices tumbled to just over $52,000 -- its lowest level since February 2024 -- after a warning from the US National Security Agency (NSA) about threats posed by AI to widely used cryptographic systems.",
-      "pub_date": "2026-12-03T22:20:47Z",
-      "source": "AFP",
-      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-tech-firms-lead-markets-024110827.html"
+      "title": "3 Funds With Software Exposure For Washingtons Quantum Scramble",
+      "summary": "XSW allocates almost 89% of its portfolio to software, while XLK keeps most of its assets in semiconductors and hardware, even though both funds sound broadly tech focused. That difference matters more now that cybersecurity companies are tied to a costly quantum encryption push sparked by the NSA. This dynamic only benefits investors if clients spend with listed vendors rather than building tools in house. If you want to explore that theme, three ETFs on the roster are XSW, XLK and...",
+      "pub_date": "2026-12-04T16:10:28Z",
+      "source": "Simply Wall St.",
+      "url": "https://finance.yahoo.com/technology/articles/3-funds-software-exposure-washingtons-161028728.html"
     },
     {
-      "title": "Nvidia, Palo Alto, Strategy, Quantinuum, Salesforce, Anthropic, and More Stocks That Explain Today\u2019s Market",
-      "summary": "Nvidia CEO Jensen Huang testifies before Congress and cybersecurity stocks soar on an encryption technology warning.",
-      "pub_date": "2026-12-03T22:13:00Z",
-      "source": "Barrons.com",
-      "url": "https://www.barrons.com/articles/stock-movers-0e348fdd?siteid=yhoof2&yptr=yahoo"
+      "title": "UBS Sees Opportunities In Cybersecurity, AI Companies, But Says Valuations Warrant Selectivity",
+      "summary": "UBS said frontier AI labs' growing ability to find vulnerabilities and build customized fixes could allow frontier AI labs to capture a growing share of cybersecurity spending, intensifying competition with incumbents.",
+      "pub_date": "2026-12-04T15:52:45Z",
+      "source": "Stocktwits",
+      "url": "https://finance.yahoo.com/technology/ai/articles/ubs-sees-opportunities-cybersecurity-ai-155245942.html"
     },
     {
-      "title": "Stock Market Today, Dec. 3: Cybersecurity Stocks Soar as Nvidia Faces Congress and the Dow Slips",
-      "summary": "Federal encryption warnings are fueling a cybersecurity stock rally as Nvidia's CEO testified in Congress and the Dow's winning streak comes to an end.",
-      "pub_date": "2026-12-03T22:05:55Z",
-      "source": "Motley Fool",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-3-220555628.html"
-    },
-    {
-      "title": "One Government Warning Sent Cybersecurity Stocks Surging and Bitcoin Plunging More Than 10%. Here's What Investors Should Do",
-      "summary": "Federal security agencies told companies to speed up their move to new encryption. Investors bid up the companies that sell protection and sold the assets that depend on old math.",
-      "pub_date": "2026-12-03T21:59:41Z",
-      "source": "Motley Fool",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/one-government-warning-sent-cybersecurity-215941810.html"
+      "title": "Forget Palo Alto Networks: Why Fortinet Could Be the Smarter Cybersecurity Buy",
+      "summary": "Palo Alto Networks has soared this year, but its valuation leaves no room for a stumble, and a pricey acquisition makes one more likely. A rival in the same firewall fight may offer what retirement investors actually want.",
+      "pub_date": "2026-12-04T13:47:10Z",
+      "source": "24/7 Wall St.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/forget-palo-alto-networks-why-134710529.html"
     }
   ]
 }

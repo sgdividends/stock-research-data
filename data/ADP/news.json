@@ -1,13 +1,27 @@
 {
   "ticker": "ADP",
-  "generated_at": "2026-12-04T10:04:04.357123+00:00",
+  "generated_at": "2026-12-04T20:12:55.352750+00:00",
   "items": [
     {
-      "title": "U.S. Treasury Yields Decline as Stock Markets Remain Jittery; Employment Data Awaited",
-      "summary": "Treasury yields fell in Asian trade as equity market jitters continued, while investors awaited November employment data.",
-      "pub_date": "2026-12-04T07:10:00Z",
+      "title": "Veteran Economist Sends Stark Warning to Stock Market Investors",
+      "summary": "Ed Yardeni Pushes Back Against AI Fears With Bullish Call on Stocks and Corporate Profits",
+      "pub_date": "2026-12-04T18:51:49Z",
+      "source": "GuruFocus.com",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/veteran-economist-sends-stark-warning-185149668.html"
+    },
+    {
+      "title": "BLS Jobs Numbers Surprise: -6K, +4.0% Unemployment",
+      "summary": "Jobs numbers missed estimates of +86K, bringing the Unemployment Rate to its lowest level since January 2025.",
+      "pub_date": "2026-12-04T14:22:00Z",
+      "source": "Zacks",
+      "url": "https://finance.yahoo.com/economy/articles/bls-jobs-numbers-surprise-6k-142200889.html"
+    },
+    {
+      "title": "Treasury Yields Fall as U.S. Sheds Jobs",
+      "summary": "Treasury yields plummeted as the U.S. job-creation machine sputters.",
+      "pub_date": "2026-12-04T13:59:00Z",
       "source": "The Wall Street Journal",
-      "url": "https://www.wsj.com/finance/investing/u-s-treasury-yields-decline-as-stock-markets-remain-jittery-employment-data-awaited-67afecc1?siteid=yhoof2&yptr=yahoo"
+      "url": "https://www.wsj.com/finance/jgb-yields-rise-ahead-of-u-s-jobs-data-8ac2e1ae?siteid=yhoof2&yptr=yahoo"
     },
     {
       "title": "Worried About a Crash? These 3 Dividend Kings Have Raised Their Payouts Through Every Recession Since 1980. Here's Why I'd Buy Them Now.",
@@ -15,27 +29,6 @@
       "pub_date": "2026-12-04T06:50:02Z",
       "source": "Motley Fool",
       "url": "https://finance.yahoo.com/markets/stocks/articles/worried-crash-3-dividend-kings-065002302.html"
-    },
-    {
-      "title": "JGB Yields Rise Ahead of U.S. Jobs Data",
-      "summary": "Japanese government bond yields were higher ahead of key U.S. jobs data due later Friday.",
-      "pub_date": "2026-12-04T03:41:00Z",
-      "source": "The Wall Street Journal",
-      "url": "https://www.wsj.com/finance/jgb-yields-rise-ahead-of-u-s-jobs-data-8ac2e1ae?siteid=yhoof2&yptr=yahoo"
-    },
-    {
-      "title": "Silver prices today, Thursday, December 3, 2026: Silver opens at highest point in two weeks",
-      "summary": "Silver March futures opened at $44.72 per ounce on Thursday, December 3, 2026, up 3.2% from Wednesday's open. Silver prices fell in early trading, reaching $45.97 as of 7:22 a.m. ET.",
-      "pub_date": "2026-12-03T12:28:54Z",
-      "source": "Yahoo Personal Finance",
-      "url": "https://finance.yahoo.com/personal-finance/investing/article/silver-prices-today-thursday-december-3-2026-silver-opens-at-highest-point-in-two-weeks-122854500.html"
-    },
-    {
-      "title": "Gold prices today, Thursday, December 3, 2026: Gold prices firm ahead of tomorrow's employment report",
-      "summary": "Gold futures opened at $3,687.10 per troy ounce on Thursday, December 3, 2026, up 1.5% from Wednesday's open. The price of gold rose further this morning to $3,760.30 as of 7:17 a.m. ET.",
-      "pub_date": "2026-12-03T12:19:09Z",
-      "source": "Yahoo Personal Finance",
-      "url": "https://finance.yahoo.com/personal-finance/investing/article/gold-prices-today-thursday-december-3-2026-gold-prices-firm-ahead-of-tomorrows-employment-report-121909968.html"
     },
     {
       "title": "Sector Update: Financial Stocks Advance Late Afternoon",
@@ -57,6 +50,13 @@
       "pub_date": "2026-12-02T20:51:00Z",
       "source": "The Wall Street Journal",
       "url": "https://www.wsj.com/finance/jgb-yields-rise-across-curve-as-chip-stocks-jump-b8a71a50?siteid=yhoof2&yptr=yahoo"
+    },
+    {
+      "title": "Dollar Edges Higher on Fed Rate Hike Expectations",
+      "summary": "The dollar index (DXY00 ) edged up to a new 1.75-year high on Wednesday and finished up +0.11%. The dollar found support from Wednesday\u2019s rally in WTI crude oil to a 2-week high, which raises inflation expectations and could persuade the Fed to tighten monetary policy, a bullish factor for...",
+      "pub_date": "2026-12-02T20:33:22Z",
+      "source": "Barchart",
+      "url": "https://finance.yahoo.com/markets/currencies/articles/dollar-edges-higher-fed-rate-203322239.html"
     }
   ]
 }
