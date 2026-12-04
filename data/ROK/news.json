@@ -1,7 +1,21 @@
 {
   "ticker": "ROK",
-  "generated_at": "2026-12-03T17:45:03.986887+00:00",
+  "generated_at": "2026-12-04T10:05:13.531020+00:00",
   "items": [
+    {
+      "title": "Rockwell Automation (ROK) Unveils Fully Offline AI For Factories With A New Partnership",
+      "summary": "Rockwell Automation (NYSE:ROK) and NVIDIA announced a partnership to deliver fully offline AI solutions for industrial automation, highlighted at NVIDIA GTC 2026. The new systems run AI models on local NVIDIA hardware inside factories, removing reliance on external cloud connections for real time control. Rockwell is pitching the on site approach as a way for manufacturers to keep proprietary production data and process IP within their own facilities. The move into secure offline industrial...",
+      "pub_date": "2026-12-04T08:15:35Z",
+      "source": "Simply Wall St.",
+      "url": "https://finance.yahoo.com/technology/ai/articles/rockwell-automation-rok-unveils-fully-081535112.html"
+    },
+    {
+      "title": "Will Plex Client Win Change Rockwell Automation (ROK) Narrative",
+      "summary": "Booster Precision Components previously selected Rockwell Automation\u2019s cloud-native Plex Elastic MES and QMS for its Schwanewede facility to improve real-time production visibility, traceability, quality management and SAP integration. This client win highlights how Rockwell Automation\u2019s software portfolio is being used to tackle practical manufacturing pain points such as manual quality checks and fragmented data flows on the shop floor. We will now see how Rockwell Automation\u2019s investment...",
+      "pub_date": "2026-12-04T03:15:37Z",
+      "source": "Simply Wall St.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/plex-client-win-change-rockwell-031537910.html"
+    },
     {
       "title": "Rockwell Automation: 3 Key Takeaways for Long-Term Investors",
       "summary": "Refund accounting trimmed reported sales by $85 million, so the headline growth figure understates what customers actually paid for.",
@@ -43,20 +57,6 @@
       "pub_date": "2026-11-18T17:08:49Z",
       "source": "Exec Edge",
       "url": "https://finance.yahoo.com/markets/stocks/articles/midera-sustains-double-digit-organic-170849048.html"
-    },
-    {
-      "title": "Rockwell Automation Enhances Emulate3D With NVIDIA Technologies",
-      "summary": "ROK integrates NVIDIA technologies into Emulate3D to expand industrial simulation capabilities, scale factory-floor testing and support AI-enabled workflows.",
-      "pub_date": "2026-11-18T16:40:00Z",
-      "source": "Zacks",
-      "url": "https://finance.yahoo.com/technology/articles/rockwell-automation-enhances-emulate3d-nvidia-164000676.html"
-    },
-    {
-      "title": "Is Eaton A Better Data Center Play Than Rockwell?",
-      "summary": "Today's big story: Anthropic IPO: Priced For 2031, Or 2036.",
-      "pub_date": "2026-11-18T15:03:28Z",
-      "source": "Trefis",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/eaton-better-data-center-play-150328461.html"
     }
   ]
 }

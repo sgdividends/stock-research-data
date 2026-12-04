@@ -1,7 +1,35 @@
 {
   "ticker": "IBM",
-  "generated_at": "2026-12-03T17:44:37.747442+00:00",
+  "generated_at": "2026-12-04T10:04:44.629545+00:00",
   "items": [
+    {
+      "title": "IBM Shares Rip As Tech Giants Back Post-Quantum Security Acceleration: Analyst Calls It A \u2018Real Moment For IBM\u2019",
+      "summary": "Earlier this year, IBM committed $10 billion to advance quantum computing technology and its edge in the space is seen as a competitive advantage.",
+      "pub_date": "2026-12-04T03:21:21Z",
+      "source": "Stocktwits",
+      "url": "https://finance.yahoo.com/technology/ai/articles/ibm-shares-rip-tech-giants-032121295.html"
+    },
+    {
+      "title": "\u26a1Flash Heard: Encryption Worries Drive a Rally for Defenders",
+      "summary": "An urgent warning that existing encryption standards are under threat is boosting stocks of companies that could benefit from the needed defense, including \u201cpicks and shovels\u201d for building it.",
+      "pub_date": "2026-12-03T18:15:08Z",
+      "source": "The Wall Street Journal",
+      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-03-2026/card/-flash-heard-encryption-worries-drive-a-rally-for-defenders-DHDXcjIkbtDxzBpRAHKh?siteid=yhoof2&yptr=yahoo"
+    },
+    {
+      "title": "A Few Tech Stocks Are Winning in the Encryption Warning Aftermath",
+      "summary": "It's a stock picker's market and investors are on the hunt for winners after U.S. government warnings about encryption risks.",
+      "pub_date": "2026-12-03T18:12:50Z",
+      "source": "Barrons.com",
+      "url": "https://www.barrons.com/livecoverage/stock-market-news-today-120326/card/a-few-tech-stocks-are-winning-in-the-encryption-warning-aftermath-AbzpIqX4kAOCX1Jn8rNV?siteid=yhoof2&yptr=yahoo"
+    },
+    {
+      "title": "What Is IBM (IBM) Proving With A Major Bank\u2019s Quantum Utility Milestone?",
+      "summary": "International Business Machines (NYSE: IBM) supplied quantum computing systems that BMO used to reach a quantum utility milestone in a live machine learning application. BMO applied IBM Quantum hardware to a production level forecasting problem, aiming to improve model performance on complex financial data. The milestone marks one of the earliest reported uses of quantum resources by a major bank for an active AI workflow rather than a lab trial. BMO's quantum utility breakthrough using IBM...",
+      "pub_date": "2026-12-03T18:10:47Z",
+      "source": "Simply Wall St.",
+      "url": "https://finance.yahoo.com/technology/ai/articles/ibm-ibm-proving-major-bank-181047888.html"
+    },
     {
       "title": "Is IonQ Stock Worth More Than Its Rivals?",
       "summary": "If you own IonQ or are weighing it, here is the awkward part. Set beside Honeywell International, International Business Machines and Alphabet, IonQ ranks first on sales growth but last on operating margin and last on its stock's return over the past year. The question is whether the price still asks too much of a business that hasn't yet shown it can make money.",
@@ -29,34 +57,6 @@
       "pub_date": "2026-12-03T15:13:14Z",
       "source": "TIKR",
       "url": "https://finance.yahoo.com/markets/stocks/articles/ionq-soars-13-encryption-warning-151314363.html"
-    },
-    {
-      "title": "IBM vs. IonQ: Which Quantum Stock Is the Better Buy During the Encryption Scare?",
-      "summary": "Quantum stocks jumped after U.S. agencies urged faster encryption upgrades. One of these companies helped write the new standards, while the other is a fast-growing pure play.",
-      "pub_date": "2026-12-03T15:07:02Z",
-      "source": "Motley Fool",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/ibm-vs-ionq-quantum-stock-150702878.html"
-    },
-    {
-      "title": "Quantinuum Soars 11% as Big Tech Backs Post-Quantum Push After NSA Warns of \u201cA Significant Threat\u201d",
-      "summary": "Key TakeawaysQuantinuum shares jumped 11% after the NSA urged a faster move to post-quantum encryption and eight tech giants backed the call. D-Wave, Rigetti, IBM and Infleqtion rose with it.",
-      "pub_date": "2026-12-03T14:56:12Z",
-      "source": "TIKR",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/quantinuum-soars-11-big-tech-145612176.html"
-    },
-    {
-      "title": "IBM Aims to Plug Cloud Vulnerabilities: Reason to Bet on the Stock?",
-      "summary": "IBM's Lightwell launch on AWS Marketplace could expand its hybrid cloud reach, though AI competition and profitability concerns remain.",
-      "pub_date": "2026-12-03T14:38:00Z",
-      "source": "Zacks",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/ibm-aims-plug-cloud-vulnerabilities-143800198.html"
-    },
-    {
-      "title": "Can IBM Expand Enterprise Security With Its Post-Quantum Technologies?",
-      "summary": "IBM is advancing quantum-safe cybersecurity with new cryptographic technologies and system protections against emerging threats.",
-      "pub_date": "2026-12-03T13:56:00Z",
-      "source": "Zacks",
-      "url": "https://finance.yahoo.com/technology/ai/articles/ibm-expand-enterprise-security-post-135600098.html"
     }
   ]
 }
