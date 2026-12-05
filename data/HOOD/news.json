@@ -1,13 +1,27 @@
 {
   "ticker": "HOOD",
-  "generated_at": "2026-12-04T20:13:36.093967+00:00",
+  "generated_at": "2026-12-05T05:40:04.340611+00:00",
   "items": [
     {
-      "title": "Bitcoin Is Pushed Near a \u2018Death Cross\u2019 Amid AI Security Fears",
+      "title": "Morgan Stanley sends sharp warning on Circle, Coinbase",
+      "summary": "Morgan Stanley says quantum fears could put earnings estimates at risk for Coinbase, Circle, and Gemini.",
+      "pub_date": "2026-12-04T22:45:00Z",
+      "source": "TheStreet",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/morgan-stanley-sends-sharp-warning-224500729.html"
+    },
+    {
+      "title": "Bitcoin Selloff Worsens. Even Elon Musk Can\u2019t Stop It.",
       "summary": "Bitcoin prices extend losses after a brutal selloff Thursday sparked by fears over how artificial intelligence poses a threat to present-day encryption systems.",
-      "pub_date": "2026-12-04T17:47:00Z",
+      "pub_date": "2026-12-04T20:59:00Z",
       "source": "Barrons.com",
-      "url": "https://www.barrons.com/articles/bitcoin-prices-ai-encryption-4a717aec?siteid=yhoof2&yptr=yahoo"
+      "url": "https://www.barrons.com/articles/bitcoin-price-crypto-selloff-death-cross-4a717aec?siteid=yhoof2&yptr=yahoo"
+    },
+    {
+      "title": "Coinbase Global vs. Robinhood Markets: Which Stock Is a Better Buy for 2027?",
+      "summary": "Robinhood's growth stands out against Coinbase's shrinking sales, but the valuation picture is more nuanced than the headline numbers suggest.",
+      "pub_date": "2026-12-04T20:40:02Z",
+      "source": "Motley Fool",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/coinbase-global-vs-robinhood-markets-204002078.html"
     },
     {
       "title": "5 Stocks to Watch as Tokenized Securities Gain Market Momentum",
@@ -43,20 +57,6 @@
       "pub_date": "2026-12-04T12:06:38Z",
       "source": "TIKR",
       "url": "https://finance.yahoo.com/markets/crypto/articles/musk-says-ur-btc-safe-120638875.html"
-    },
-    {
-      "title": "Robinhood Faces Renewed Crypto Pressure: What's Next for HOOD?",
-      "summary": "HOOD's crypto business faces pressure from security concerns and declining trading activity, while diversification offers a partial buffer.",
-      "pub_date": "2026-12-04T11:11:00Z",
-      "source": "Zacks",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/robinhood-faces-renewed-crypto-pressure-111100345.html"
-    },
-    {
-      "title": "Robinhood Is the Real Loser in California\u2019s Suit Calling Kalshi an Illegal Sports Platform",
-      "summary": "Key TakeawaysCalifornia sued Kalshi on Wednesday, Dec. 2, calling it an \u201cillegal sports gambling platform.",
-      "pub_date": "2026-12-04T05:23:34Z",
-      "source": "TIKR",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/robinhood-real-loser-california-suit-052334263.html"
     }
   ]
 }

@@ -1,62 +1,62 @@
 {
   "ticker": "AMD",
-  "generated_at": "2026-12-04T20:12:58.155316+00:00",
+  "generated_at": "2026-12-05T05:39:30.364647+00:00",
   "items": [
     {
-      "title": "Stock market today: Soft jobs report surprises, Nasdaq leads Dow, S&P 500 lower as OpenAI report revives AI fears",
+      "title": "OpenAI's miss exposes the AI trade's concentration problem",
+      "summary": "Stocks are selling off on a report that OpenAI's annualized revenue stalled at $50 billion, nearly 20% below its own target. Deirdre Bosa explains why a noisy, unaudited run-rate number can still rattle the entire market: Microsoft, Oracle, Amazon, and the neoclouds are spending hundreds of billions as \"AI landlords,\" and roughly a third of the hyperscaler backlog is rented by one private tenant, OpenAI.",
+      "pub_date": "2026-12-04T22:11:48Z",
+      "source": "Yahoo Finance Video",
+      "url": "https://finance.yahoo.com/video/openais-miss-exposes-the-ai-trades-concentration-problem-221148274.html"
+    },
+    {
+      "title": "Nvidia Stock (NVDA) Dives over 7% Despite Praise from Goldman Sachs",
+      "summary": "Nvidia (NVDA) stock was down 7.6% on Friday, despite praise from a top Wall Street analyst. Goldman Sachs analyst James Schneider reiterated his support for Nvidia in a note to clients today. That included a restated Buy rating and $220 price target for the company\u2019s shares. This price target represents a possible 46.11% upside for NVDA stock. Investors will also note that NVDA stock has decreased 19.27% year-to-date and has fallen 17.89% over the past 12 months. In his note to clients, Schneide",
+      "pub_date": "2026-12-04T22:52:09Z",
+      "source": "TipRanks",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-nvda-dives-over-225209736.html"
+    },
+    {
+      "title": "OpenAI Is Reportedly 20% Behind Its Revenue Target. Here's the Stock With the Most to Lose.",
+      "summary": "One customer accounts for roughly 45% of this company's contracted backlog.",
+      "pub_date": "2026-12-04T22:17:46Z",
+      "source": "Motley Fool",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/openai-reportedly-20-behind-revenue-221746894.html"
+    },
+    {
+      "title": "Why Arm Holdings Stock Was Falling Today",
+      "summary": "A short-seller report said SoftBank was inflating Arm's revenue. Here's what it means for investors.",
+      "pub_date": "2026-12-04T21:31:07Z",
+      "source": "Motley Fool",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/why-arm-holdings-stock-falling-213107369.html"
+    },
+    {
+      "title": "Stocks to Watch Recap: Nvidia, CoreWeave, Strategy",
+      "summary": "\u2198\ufe0f Nvidia (NVDA): The chip designer's stock fell 7.8% after WSJ's report of slowing growth at key customer OpenAI and continued fallout from CEO Jensen Huang's congressional grilling.",
+      "pub_date": "2026-12-04T21:29:13Z",
+      "source": "The Wall Street Journal",
+      "url": "https://www.wsj.com/livecoverage/stock-market-today-jobs-report-12-04-2026/card/stocks-to-watch-nvidia-sandisk-coreweave-strategy-2yYNOrMOyITZc8bOfuPj?siteid=yhoof2&yptr=yahoo"
+    },
+    {
+      "title": "This Is the Year's Top Stock -- and It's Not Even Close",
+      "summary": "Just 15 S&P 500 stocks have doubled this year. One is up 734%.",
+      "pub_date": "2026-12-04T21:17:17Z",
+      "source": "Motley Fool",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/years-top-stock-not-even-211717755.html"
+    },
+    {
+      "title": "Stock market today: Dow, S&P 500, Nasdaq sink as AI sell-off deepens, bitcoin falls below $50K",
       "summary": "Fears over artificial intelligence flared following an OpenAI (OPAI.PVT) report, while investors assessed a surprising decline in November jobs.",
       "pub_date": "2026-12-04T09:04:32Z",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
     },
     {
-      "title": "Why Advanced Micro Devices Stock Is Down Today",
-      "summary": "AMD stock is sinking after The Wall Street Journal reported that OpenAI, one of its biggest AI chip partners, is running well behind its revenue target.",
-      "pub_date": "2026-12-04T18:35:02Z",
-      "source": "Motley Fool",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/why-advanced-micro-devices-stock-183502076.html"
-    },
-    {
-      "title": "Is AMD Stock a Buy Right Now?",
-      "summary": "AMD's recent stock correction does not align with its strengthening business fundamentals and impressive guidance.",
-      "pub_date": "2026-12-04T18:25:02Z",
-      "source": "Motley Fool",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/amd-stock-buy-now-182502535.html"
-    },
-    {
-      "title": "3 Chip Stocks to Consider if Nvidia Has You Worried",
-      "summary": "Leadership questions are prompting some investors to look for other ways to own the AI build-out. Here is what each alternative offers and what switching does not fix.",
-      "pub_date": "2026-12-04T18:24:58Z",
-      "source": "Motley Fool",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/3-chip-stocks-consider-nvidia-182458202.html"
-    },
-    {
-      "title": "AMD Stocks Fall 8.37% as OpenAI Revenue Report Hits Its 6-Gigawatt Partner",
-      "summary": "A report that OpenAI's annualized revenue stalled near $50 billion rattled the chipmaker that signed a multi-generation GPU deal with it.",
-      "pub_date": "2026-12-04T18:22:40Z",
-      "source": "GuruFocus.com",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/amd-stocks-fall-8-37-182240584.html"
-    },
-    {
-      "title": "Trump accused Taiwan of 'stealing' US chip business \u2014 now he's breaking ground on Taiwanese giant TSMC's $265B bet",
-      "summary": "The president has pressured the island to spread out its chipmaking.",
-      "pub_date": "2026-12-04T18:05:00Z",
-      "source": "Moneywise",
-      "url": "https://finance.yahoo.com/technology/articles/trump-accused-taiwan-stealing-us-180500225.html"
-    },
-    {
-      "title": "\u2018There Is No Situation or Explanation That Will Make This Look Good or Normal,\u2019 Says Futurum\u2019s Daniel Newman. NVIDIA Just Tumbled 8% on Another Filing Delay",
-      "summary": "NVIDIA's quarterly report is overdue, its former CEO just faced the Senate, and AMD and Broadcom are sliding right alongside it. Is the missing filing the real problem, or is something bigger rattling AI chip stocks?",
-      "pub_date": "2026-12-04T18:02:43Z",
-      "source": "24/7 Wall St.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/no-situation-explanation-look-good-180243472.html"
-    },
-    {
-      "title": "Stock Market Midday, Dec. 4: Nasdaq Plunges Nearly 2% as Nvidia and AMD Lead AI Sell-Off",
-      "summary": "The Nasdaq tumbled amid a sharp semiconductor sell-off, fueling renewed concerns over AI profitability and a surprisingly weak jobs report.",
-      "pub_date": "2026-12-04T17:40:51Z",
-      "source": "Motley Fool",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-midday-dec-4-174051125.html"
+      "title": "AI Stocks Crash on OpenAI ARR, Core Scientific CEO Interview, Nebius Vineland Data Center Lawsuit",
+      "summary": "Today, we open with a stock market update as AI stocks crater on news that OpenAI\u2019s $50B ARR for November is 20% lower than its target for Q4. Plus, Core\u2026",
+      "pub_date": "2026-12-04T20:59:52Z",
+      "source": "Blockspace",
+      "url": "https://finance.yahoo.com/video/ai-stocks-crash-openai-arr-205952554.html"
     }
   ]
 }

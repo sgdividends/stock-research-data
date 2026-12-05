@@ -1,7 +1,14 @@
 {
   "ticker": "WMB",
-  "generated_at": "2026-12-04T20:14:22.372935+00:00",
+  "generated_at": "2026-12-05T05:40:42.530396+00:00",
   "items": [
+    {
+      "title": "Why Data Center Builders Are Rushing to Go Off-Grid",
+      "summary": "AI data center developers are accelerating plans to build their own off-grid power plants to avoid grid delays and political backlash.",
+      "pub_date": "2026-12-04T19:48:00Z",
+      "source": "Barrons.com",
+      "url": "https://www.barrons.com/articles/bloom-diamondback-energy-stock-data-centers-ai-9743caff?siteid=yhoof2&yptr=yahoo"
+    },
     {
       "title": "Williams Expands Power Business With 2.5-Gigawatt Texas Project",
       "summary": "WMB strengthens its power business with a 2.5-gigawatt Texas project, tapping rising hyperscaler energy demand and enhancing long-term revenue visibility.",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-03T08:13:41Z",
       "source": "Simply Wall St.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/williams-companies-wmb-just-climbed-081341638.html"
-    },
-    {
-      "title": "What Could Williams Companies (WMB) 2.5 Gigawatt Texas Power Project Change?",
-      "summary": "Williams Companies (NYSE:WMB) unveiled Project Argo, a 2.5-gigawatt power generation project in Texas backed by a 20-year contract. The long-term agreement is with a leading hyperscaler that plans to use Project Argo to support its growing data center power needs. Management framed Project Argo as a major expansion of Williams' power business, involving large-scale infrastructure and environmental commitments. Project Argo's 2.5-gigawatt plan and 20-year hyperscaler deal only tell part of...",
-      "pub_date": "2026-12-03T03:15:34Z",
-      "source": "Simply Wall St.",
-      "url": "https://finance.yahoo.com/energy/articles/could-williams-companies-wmb-2-031534832.html"
     }
   ]
 }

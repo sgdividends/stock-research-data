@@ -1,7 +1,35 @@
 {
   "ticker": "SMCI",
-  "generated_at": "2026-12-04T20:14:08.262475+00:00",
+  "generated_at": "2026-12-05T05:40:29.945505+00:00",
   "items": [
+    {
+      "title": "Nvidia delays quarterly filing, citing CEO Jensen Huang's affairs with employees",
+      "summary": "Nvidia is delaying filing its quarterly results, citing Huang's affairs.",
+      "pub_date": "2026-12-04T22:23:14Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/article/nvidia-delays-quarterly-filing-citing-ceo-jensen-huangs-affairs-with-employees-222314847.html"
+    },
+    {
+      "title": "Nvidia delays SEC quarterly report as it probes Huang's affairs",
+      "summary": "Nvidia said in a filing with the SEC that it is still investigating whether Jensen Huang's affair with Alice Huang violated U.S. laws or company policies.",
+      "pub_date": "2026-12-05T01:34:31Z",
+      "source": "CBS News",
+      "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-delays-sec-quarterly-report-013431954.html"
+    },
+    {
+      "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+      "summary": "The AI chip maker says failures in the reporting of executives\u2019 relationships mean that past audit reports can\u2019t be relied upon.",
+      "pub_date": "2026-12-05T01:19:00Z",
+      "source": "The Wall Street Journal",
+      "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645?siteid=yhoof2&yptr=yahoo"
+    },
+    {
+      "title": "Nvidia is probing its ex-sales chief for his relationship with a Super Micro exec, and delays 10-Q filing due to weaknesses in internal controls",
+      "summary": "Nvidia told investors on Friday that it will be late filing quarterly financials and that its internal investigation has broadened beyond the CEO\u2019s relationship with former Megaspeed executive Alice Huang.",
+      "pub_date": "2026-12-05T00:45:15Z",
+      "source": "Fortune",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-probing-ex-sales-chief-004515866.html"
+    },
     {
       "title": "Nvidia\u2019s Woes Are Far From Over",
       "summary": "While Jensen Huang is back in charge at Nvidia, Thursday\u2019s hearing indicates the chip maker faces a continued firestorm in Washington.",
@@ -29,34 +57,6 @@
       "pub_date": "2026-12-04T15:32:51Z",
       "source": "Trefis",
       "url": "https://finance.yahoo.com/markets/stocks/articles/much-could-lose-super-micro-153251696.html"
-    },
-    {
-      "title": "Super Micro Burned Cash Over Four Quarters; Dell Didn't",
-      "summary": "If you own Super Micro Computer or Dell Technologies for the boom in AI servers, the question that matters beyond sales growth is whether those sales turn into cash. Over their last four reported quarters, Dell's did, and Super Micro's did not. Dell kept about 9 cents of cash from its operations for every dollar of sales, while Super Micro's operations used up about 12 cents for every dollar it sold. That gap matters more now that Super Micro shares have lost about half their value since their e",
-      "pub_date": "2026-12-04T14:33:22Z",
-      "source": "Trefis",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/super-micro-burned-cash-over-143322498.html"
-    },
-    {
-      "title": "How much regulatory risk does Nvidia face after Huang\u2019s Senate testimony?",
-      "summary": "Investing.com -- Raymond James said congressional scrutiny of Nvidia raises governance and regulatory risks after CEO Jensen Huang testified before the Senate on Thursday. However, it believes strong AI demand limits the immediate financial impact.",
-      "pub_date": "2026-12-04T14:19:05Z",
-      "source": "Investing.com",
-      "url": "https://finance.yahoo.com/technology/ai/articles/much-regulatory-risk-does-nvidia-141905190.html"
-    },
-    {
-      "title": "How Elon Musk Built His First AI Supercomputer in Just 122 Days: Michael Dell Shares the Inside Story",
-      "summary": "In 2024, Elon Musk built one of the world\u2019s largest AI supercomputers in just 122 days, initially packing it with 100,000 Nvidia (NASDAQ:NVDA) chips. On Thursday, Dell (NYSE:DELL) CEO Michael Dell recalled how Musk rushed to build Colossus, buying up...",
-      "pub_date": "2026-12-04T13:03:15Z",
-      "source": "Benzinga Prediction Markets",
-      "url": "https://finance.yahoo.com/technology/ai/articles/elon-musk-built-first-ai-130315905.html"
-    },
-    {
-      "title": "Super Micro Computer Has Fallen 11% in 2026: This Pro Analyst Expects 120% Gains Within a Year",
-      "summary": "Supermicro booked record AI server sales, yet its stock slid while Dell and HPE soared. Analysts are now raising earnings estimates even as margins shrink, and one bullish call hinges on whether a single number holds.",
-      "pub_date": "2026-12-04T12:15:28Z",
-      "source": "24/7 Wall St.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/super-micro-computer-fallen-11-121528368.html"
     }
   ]
 }
