@@ -1,13 +1,41 @@
 {
   "ticker": "AMD",
-  "generated_at": "2026-12-05T05:39:30.364647+00:00",
+  "generated_at": "2026-12-05T16:44:58.099337+00:00",
   "items": [
     {
-      "title": "OpenAI's miss exposes the AI trade's concentration problem",
-      "summary": "Stocks are selling off on a report that OpenAI's annualized revenue stalled at $50 billion, nearly 20% below its own target. Deirdre Bosa explains why a noisy, unaudited run-rate number can still rattle the entire market: Microsoft, Oracle, Amazon, and the neoclouds are spending hundreds of billions as \"AI landlords,\" and roughly a third of the hyperscaler backlog is rented by one private tenant, OpenAI.",
-      "pub_date": "2026-12-04T22:11:48Z",
-      "source": "Yahoo Finance Video",
-      "url": "https://finance.yahoo.com/video/openais-miss-exposes-the-ai-trades-concentration-problem-221148274.html"
+      "title": "Chip Stocks Plunge as the SOX Falls 6.4% a Day After Topping 10,000",
+      "summary": "The chip index cleared a milestone it had struggled to hold, then gave it back almost instantly. Two ETFs with nearly identical Friday losses ended the week miles apart, and the reason sits inside their holdings.",
+      "pub_date": "2026-12-05T16:08:35Z",
+      "source": "24/7 Wall St.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/chip-stocks-plunge-sox-falls-160835316.html"
+    },
+    {
+      "title": "Forget Nvidia: Cerebras Has More to Lose From OpenAI\u2019s Revenue Stall",
+      "summary": "Key TakeawaysCerebras fell 18% on Dec. 4 after The Wall Street Journal reported that OpenAI\u2019s revenue has stalled nearly 20% below its fourth-quarter target.",
+      "pub_date": "2026-12-05T14:05:28Z",
+      "source": "TIKR",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/forget-nvidia-cerebras-more-lose-140528565.html"
+    },
+    {
+      "title": "Even Scott Galloway Says Nvidia\u2019s \u201cUnderlying Business Is as Strong as It\u2019s Ever Been.\u201d It Trades Near 10x Earnings",
+      "summary": "Key TakeawaysScott Galloway, one of the Nvidia board\u2019s harshest critics, said its underlying business is as strong as it\u2019s ever been. Nvidia trades at about 10x forward earnings, less than a third of its five-year average, while analysts expect its EPS to rise about 72% in the year ending January 2028.",
+      "pub_date": "2026-12-05T13:07:00Z",
+      "source": "TIKR",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/even-scott-galloway-says-nvidia-130700223.html"
+    },
+    {
+      "title": "Trump Said $365 Billion. TSMC Says Its Arizona Investment Is Still $265 Billion",
+      "summary": "A presidential megaphone, a CEO's \"another 100 billion,\" and a terse email hours later left one number in dispute. While investors sort out who is right, the real story on that Phoenix stage is about what TSMC's biggest customers begged for.",
+      "pub_date": "2026-12-05T12:57:03Z",
+      "source": "24/7 Wall St.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/trump-said-365-billion-tsmc-125703796.html"
+    },
+    {
+      "title": "Senator Mark Warner Calls Nvidia \u201cthe Central Bank of AI Finance.\u201d Here\u2019s What It Has Guaranteed",
+      "summary": "Key TakeawaysA Wall Street Journal report that OpenAI\u2019s annualized revenue has stalled at about $50 billion hit NVIDIA, CoreWeave, Broadcom and AMD on Dec. 4, and NVIDIA then said its quarterly filing will be late.",
+      "pub_date": "2026-12-05T10:05:27Z",
+      "source": "TIKR",
+      "url": "https://finance.yahoo.com/technology/ai/articles/senator-mark-warner-calls-nvidia-100527963.html"
     },
     {
       "title": "Nvidia Stock (NVDA) Dives over 7% Despite Praise from Goldman Sachs",
@@ -24,39 +52,11 @@
       "url": "https://finance.yahoo.com/markets/stocks/articles/openai-reportedly-20-behind-revenue-221746894.html"
     },
     {
-      "title": "Why Arm Holdings Stock Was Falling Today",
-      "summary": "A short-seller report said SoftBank was inflating Arm's revenue. Here's what it means for investors.",
-      "pub_date": "2026-12-04T21:31:07Z",
-      "source": "Motley Fool",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/why-arm-holdings-stock-falling-213107369.html"
-    },
-    {
-      "title": "Stocks to Watch Recap: Nvidia, CoreWeave, Strategy",
-      "summary": "\u2198\ufe0f Nvidia (NVDA): The chip designer's stock fell 7.8% after WSJ's report of slowing growth at key customer OpenAI and continued fallout from CEO Jensen Huang's congressional grilling.",
-      "pub_date": "2026-12-04T21:29:13Z",
-      "source": "The Wall Street Journal",
-      "url": "https://www.wsj.com/livecoverage/stock-market-today-jobs-report-12-04-2026/card/stocks-to-watch-nvidia-sandisk-coreweave-strategy-2yYNOrMOyITZc8bOfuPj?siteid=yhoof2&yptr=yahoo"
-    },
-    {
-      "title": "This Is the Year's Top Stock -- and It's Not Even Close",
-      "summary": "Just 15 S&P 500 stocks have doubled this year. One is up 734%.",
-      "pub_date": "2026-12-04T21:17:17Z",
-      "source": "Motley Fool",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/years-top-stock-not-even-211717755.html"
-    },
-    {
-      "title": "Stock market today: Dow, S&P 500, Nasdaq sink as AI sell-off deepens, bitcoin falls below $50K",
-      "summary": "Fears over artificial intelligence flared following an OpenAI (OPAI.PVT) report, while investors assessed a surprising decline in November jobs.",
-      "pub_date": "2026-12-04T09:04:32Z",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
-    },
-    {
-      "title": "AI Stocks Crash on OpenAI ARR, Core Scientific CEO Interview, Nebius Vineland Data Center Lawsuit",
-      "summary": "Today, we open with a stock market update as AI stocks crater on news that OpenAI\u2019s $50B ARR for November is 20% lower than its target for Q4. Plus, Core\u2026",
-      "pub_date": "2026-12-04T20:59:52Z",
-      "source": "Blockspace",
-      "url": "https://finance.yahoo.com/video/ai-stocks-crash-openai-arr-205952554.html"
+      "title": "OpenAI's miss exposes the AI trade's concentration problem",
+      "summary": "Stocks are selling off on a report that OpenAI's annualized revenue stalled at $50 billion, nearly 20% below its own target. Deirdre Bosa explains why a noisy, unaudited run-rate number can still rattle the entire market: Microsoft, Oracle, Amazon, and the neoclouds are spending hundreds of billions as \"AI landlords,\" and roughly a third of the hyperscaler backlog is rented by one private tenant, OpenAI.",
+      "pub_date": "2026-12-04T22:11:48Z",
+      "source": "Yahoo Finance Video",
+      "url": "https://finance.yahoo.com/video/openais-miss-exposes-the-ai-trades-concentration-problem-221148274.html"
     }
   ]
 }

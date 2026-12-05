@@ -1,62 +1,62 @@
 {
   "ticker": "GOOG",
-  "generated_at": "2026-12-05T05:40:00.485682+00:00",
+  "generated_at": "2026-12-05T16:45:43.107749+00:00",
   "items": [
     {
-      "title": "OpenAI's miss exposes the AI trade's concentration problem",
-      "summary": "Stocks are selling off on a report that OpenAI's annualized revenue stalled at $50 billion, nearly 20% below its own target. Deirdre Bosa explains why a noisy, unaudited run-rate number can still rattle the entire market: Microsoft, Oracle, Amazon, and the neoclouds are spending hundreds of billions as \"AI landlords,\" and roughly a third of the hyperscaler backlog is rented by one private tenant, OpenAI.",
-      "pub_date": "2026-12-04T22:11:48Z",
-      "source": "Yahoo Finance Video",
-      "url": "https://finance.yahoo.com/video/openais-miss-exposes-the-ai-trades-concentration-problem-221148274.html"
+      "title": "If an AI Helps Hack Your Company, Who Pays? Big Companies Don\u2019t Really Know",
+      "summary": "As AI makes cyberattacks cheaper and faster, businesses are questioning whether the companies developing these powerful models should also bear some financial responsibility for the damage they help cause.",
+      "pub_date": "2026-12-05T16:01:02Z",
+      "source": "decrypt",
+      "url": "https://finance.yahoo.com/technology/ai/articles/ai-helps-hack-company-pays-160102541.html"
     },
     {
-      "title": "Google reveals major deadline amid quantum risks",
-      "summary": "Websites have until March 15, 2027, to replace certificates that rely on the affected keys or face warnings in Chrome.",
-      "pub_date": "2026-12-05T01:00:00Z",
-      "source": "TheStreet",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/google-reveals-major-deadline-amid-010000505.html"
+      "title": "Musk Says Cybercab Could Make \u201cAbout 10 Times the Profit of the Cybertruck.\u201d Uber and Lyft Are on the Other Side",
+      "summary": "Key TakeawaysElon Musk said at Tesla\u2019s Dec. 3 annual meeting that Cybercab could earn about 10 times the Cybertruck\u2019s profit, because building the Cybertruck takes as much work as building about five times as many Cybercabs.",
+      "pub_date": "2026-12-05T15:56:48Z",
+      "source": "TIKR",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/musk-says-cybercab-could-10-155648597.html"
     },
     {
-      "title": "Standard Chartered revises Bitcoin price targets on AI threats",
-      "summary": "Standard Chartered revises Bitcoin\u2019s price targets through 2030.",
-      "pub_date": "2026-12-05T00:06:51Z",
-      "source": "TheStreet",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/standard-chartered-revises-bitcoin-price-000651914.html"
+      "title": "No Tesla App Store: Musk Says Its Install Base Is \u201cOff by a Few Orders of Magnitude\u201d From iOS",
+      "summary": "Key TakeawaysElon Musk said at Tesla\u2019s Dec. 3 annual meeting that it has no current plans for an in-car app store, since its install base is a few orders of magnitude smaller than iOS\u2019s or Android\u2019s.",
+      "pub_date": "2026-12-05T14:51:05Z",
+      "source": "TIKR",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/no-tesla-app-store-musk-145105996.html"
     },
     {
-      "title": "Warren Buffett: How He Did It",
-      "summary": "What was his secret sauce? Deep research, a focus on blue-chip companies, and the ability to make quick decisions.",
-      "pub_date": "2026-12-04T22:54:00Z",
+      "title": "Tesla\u2019s Robotaxi Is \u201cComing Next\u201d to Las Vegas, Where Uber Already Runs Driverless Rivals",
+      "summary": "Key TakeawaysTesla named Las Vegas, Jacksonville and Phoenix as its next robotaxi cities, a day after Motional\u2019s driverless cars went live on Uber in Las Vegas. Uber already offers two driverless fleets in Las Vegas without owning the cars, while Tesla has to win riders on its own app.",
+      "pub_date": "2026-12-05T13:36:14Z",
+      "source": "TIKR",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-robotaxi-coming-next-las-133614361.html"
+    },
+    {
+      "title": "OpenAI Stalled Near $50 Billion. Anthropic\u2019s Run Rate Was $81 Billion, and Its Stock Closed at a Post-IPO High.",
+      "summary": "Key TakeawaysThe Wall Street Journal reported that OpenAI\u2019s annualized revenue stalled near $50 billion in November, triggering an early drop across AI stocks before Anthropic reversed to close higher. Anthropic\u2019s run rate hit about $81 billion at the end of October, up $10 billion in a month.",
+      "pub_date": "2026-12-05T12:38:12Z",
+      "source": "TIKR",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/openai-stalled-near-50-billion-123812026.html"
+    },
+    {
+      "title": "Waymo Shareholders May Get to Sell at a $140 Billion Valuation. Here\u2019s What That Means for Alphabet",
+      "summary": "Key TakeawaysWaymo is in talks on an employee share sale that would value it at about $140 billion, according to Bloomberg, up from $126 billion in February. Alphabet trades at 21x forward earnings, below its five-year average, giving little credit to a majority stake worth more than $70 billion.",
+      "pub_date": "2026-12-05T11:05:30Z",
+      "source": "TIKR",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/waymo-shareholders-may-sell-140-110530015.html"
+    },
+    {
+      "title": "Africa\u2019s richest man pitched a \u2018people\u2019s IPO.\u2019 He made $29 billion; debut-day buyers are underwater",
+      "summary": "The refinery raised about $2 billion in cash from nearly 3.7 million applicants. The bigger gain was Dangote's paper fortune, and the stock is already testing it.",
+      "pub_date": "2026-12-05T10:53:00Z",
+      "source": "Fortune",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/africa-richest-man-pitched-people-105300950.html"
+    },
+    {
+      "title": "You Can Use Market Volatility to Save on Taxes. Here\u2019s How.",
+      "summary": "Big tax losses can be used to avoid capital-gains taxes for years to come.",
+      "pub_date": "2026-12-05T10:00:00Z",
       "source": "Barrons.com",
-      "url": "https://www.barrons.com/articles/warren-buffett-35929127?siteid=yhoof2&yptr=yahoo"
-    },
-    {
-      "title": "We Found a Use for AI: SEC Filings",
-      "summary": "Companies appear to be using artificial intelligence to write reports filed with the SEC.",
-      "pub_date": "2026-12-04T22:50:00Z",
-      "source": "Barrons.com",
-      "url": "https://www.barrons.com/articles/ai-sec-filings-investing-eb7cd191?siteid=yhoof2&yptr=yahoo"
-    },
-    {
-      "title": "Hugging Face CEO: AI's power concentration is 'quite scary'",
-      "summary": "Cl\u00e9ment Delangue, Hugging Face Founder and CEO, joins Yahoo Finance's Deirdre Bosa to discuss how concentrated talent and compute are giving a handful of labs, Anthropic (ANT) in particular, unprecedented power, and that open source is the best way to counterbalance it.",
-      "pub_date": "2026-12-04T21:57:18Z",
-      "source": "Yahoo Finance Video",
-      "url": "https://finance.yahoo.com/video/hugging-face-ceo-ais-power-concentration-is-quite-scary-215718594.html"
-    },
-    {
-      "title": "Anthropic Overtakes Tesla, Hitting $1.7 Trillion Market Cap: But Still Trails SpaceX",
-      "summary": "Anthropic is now the seventh-largest U.S.-listed company by market cap, above Tesla but below AI and rocket launch company SpaceX.",
-      "pub_date": "2026-12-04T21:57:12Z",
-      "source": "Stocktwits",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-overtakes-tesla-hitting-1-215712672.html"
-    },
-    {
-      "title": "Alphabet's SpaceX Stake Is Down About $6 Billion Since Sept. 30. Here's What It's Worth Now.",
-      "summary": "Alphabet's portfolio has taken a hit since Q3 figures were released.",
-      "pub_date": "2026-12-04T21:52:01Z",
-      "source": "Motley Fool",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/alphabets-spacex-stake-down-6-215201052.html"
+      "url": "https://www.barrons.com/articles/taxes-stock-volatility-market-65abd918?siteid=yhoof2&yptr=yahoo"
     }
   ]
 }

@@ -1,7 +1,28 @@
 {
   "ticker": "AKAM",
-  "generated_at": "2026-12-05T05:39:29.300301+00:00",
+  "generated_at": "2026-12-05T16:44:56.618144+00:00",
   "items": [
+    {
+      "title": "Akamai Stock Is Up 20% This Week. HSBC Says It Can Go 50% Higher",
+      "summary": "A quantum-encryption scare and one bullish upgrade sent Akamai soaring, but a $14 billion cloud pipeline is draining cash and piling on debt. Can the company build fast enough to justify the rally?",
+      "pub_date": "2026-12-05T14:52:59Z",
+      "source": "24/7 Wall St.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/akamai-stock-20-week-hsbc-145259718.html"
+    },
+    {
+      "title": "BTIG Raises Its Cloudflare Target to $412. Is It Still Too Low?",
+      "summary": "Key TakeawaysBTIG kept its Buy rating on Cloudflare and raised its price target to $412 from $335. Cloudflare\u2019s third-quarter revenue grew 39%, its fastest in nearly four years, far ahead of rival Akamai\u2019s 6%.",
+      "pub_date": "2026-12-05T11:40:01Z",
+      "source": "TIKR",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/btig-raises-cloudflare-target-412-114001676.html"
+    },
+    {
+      "title": "Michael Saylor Calls the Encryption Scare \u201cGuerrilla Marketing\u201d for Cloudflare. Its Stock Jumped 12% Anyway",
+      "summary": "Key TakeawaysCloudflare stock jumped 12% after the NSA urged a faster move to post-quantum encryption, and Strategy executive chairman Michael Saylor called the scare marketing. The push to upgrade looks real, but investors bought the upgrade story before any revenue showed up.",
+      "pub_date": "2026-12-05T01:27:47Z",
+      "source": "TIKR",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/michael-saylor-calls-encryption-scare-012747720.html"
+    },
     {
       "title": "Akamai\u2019s Anthropic Deal Made It an AI Stock, Encryption Panic Made It a Buy",
       "summary": "Akamai Technologies is upgraded to Buy from Hold at HSBC. It\u2019s a leader in post-quantum cryptography.",
@@ -36,27 +57,6 @@
       "pub_date": "2026-12-04T08:45:50Z",
       "source": "TIKR",
       "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-just-sold-22-084550651.html"
-    },
-    {
-      "title": "5 Worst Jim Cramer Stock Picks To Buy Now",
-      "summary": "The S&P 500 fell to 6,910 on November 20, 2026, then rebounded 5.6% the following week to 7,297, its strongest week since April 2025. Through November 27, the benchmark was up 6.6% for the year, compared with 3.8% for the Nasdaq Composite and 10.8% for the small-cap Russell 2000. The Federal Reserve\u2019s November financial stability [\u2026]",
-      "pub_date": "2026-12-01T16:37:41Z",
-      "source": "Insider Monkey",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/5-worst-jim-cramer-stock-163741780.html"
-    },
-    {
-      "title": "Can Large-Customer Growth Sustain Cloudflare's Revenue Momentum?",
-      "summary": "NET's large-customer growth, multimillion-dollar contracts and rising enterprise spending fuel revenue momentum.",
-      "pub_date": "2026-12-01T12:42:00Z",
-      "source": "Zacks",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/large-customer-growth-sustain-cloudflares-124200006.html"
-    },
-    {
-      "title": "Jim Cramer Backs Akamai Stock as Anthropic Spending Comes First",
-      "summary": "We just published the list of Jim Cramer Is Still Bullish On These 10 Tech Stocks Despite AI Bear Market, and Akamai Technologies, Inc. (NASDAQ:AKAM) ranked 8th on this list. The Nasdaq-100 briefly fell 20% below its October 6 record closing high on November 25 before recovering much of the day\u2019s loss. The sell-off had [\u2026]",
-      "pub_date": "2026-11-27T18:49:55Z",
-      "source": "Insider Monkey",
-      "url": "https://finance.yahoo.com/technology/ai/articles/jim-cramer-backs-akamai-stock-184955314.html"
     }
   ]
 }

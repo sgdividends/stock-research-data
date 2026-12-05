@@ -1,7 +1,28 @@
 {
   "ticker": "LRCX",
-  "generated_at": "2026-12-05T05:40:14.126406+00:00",
+  "generated_at": "2026-12-05T16:45:58.927207+00:00",
   "items": [
+    {
+      "title": "Micron\u2019s President Says It Had \u201cBetween 10 and 15\u201d DRAM Rivals in 2000. Now It Has 2",
+      "summary": "Key TakeawaysMicron president Scott DeBoer said Micron had 10 to 15 DRAM competitors in 2000, and now it\u2019s one of three makers. Analysts expect Micron\u2019s EPS to more than double in fiscal 2027, but its gross margin collapsed after its 2018 and 2022 peaks.",
+      "pub_date": "2026-12-05T15:06:10Z",
+      "source": "TIKR",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/micron-president-says-had-between-150610522.html"
+    },
+    {
+      "title": "Applied Materials Is Up 20% in a Year. Stacy Rasgon Says Investors Price In \u201ca Peak Capex Probably in 2027\u201d",
+      "summary": "Key TakeawaysApplied Materials stock is up 20% over the past year, but its Dec. 4 close sat 55% below its June 30 high, even though fiscal 2026 revenue was a record.",
+      "pub_date": "2026-12-05T11:52:49Z",
+      "source": "TIKR",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/applied-materials-20-stacy-rasgon-115249601.html"
+    },
+    {
+      "title": "Micron and Sandisk Can't Make AI Memory Chips Without This Equipment Company. Here's Why Its Stock Could Soar.",
+      "summary": "Memory chip manufacturing requires etch and deposition equipment \u2014 and one company dominates the market for those machines. Its stock has been cut roughly in half.",
+      "pub_date": "2026-12-05T09:57:02Z",
+      "source": "Motley Fool",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/micron-sandisk-cant-ai-memory-095702992.html"
+    },
     {
       "title": "3 Semiconductor Stocks Riding TSMC Arizona Spending Including Lam Research Stock",
       "summary": "TSMC\u2019s decision to commit over US$265b to its Arizona hub has turned U.S. chip manufacturing from a long term policy goal into a live capital spending story. That kind of money can reshape supply chains, pricing power, and which stocks benefit most from onshoring. This article walks through three U.S. and Taiwanese semiconductor companies exposed to that shift and explains how this news could matter for your portfolio. The companies covered next are a sample set, and the full screen around...",
@@ -36,27 +57,6 @@
       "pub_date": "2026-12-04T17:13:41Z",
       "source": "TIKR",
       "url": "https://finance.yahoo.com/markets/stocks/articles/arm-sinks-9-openai-revenue-171341031.html"
-    },
-    {
-      "title": "Broadcom Sinks 9% as Report Says OpenAI\u2019s Revenue Stalled at $50 Billion",
-      "summary": "Key TakeawaysBroadcom shares fell 9% after The Wall Street Journal reported that OpenAI\u2019s annualized revenue stalled at about $50 billion, nearly 20% below its internal target. OpenAI\u2019s planned fiscal 2028 orders could be $100 billion or more of Broadcom\u2019s $230 billion AI revenue outlook.",
-      "pub_date": "2026-12-04T15:39:53Z",
-      "source": "TIKR",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-sinks-9-report-says-153953484.html"
-    },
-    {
-      "title": "Applied Materials Sinks 6%, Lam Research Down 7% as OpenAI Revenue Shortfall Hits Chip Stocks",
-      "summary": "Key TakeawaysApplied Materials fell 6% today, along with Lam Research and KLA, after a report that OpenAI\u2019s annualized revenue stalled at about $50 billion in November. OpenAI is a few steps away from Applied\u2019s order book, but its computing commitments help pay for chipmakers\u2019 new fabs.",
-      "pub_date": "2026-12-04T15:08:54Z",
-      "source": "TIKR",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/applied-materials-sinks-6-lam-150854431.html"
-    },
-    {
-      "title": "Intel Sinks 6% as Report That OpenAI Missed Its Revenue Target Hits AI Chip Stocks",
-      "summary": "Key TakeawaysIntel fell 6% today on a report that OpenAI\u2019s revenue stalled nearly 20% below its internal target, and Astera Labs, Monolithic Power Systems and Lam Research fell with it. Intel\u2019s CFO said this week that doubling its server chip capacity in 2027 still won\u2019t meet demand.",
-      "pub_date": "2026-12-04T14:49:02Z",
-      "source": "TIKR",
-      "url": "https://finance.yahoo.com/technology/ai/articles/intel-sinks-6-report-openai-144902988.html"
     }
   ]
 }

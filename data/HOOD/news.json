@@ -1,7 +1,35 @@
 {
   "ticker": "HOOD",
-  "generated_at": "2026-12-05T05:40:04.340611+00:00",
+  "generated_at": "2026-12-05T16:45:46.918418+00:00",
   "items": [
+    {
+      "title": "One thing to remember as the investing world goes haywire",
+      "summary": "A borderline insane week for investors.",
+      "pub_date": "2026-12-05T14:32:50Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/article/one-thing-to-remember-as-the-investing-world-goes-haywire-143250694.html"
+    },
+    {
+      "title": "SpaceX is opening the door to retail investors. It\u2019s time Wall Street did, too.",
+      "summary": "Qualifying to invest isn't the same as investing well.",
+      "pub_date": "2026-12-05T11:00:00Z",
+      "source": "Fortune",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-opening-door-retail-investors-110000305.html"
+    },
+    {
+      "title": "He Nets $210,000 on Weekend Trades, Never Pays the Tax, and the IRS Can Take 15% of His $3,900 Social Security Check",
+      "summary": "Robinhood's coming weekend trading could turn a retiree's Saturday hobby into a tax bomb he never sees coming. The real danger sits in a chain of IRS notices, and each one starts a countdown to his monthly deposit.",
+      "pub_date": "2026-12-05T10:34:12Z",
+      "source": "24/7 Wall St.",
+      "url": "https://finance.yahoo.com/markets/options/articles/nets-210-000-weekend-trades-103412072.html"
+    },
+    {
+      "title": "Robinhood Is Down 50% From Its 52-Week High. Morgan Stanley Still Sees $160",
+      "summary": "Key TakeawaysMorgan Stanley kept its Overweight rating and $160 target on Robinhood on Dec. 3, 132% above Friday\u2019s close.",
+      "pub_date": "2026-12-05T03:38:22Z",
+      "source": "TIKR",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/robinhood-down-50-52-week-033822616.html"
+    },
     {
       "title": "Morgan Stanley sends sharp warning on Circle, Coinbase",
       "summary": "Morgan Stanley says quantum fears could put earnings estimates at risk for Coinbase, Circle, and Gemini.",
@@ -29,34 +57,6 @@
       "pub_date": "2026-12-04T17:00:00Z",
       "source": "Zacks",
       "url": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-watch-tokenized-securities-170000043.html"
-    },
-    {
-      "title": "Robinhood Falls 3%, Coinbase Sinks 10% as Bitcoin\u2019s Slide Hits Crypto Trading",
-      "summary": "Key TakeawaysRobinhood Markets (HOOD) fell nearly 3% on December 3, while Coinbase Global (COIN) plunged almost 10% as Bitcoin\u2019s selloff pressured crypto-related stocks. Cryptocurrency generated just 8.",
-      "pub_date": "2026-12-04T14:08:27Z",
-      "source": "TIKR",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/robinhood-falls-3-coinbase-sinks-140827665.html"
-    },
-    {
-      "title": "Cathie Wood Just Bought $13 Million of Coinbase Global Across 2 ARK Funds",
-      "summary": "Key TakeawaysCathie Wood\u2019s ARK Invest bought 134,416 Coinbase Global shares across two ETFs on Thursday, worth about $13 million at the close. It bought about as much Circle Internet Group stock the same day.",
-      "pub_date": "2026-12-04T13:05:44Z",
-      "source": "TIKR",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-just-bought-13-130544300.html"
-    },
-    {
-      "title": "Robinhood Stocks Fall 4.51% After Paring an Early 11% Crypto-Driven Drop",
-      "summary": "Robinhood sank with crypto names on the NSA warning but recovered more than half the loss as buyers separated it from pure bitcoin plays.",
-      "pub_date": "2026-12-04T12:06:45Z",
-      "source": "GuruFocus.com",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/robinhood-stocks-fall-4-51-120645167.html"
-    },
-    {
-      "title": "Musk Says \u201cUr Btc Is Safe (for Now).\u201d Bitcoin Fell 11% Anyway, and Strategy Carries the Risk",
-      "summary": "Key TakeawaysBitcoin fell more than 11% on Thursday to a two-year low after the NSA urged a move to post-quantum cryptography. Elon Musk called bitcoin safe \u201cfor now,\u201d which isn\u2019t much comfort.",
-      "pub_date": "2026-12-04T12:06:38Z",
-      "source": "TIKR",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/musk-says-ur-btc-safe-120638875.html"
     }
   ]
 }

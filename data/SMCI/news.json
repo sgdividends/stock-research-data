@@ -1,13 +1,20 @@
 {
   "ticker": "SMCI",
-  "generated_at": "2026-12-05T05:40:29.945505+00:00",
+  "generated_at": "2026-12-05T16:46:19.335138+00:00",
   "items": [
     {
-      "title": "Nvidia delays quarterly filing, citing CEO Jensen Huang's affairs with employees",
-      "summary": "Nvidia is delaying filing its quarterly results, citing Huang's affairs.",
-      "pub_date": "2026-12-04T22:23:14Z",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/article/nvidia-delays-quarterly-filing-citing-ceo-jensen-huangs-affairs-with-employees-222314847.html"
+      "title": "Supermicro Stock Faces Dense Storage Launch And Compliance Questions",
+      "summary": "Super Micro Computer and VAST Data recently launched a co-designed 1U all-flash DBox server offering about 2.95PB of raw capacity per unit, tailored for the VAST AI Operating System and large-scale AI and enterprise workloads. The product arrives as Super Micro Computer faces scrutiny around export controls, cash burn tied to inventory and receivables, and heavy reliance on a few large AI data center customers. We will look at how Super Micro Computer's investment narrative is affected by...",
+      "pub_date": "2026-12-05T13:10:35Z",
+      "source": "Simply Wall St.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/supermicro-stock-faces-dense-storage-131035232.html"
+    },
+    {
+      "title": "How a Delivery Timing Shift Helped Super Micro Reach Record Sales of $19.9 Billion",
+      "summary": "We just published the list of the 10 Most Popular AI Infrastructure Stocks Among Hedge Funds, and Super Micro Computer, Inc. (NASDAQ:SMCI) ranked 6th on this list. According to IDC, worldwide spending on AI servers and storage reached $121.4 billion in the second quarter of 2026, up 53% from a year earlier. Spending on CPU-based [\u2026]",
+      "pub_date": "2026-12-05T13:00:16Z",
+      "source": "Insider Monkey",
+      "url": "https://finance.yahoo.com/technology/ai/articles/delivery-timing-shift-helped-super-130016600.html"
     },
     {
       "title": "Nvidia delays SEC quarterly report as it probes Huang's affairs",
@@ -15,6 +22,13 @@
       "pub_date": "2026-12-05T01:34:31Z",
       "source": "CBS News",
       "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-delays-sec-quarterly-report-013431954.html"
+    },
+    {
+      "title": "Michael Dell Says Its Infrastructure Business Is \u201cRoughly 4 Times Larger\u201d Than Its Nearest Rival. It Trades at 11x Earnings",
+      "summary": "Key TakeawaysDell\u2019s server, storage and networking business grew 198% to $42. 0 billion last quarter, with a record $132.",
+      "pub_date": "2026-12-05T01:30:50Z",
+      "source": "TIKR",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/michael-dell-says-infrastructure-business-013050751.html"
     },
     {
       "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
@@ -31,32 +45,18 @@
       "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-probing-ex-sales-chief-004515866.html"
     },
     {
+      "title": "Nvidia delays quarterly filing, citing CEO Jensen Huang's affairs with employees",
+      "summary": "Nvidia is delaying filing its quarterly results, citing Huang's affairs.",
+      "pub_date": "2026-12-04T22:23:14Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/article/nvidia-delays-quarterly-filing-citing-ceo-jensen-huangs-affairs-with-employees-222314847.html"
+    },
+    {
       "title": "Nvidia\u2019s Woes Are Far From Over",
       "summary": "While Jensen Huang is back in charge at Nvidia, Thursday\u2019s hearing indicates the chip maker faces a continued firestorm in Washington.",
       "pub_date": "2026-12-04T16:52:00Z",
       "source": "Barrons.com",
       "url": "https://www.barrons.com/articles/jensen-huang-senate-hearing-nvidia-stock-49cfae9a?siteid=yhoof2&yptr=yahoo"
-    },
-    {
-      "title": "Super Micro Sinks 6%, Dell Down 4% as Reported OpenAI Revenue Shortfall Hits AI Server Makers",
-      "summary": "Key TakeawaysSuper Micro fell 6% after a report that OpenAI\u2019s annualized revenue stalled at about $50 billion, nearly 20% below its internal target. Dell and Cerebras fell too, since AI hardware sales depend on AI labs growing into the computing they\u2019ve ordered.",
-      "pub_date": "2026-12-04T16:17:47Z",
-      "source": "TIKR",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/super-micro-sinks-6-dell-161747530.html"
-    },
-    {
-      "title": "Jensen Huang Admits \u201cThe Company That We Became Is Not the Company I Built.\u201d Nvidia\u2019s Compliance Bill Is Coming",
-      "summary": "Key TakeawaysNvidia CEO Jensen Huang told senators on Thursday that his company has outgrown the controls he built. Nvidia is now adding chip-location tracking and requiring customer certifications before it ships.",
-      "pub_date": "2026-12-04T15:38:46Z",
-      "source": "TIKR",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/jensen-huang-admits-company-became-153846349.html"
-    },
-    {
-      "title": "How Much Could You Lose In Super Micro Stock?",
-      "summary": "If you own Super Micro Computer shares, you have watched them lose nearly half their value since their early-June high. In the past month they fell about 17%, while the S&P 500 lost about 2%. Fellow server makers Dell Technologies and Hewlett Packard Enterprise fell about 8% and 10%. It is not a market sell-off, so a market fall would come on top of it.",
-      "pub_date": "2026-12-04T15:32:51Z",
-      "source": "Trefis",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/much-could-lose-super-micro-153251696.html"
     }
   ]
 }

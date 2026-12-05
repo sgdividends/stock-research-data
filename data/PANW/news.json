@@ -1,7 +1,35 @@
 {
   "ticker": "PANW",
-  "generated_at": "2026-12-05T05:40:23.073659+00:00",
+  "generated_at": "2026-12-05T16:46:09.310833+00:00",
   "items": [
+    {
+      "title": "\u201cIt\u2019s Hard to Be Nvidia Shareholders\u201d: Jim Cramer\u2019s Club May Trim Nvidia Stock",
+      "summary": "Nvidia's business is booming, yet a late filing, a CEO search, and Senate scrutiny have a famous trust eyeing the exit. Its other trade that same Friday reveals how it decides when a winner gets too big.",
+      "pub_date": "2026-12-05T15:08:25Z",
+      "source": "24/7 Wall St.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/hard-nvidia-shareholders-jim-cramer-150825694.html"
+    },
+    {
+      "title": "Why Did Palo Alto Stock Jump?",
+      "summary": "Palo Alto Networks stock rose 14.2% on Thursday, Dec 3. The S&P 500 gained 0.1% that day. The company put out no earnings report or SEC filing around the move. The lift came from a theme across cybersecurity: the U.S. National Security Agency called for an immediate move to post-quantum encryption to combat threats from AI, and businesses may have to speed up security spending. For a holder, this jump rode on something the whole group shares, not on anything Palo Alto reported.",
+      "pub_date": "2026-12-05T11:00:54Z",
+      "source": "Trefis",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/why-did-palo-alto-stock-110054042.html"
+    },
+    {
+      "title": "Cisco Soars 13% in a Week on NSA\u2019s Post-Quantum Warning: Jeetu Patel Calls Security \u201cThe Issue of Our Time\u201d",
+      "summary": "Key TakeawaysCisco rose 13% in a week after Anthropic research on a quantum attack and an NSA push for a faster switch to post-quantum encryption. Palo Alto Networks and Cloudflare rose about twice as much, but Cisco\u2019s network gear also sits in the path of any encryption upgrade.",
+      "pub_date": "2026-12-05T08:42:18Z",
+      "source": "TIKR",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/cisco-soars-13-week-nsa-084218707.html"
+    },
+    {
+      "title": "Palo Alto Networks Is Up 139% in a Year. BTIG Still Sees More Upside",
+      "summary": "Key TakeawaysBTIG raised its Palo Alto Networks target to $517 from $442 after an NSA advisory urging a faster move to post-quantum encryption, with the stock up 139% in a year. BTIG expects the upgrade work to favor the biggest vendors, which fits Fortinet\u2019s growth and Check Point\u2019s slump.",
+      "pub_date": "2026-12-05T05:45:30Z",
+      "source": "TIKR",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/palo-alto-networks-139-btig-054530013.html"
+    },
     {
       "title": "Cybersecurity stocks are cashing in on a Y2K-style scramble to fix Washington's quantum problem: Chart of the Day",
       "summary": "The Y2K computer fix cost $100 billion. Cyber stocks just added more than that in a day.",
@@ -29,34 +57,6 @@
       "pub_date": "2026-12-04T20:08:00Z",
       "source": "Barrons.com",
       "url": "https://www.barrons.com/articles/ai-debt-stock-market-64ddae36?siteid=yhoof2&yptr=yahoo"
-    },
-    {
-      "title": "CrowdStrike, Palo Alto Networks to benefit from cybersecurity capacity crunch, says Wedbush",
-      "summary": "Wedbush expects a surge in artificial intelligence-powered cyberattacks to accelerate demand for automated security products, identifying CrowdStrike Holdings Inc (NASDAQ:CRWD) and Palo Alto Networks Inc (NASDAQ:PANW, XETRA:5AP) as potential long-term winners. Analyst Steven Wahrhaftig said...",
-      "pub_date": "2026-12-04T19:25:00Z",
-      "source": "Proactive",
-      "url": "https://finance.yahoo.com/technology/articles/crowdstrike-palo-alto-networks-benefit-192500245.html"
-    },
-    {
-      "title": "Palo Alto Networks Stocks Rise as Encryption Warning Keeps Security in Focus",
-      "summary": "Palo Alto held its gains after the NSA urged encryption upgrades against AI-era threats, while peer SentinelOne beat expectations.",
-      "pub_date": "2026-12-04T18:58:09Z",
-      "source": "GuruFocus.com",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/palo-alto-networks-stocks-rise-185809934.html"
-    },
-    {
-      "title": "This Cybersecurity Stock With A Difference Tests Entry As Earnings Surge Amid New AI Fears",
-      "summary": "Cybersecurity stocks are back in vogue. This particular play is flirting with an entry after surging amid growing AI fears.",
-      "pub_date": "2026-12-04T18:26:46Z",
-      "source": "Investor's Business Daily",
-      "url": "https://www.investors.com/stock-lists/stock-spotlight/cybersecurity-stock-cloudflare-net-tests-entry-ai-fears-earnings-surge/?src=A00220&yptr=yahoo"
-    },
-    {
-      "title": "90% of AI Apps Remain Unsecured\u2014Why Palo Alto Looks Ready for $510 in 2027",
-      "summary": "Palo Alto stock has already blown past the Street's price target, yet a surge in AI threats and a flood of software vulnerabilities may keep customers writing checks. What would it take for the rally to survive a sky-high valuation?",
-      "pub_date": "2026-12-04T17:45:54Z",
-      "source": "24/7 Wall St.",
-      "url": "https://finance.yahoo.com/technology/ai/articles/90-ai-apps-remain-unsecured-174554603.html"
     }
   ]
 }
