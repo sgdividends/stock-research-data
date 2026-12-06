@@ -1,7 +1,21 @@
 {
   "ticker": "MRVL",
-  "generated_at": "2026-12-06T01:24:24.430055+00:00",
+  "generated_at": "2026-12-06T12:50:15.687283+00:00",
   "items": [
+    {
+      "title": "Not Good: Nvidia Delays Its 10-Q and Rushes Out Two-Year Stock Grants to Keep Staff",
+      "summary": "Key TakeawaysNvidia confirmed after Friday\u2019s close that its third-quarter 10-Q will be late, and said three past sign-offs on its internal and disclosure controls, including PricewaterhouseCoopers\u2019 report on internal controls, should no longer be relied on. Nvidia is reportedly giving some employees one-time stock grants that vest in two years, while its board investigates CEO Jensen Huang and former sales chief Jay Puri.",
+      "pub_date": "2026-12-06T08:39:32Z",
+      "source": "TIKR",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/not-good-nvidia-delays-10-083932739.html"
+    },
+    {
+      "title": "Marvell Technology (MRVL) Drops Native UALink Switches As AI Customers Shift To Ethernet",
+      "summary": "Marvell Technology (NasdaqGS:MRVL) has halted development of its native UALink switch products as AI hyperscalers focus on Ethernet scale-up. The company plans to concentrate its data center networking roadmap on Ethernet-based platforms that align more closely with current AI cluster designs. Astera Labs now remains the primary independent provider of native UALink switch silicon following Marvell's product cancellation. Marvell's decision to cancel native UALink switches and lean into...",
+      "pub_date": "2026-12-06T02:09:18Z",
+      "source": "Simply Wall St.",
+      "url": "https://finance.yahoo.com/technology/ai/articles/marvell-technology-mrvl-drops-native-020918250.html"
+    },
     {
       "title": "Credo Trades at 12x Forward Earnings, Its Lowest Since at Least 2022. Its Average Since 2022 Is 85x",
       "summary": "Key TakeawaysCredo Technology trades at 12x forward earnings, the lowest in TIKR\u2019s record since 2022, against an 85x average. Analysts expect normalized EPS to nearly triple, from $3.",
@@ -43,20 +57,6 @@
       "pub_date": "2026-12-04T22:52:09Z",
       "source": "TipRanks",
       "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-nvda-dives-over-225209736.html"
-    },
-    {
-      "title": "Earnings week recap: guidance drives reactions as beats alone fall short",
-      "summary": "Investing.com -- Reports from Dec 1\u20134, 2026 showed that clearing the bar no longer guarantees a rally. Guidance and expectations drove the reactions. Stock reactions below come from Investing.com coverage, mostly after-hours or premarket prints. Calendar figures are reported EPS and revenue versus consensus estimates.",
-      "pub_date": "2026-12-04T20:55:31Z",
-      "source": "Investing.com",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/earnings-week-recap-guidance-drives-205531653.html"
-    },
-    {
-      "title": "Marvell Stocks Fall 4.85% Despite Data Center Revenue Up 75%",
-      "summary": "Marvell guided for data center revenue to more than double next quarter, but the OpenAI report dragged AI chip designers lower.",
-      "pub_date": "2026-12-04T18:28:09Z",
-      "source": "GuruFocus.com",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/marvell-stocks-fall-4-85-182809941.html"
     }
   ]
 }
