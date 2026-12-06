@@ -1,7 +1,14 @@
 {
   "ticker": "COP",
-  "generated_at": "2026-12-06T12:49:33.611619+00:00",
+  "generated_at": "2026-12-06T22:35:19.156097+00:00",
   "items": [
+    {
+      "title": "Oil is Down, But Shorting OTM ConocoPhillips Puts and Spreads Work Here",
+      "summary": "Two weeks ago, I discussed shorting out-of-the-money ConocoPhillips puts and put credit spreads expiring in one month. Despite oil's drop, these two plays have worked well. It's time to roll over and repeat.",
+      "pub_date": "2026-12-06T14:30:03Z",
+      "source": "Barchart",
+      "url": "https://finance.yahoo.com/markets/options/articles/oil-down-shorting-otm-conocophillips-143003756.html"
+    },
     {
       "title": "How Many Shares of Devon Energy or ConocoPhillips Pay $1,000 a Month in Dividends?",
       "summary": "Key TakeawaysAt today\u2019s prices, 10,000 shares of Devon Energy or 3,226 shares of ConocoPhillips pay $1,000 a month in dividends, both at a 2. 8% yield.",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-04T13:04:36Z",
       "source": "Reuters",
       "url": "https://finance.yahoo.com/economy/policy/articles/exclusive-family-us-journalist-killed-125451581.html"
-    },
-    {
-      "title": "Williams Expands Power Business With 2.5-Gigawatt Texas Project",
-      "summary": "WMB strengthens its power business with a 2.5-gigawatt Texas project, tapping rising hyperscaler energy demand and enhancing long-term revenue visibility.",
-      "pub_date": "2026-12-04T11:01:00Z",
-      "source": "Zacks",
-      "url": "https://finance.yahoo.com/energy/articles/williams-expands-power-business-2-110100203.html"
     }
   ]
 }

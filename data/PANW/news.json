@@ -1,7 +1,14 @@
 {
   "ticker": "PANW",
-  "generated_at": "2026-12-06T12:50:21.821110+00:00",
+  "generated_at": "2026-12-06T22:36:15.095054+00:00",
   "items": [
+    {
+      "title": "This Cybersecurity Stock Just Topped Wall Street's Expectations, and It's Still Much Cheaper Than CrowdStrike and Palo Alto Networks",
+      "summary": "SentinelOne's cybersecurity platform is built for the artificial intelligence era.",
+      "pub_date": "2026-12-06T15:40:02Z",
+      "source": "Motley Fool",
+      "url": "https://finance.yahoo.com/technology/ai/articles/cybersecurity-stock-just-topped-wall-154002465.html"
+    },
     {
       "title": "What Could The NSA Quantum Warning Mean For Palo Alto Networks (PANW)?",
       "summary": "Palo Alto Networks (NasdaqGS:PANW) is highlighted by the U.S. National Security Agency in a fresh warning on quantum-era cyber threats. The NSA advisory urges rapid adoption of quantum-resistant encryption, as advances in AI and quantum computing put current cryptography at higher risk. Vendors with broad, automated security platforms capable of rolling out post-quantum protections at scale are flagged as potential beneficiaries. This NSA push for quantum-resistant encryption and automated...",
@@ -38,25 +45,18 @@
       "url": "https://finance.yahoo.com/markets/stocks/articles/hard-nvidia-shareholders-jim-cramer-150825694.html"
     },
     {
+      "title": "Beyond the Encryption Scare: What\u2019s Really Driving Netskope\u2019s 30% Rally",
+      "summary": "Netskope stock jumped 30% after strong earnings and an NSA quantum-security warning boosted cybersecurity peers, but analyst price targets suggest limited upside from current levels.",
+      "pub_date": "2026-12-05T14:35:00Z",
+      "source": "MarketBeat",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/beyond-encryption-scare-really-driving-143500314.html"
+    },
+    {
       "title": "Why Did Palo Alto Stock Jump?",
       "summary": "Palo Alto Networks stock rose 14.2% on Thursday, Dec 3. The S&P 500 gained 0.1% that day. The company put out no earnings report or SEC filing around the move. The lift came from a theme across cybersecurity: the U.S. National Security Agency called for an immediate move to post-quantum encryption to combat threats from AI, and businesses may have to speed up security spending. For a holder, this jump rode on something the whole group shares, not on anything Palo Alto reported.",
       "pub_date": "2026-12-05T11:00:54Z",
       "source": "Trefis",
       "url": "https://finance.yahoo.com/markets/stocks/articles/why-did-palo-alto-stock-110054042.html"
-    },
-    {
-      "title": "Cisco Soars 13% in a Week on NSA\u2019s Post-Quantum Warning: Jeetu Patel Calls Security \u201cThe Issue of Our Time\u201d",
-      "summary": "Key TakeawaysCisco rose 13% in a week after Anthropic research on a quantum attack and an NSA push for a faster switch to post-quantum encryption. Palo Alto Networks and Cloudflare rose about twice as much, but Cisco\u2019s network gear also sits in the path of any encryption upgrade.",
-      "pub_date": "2026-12-05T08:42:18Z",
-      "source": "TIKR",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/cisco-soars-13-week-nsa-084218707.html"
-    },
-    {
-      "title": "Palo Alto Networks Is Up 139% in a Year. BTIG Still Sees More Upside",
-      "summary": "Key TakeawaysBTIG raised its Palo Alto Networks target to $517 from $442 after an NSA advisory urging a faster move to post-quantum encryption, with the stock up 139% in a year. BTIG expects the upgrade work to favor the biggest vendors, which fits Fortinet\u2019s growth and Check Point\u2019s slump.",
-      "pub_date": "2026-12-05T05:45:30Z",
-      "source": "TIKR",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/palo-alto-networks-139-btig-054530013.html"
     }
   ]
 }
