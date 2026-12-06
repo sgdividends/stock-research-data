@@ -1,7 +1,14 @@
 {
   "ticker": "FDX",
-  "generated_at": "2026-12-05T16:45:36.735651+00:00",
+  "generated_at": "2026-12-06T01:24:07.303016+00:00",
   "items": [
+    {
+      "title": "FedEx to shut 9 more facilities, affecting nearly 700 workers",
+      "summary": "FedEx has already closed more than 260 stations as part of its sweeping restructuring, with more closures planned through 2027.",
+      "pub_date": "2026-12-05T18:33:00Z",
+      "source": "TheStreet",
+      "url": "https://finance.yahoo.com/small-business/articles/fedex-shut-9-more-facilities-183300357.html"
+    },
     {
       "title": "FedEx to cut nearly 700 Southern California jobs, close locations",
       "summary": "Five Los Angeles County facilities will close in early 2027 under the company's effort to streamline operations.",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-03T13:06:13Z",
       "source": "IntelliNews",
       "url": "https://finance.yahoo.com/small-business/articles/parcel-delivery-consolidation-redraws-map-130613278.html"
-    },
-    {
-      "title": "UPS Vs. FedEx: Whose Margin Push Is Working Better?",
-      "summary": "If you own United Parcel Service for its dividend, the question worth asking is whether its push into more profitable kinds of delivery is paying off yet, and whether FedEx is doing the same thing better. So far, UPS's push shows up inside its package business but not in the company as a whole. Its operating margin, the share of sales left after the costs of running the business, was lower than a year earlier in each of its last four quarters. FedEx's package margin has risen more steadily, alth",
-      "pub_date": "2026-12-03T11:17:23Z",
-      "source": "Trefis",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/ups-vs-fedex-whose-margin-111723508.html"
     }
   ]
 }
