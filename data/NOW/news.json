@@ -1,7 +1,42 @@
 {
   "ticker": "NOW",
-  "generated_at": "2026-12-07T05:44:58.168875+00:00",
+  "generated_at": "2026-12-07T21:18:26.617986+00:00",
   "items": [
+    {
+      "title": "Salesforce Just Stopped Reporting Agentforce Revenue. Here\u2019s What It Means for Shareholders",
+      "summary": "Salesforce beat earnings estimates, yet the stock sank after one number quietly vanished from the report. Investors now face a harder question: is the AI engine still accelerating, or is the new reporting hiding a slowdown?",
+      "pub_date": "2026-12-07T16:03:23Z",
+      "source": "24/7 Wall St.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/salesforce-just-stopped-reporting-agentforce-160323124.html"
+    },
+    {
+      "title": "ServiceNow Stock Hasn\u2019t Been This Cheap on Sales in 13 Years. Buy the Dip?",
+      "summary": "ServiceNow shares have shed nearly half their value this year, yet the business keeps growing and its AI targets keep climbing. One quiet number in the next earnings report could decide whether Wall Street or the market has it right.",
+      "pub_date": "2026-12-07T15:48:16Z",
+      "source": "24/7 Wall St.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/servicenow-stock-hasn-t-cheap-154816446.html"
+    },
+    {
+      "title": "Stanley Druckenmiller, Cathie Wood and Another Famous Investor Own Palantir. Here\u2019s Who Bought Recently",
+      "summary": "Key TakeawaysStanley Druckenmiller\u2019s family office opened a new Palantir (PLTR:NASDAQ) stake in Q3. Of the three famous investors who hold the stock, he was the only one buying.",
+      "pub_date": "2026-12-07T13:40:23Z",
+      "source": "TIKR",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/stanley-druckenmiller-cathie-wood-another-134023825.html"
+    },
+    {
+      "title": "ServiceNow Down 49%: What Would Its CEO Say?",
+      "summary": "If you own ServiceNow, you have watched the stock lose 49% of its value over the past year, counting dividends, while the S&P 500 gained about 8% on the same basis.",
+      "pub_date": "2026-12-07T11:18:34Z",
+      "source": "Trefis",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/servicenow-down-49-ceo-111834827.html"
+    },
+    {
+      "title": "Salesforce Sinks 11% After Hours as a Soft Q4 Guide Overshadows a Record $11.6 Billion Quarter",
+      "summary": "Key TakeawaysSalesforce shares fell about 11% in extended trading after its fourth-quarter revenue guide of up to $12. 29 billion missed the $12.",
+      "pub_date": "2026-12-07T10:05:22Z",
+      "source": "TIKR",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/salesforce-sinks-11-hours-soft-100522952.html"
+    },
     {
       "title": "5 Most Popular Cloud Computing Stocks Among Hedge Funds Heading into 2027",
       "summary": "Reuters reported on December 1, 2026 that the S&P 500 closed up 0.81% at 7,404.20 and the Nasdaq gained 1.31% to 24,800.05, as AI-linked shares extended their recovery into a third consecutive session. The agency tied November\u2019s steep drop to worries over circular financing, a leadership crisis at a leading chipmaker and Democratic gains in [\u2026]",
@@ -22,41 +57,6 @@
       "pub_date": "2026-12-04T17:05:37Z",
       "source": "TIKR",
       "url": "https://finance.yahoo.com/technology/articles/hubspot-ceo-software-becomes-arms-170537939.html"
-    },
-    {
-      "title": "ServiceNow (NOW) Positioned to Benefit from AI Adoption",
-      "summary": "Invesco Distributors, Inc., an investment management firm, released its third-quarter 2026 investor letter for \u201cInvesco Main Street Fund\u201d. The letter can be downloaded here. The Fund\u2019s Class A shares returned 2.50% at net asset value (NAV) in the third quarter of 2026 compared to 2.30% for the S&P 500 Index. Favorable stock selection in industrials, [\u2026]",
-      "pub_date": "2026-12-04T15:10:00Z",
-      "source": "Insider Monkey",
-      "url": "https://finance.yahoo.com/technology/ai/articles/servicenow-now-positioned-benefit-ai-151000840.html"
-    },
-    {
-      "title": "Bernstein Sees Palantir as \u201ca Potential $100B+ ARR Decision-Making Platform.\u201d Here\u2019s What It Takes",
-      "summary": "Key TakeawaysBernstein started Palantir at Outperform with a $274 target and sees a path to more than $100 billion of annual recurring revenue within 10 years. If the 2028 consensus lands, Palantir would then need about 23% growth a year, close to ServiceNow\u2019s pace today.",
-      "pub_date": "2026-12-04T12:29:43Z",
-      "source": "TIKR",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/bernstein-sees-palantir-potential-100b-122943028.html"
-    },
-    {
-      "title": "Datadog Just Dropped 14% in a Month. Is One AI Customer Really That Bad?",
-      "summary": "Key TakeawaysDatadog (DDOG) stock has fallen nearly 14% over the past month amid a broader software selloff and reduced spending from its largest AI customer. ServiceNow (NOW)also faced selling pressure despite reporting 21% subscription revenue growth.",
-      "pub_date": "2026-12-04T08:12:43Z",
-      "source": "TIKR",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/datadog-just-dropped-14-month-081243041.html"
-    },
-    {
-      "title": "Zero Debt at 15x Earnings: Inside the Payroll Stock Wall Street Missed",
-      "summary": "Investing.com and Yahoo Finance LLC may earn commission or revenue on some items through the links below.",
-      "pub_date": "2026-12-04T07:14:53Z",
-      "source": "Investing.com",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/zero-debt-15x-earnings-inside-071453805.html"
-    },
-    {
-      "title": "What Does ServiceNow (NOW) Gain From Real Time AI Agent Governance?",
-      "summary": "ServiceNow (NYSE:NOW) and Amazon Web Services expanded their AI partnership to real time governance for multi platform AI agents. The move connects ServiceNow's Super Intelligence Control Tower with AWS Bedrock AgentCore to coordinate AI agent oversight. Enterprises can now centrally define, enforce, and audit AI agent policies with immediate detection of policy violations across systems. The new real time AI agent governance link between ServiceNow and AWS only tells part of the story for...",
-      "pub_date": "2026-12-04T02:14:32Z",
-      "source": "Simply Wall St.",
-      "url": "https://finance.yahoo.com/technology/ai/articles/does-servicenow-now-gain-real-021432322.html"
     }
   ]
 }

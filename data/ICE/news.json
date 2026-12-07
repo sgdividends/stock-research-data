@@ -1,7 +1,28 @@
 {
   "ticker": "ICE",
-  "generated_at": "2026-12-07T05:44:43.870358+00:00",
+  "generated_at": "2026-12-07T21:18:06.346276+00:00",
   "items": [
+    {
+      "title": "What the New Shift to 23/5 Trading Means for You and Your Portfolio",
+      "summary": "The NYSE and Nasdaq launched overnight trading on Sunday, December 6. Here's what to know before you trade after hours.",
+      "pub_date": "2026-12-07T12:56:14Z",
+      "source": "Kiplinger",
+      "url": "https://finance.yahoo.com/markets/options/articles/major-shift-23-5-trading-134243751.html"
+    },
+    {
+      "title": "5 Financial Stocks to Watch as CFTC Finalizes Prediction Market Rules",
+      "summary": "Robinhood, Interactive Brokers, CME, Coinbase and ICE may gain as the CFTC sets a clearer framework for event contracts.",
+      "pub_date": "2026-12-07T11:48:00Z",
+      "source": "Zacks",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/5-financial-stocks-watch-cftc-114800686.html"
+    },
+    {
+      "title": "The Zacks Analyst Blog Highlights Intercontinental Exchange, Nasdaq, Coinbase, CME Group and Robinhood",
+      "summary": "Intercontinental Exchange, Nasdaq, Coinbase, CME Group and Robinhood are included in this Analyst Blog.",
+      "pub_date": "2026-12-07T07:50:00Z",
+      "source": "Zacks",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-intercontinental-075000335.html"
+    },
     {
       "title": "5 Stocks to Watch as Tokenized Securities Gain Market Momentum",
       "summary": "ICE, NDAQ, COIN, CME and HOOD could benefit as tokenized securities reshape trading, settlement and investor access. What is driving their opportunities?",
@@ -24,13 +45,6 @@
       "url": "https://finance.yahoo.com/markets/stocks/articles/3-stocks-riding-shift-23-151434248.html"
     },
     {
-      "title": "What the Major Shift to 23/5 Trading This Sunday Means for You and Your Portfolio",
-      "summary": "The NYSE and Nasdaq are launching an overnight trading session starting this Sunday, December 6. Here's what to know before trading after hours.",
-      "pub_date": "2026-12-04T13:42:43Z",
-      "source": "Kiplinger",
-      "url": "https://finance.yahoo.com/markets/options/articles/major-shift-23-5-trading-134243751.html"
-    },
-    {
       "title": "Can Extended Trading and Treasury Clearing Boost CME Group's Growth?",
       "summary": "CME's planned Treasury clearing launch and record trading volumes could open new revenue opportunities. Can capital efficiencies help sustain growth?",
       "pub_date": "2026-12-03T16:20:00Z",
@@ -43,20 +57,6 @@
       "pub_date": "2026-12-03T14:50:27Z",
       "source": "Barchart",
       "url": "https://finance.yahoo.com/markets/stocks/articles/intercontinental-exchange-stock-ice-outperforming-145027613.html"
-    },
-    {
-      "title": "Should Broader Client Adoption Require Action From ICE Stock Investors?",
-      "summary": "Societe Generale Americas Securities, LLC expanded its use of ICE Clear Credit to include single name CDS clearing for clients, while Revolution Mortgage renewed and broadened its adoption of Intercontinental Exchange's Encompass and eClose tools to support more digital mortgage workflows. The combination of deeper CDS clearing activity with Societe Generale and a larger Encompass footprint at Revolution Mortgage indicates that Intercontinental Exchange is handling more transaction flows and...",
-      "pub_date": "2026-12-03T02:13:37Z",
-      "source": "Simply Wall St.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/broader-client-adoption-require-action-021337569.html"
-    },
-    {
-      "title": "Intercontinental Exchange (ICE) Plans 15 Wind Futures Contracts For December 2026",
-      "summary": "Intercontinental Exchange (NYSE: ICE) plans to launch 15 cash-settled wind futures contracts on December 14, 2026. The contracts will reference wind power output indices for multiple European countries, linking derivatives to renewable generation data. ICE aims to extend its energy markets into climate-driven contracts as participants seek tools tied to renewable energy variability. This new wind futures launch is only one piece of what is changing for Intercontinental Exchange as a...",
-      "pub_date": "2026-12-02T21:18:21Z",
-      "source": "Simply Wall St.",
-      "url": "https://finance.yahoo.com/energy/articles/intercontinental-exchange-ice-plans-15-211821352.html"
     }
   ]
 }

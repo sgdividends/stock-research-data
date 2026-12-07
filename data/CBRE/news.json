@@ -1,7 +1,14 @@
 {
   "ticker": "CBRE",
-  "generated_at": "2026-12-07T05:44:18.335560+00:00",
+  "generated_at": "2026-12-07T21:17:32.242712+00:00",
   "items": [
+    {
+      "title": "Another data center is coming to Georgia. How many are in the state?",
+      "summary": "Google announced another data center project in Georgia, expanding their presence in the state. How many data centers call Georgia home?",
+      "pub_date": "2026-12-07T20:57:41Z",
+      "source": "USA TODAY",
+      "url": "https://finance.yahoo.com/technology/articles/another-data-center-coming-georgia-205741722.html"
+    },
     {
       "title": "\u2018Alone, together\u2019: The world\u2019s largest architecture firm on why AI is making offices more valuable, not less",
       "summary": "Jordan Goldstein, Gensler\u2019s co-CEO, told Fortune that workers may operate in an \u201cagentic way,\u201d but they still want, and benefit from, being around others.",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-01T16:25:51Z",
       "source": "CRE Daily",
       "url": "https://finance.yahoo.com/real-estate/articles/cabot-buys-1-7m-sf-162551156.html"
-    },
-    {
-      "title": "Trophy Office Thrives While Commodity Space Lags, Op-Ed Says",
-      "summary": "CenterSquare's Patrick Wilson says trophy office space is tightening while commodity buildings struggle, citing Colliers and CBRE data.",
-      "pub_date": "2026-12-01T16:16:58Z",
-      "source": "CRE Daily",
-      "url": "https://finance.yahoo.com/real-estate/articles/trophy-office-thrives-while-commodity-161658050.html"
     }
   ]
 }
