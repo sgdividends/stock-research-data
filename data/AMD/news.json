@@ -1,7 +1,21 @@
 {
   "ticker": "AMD",
-  "generated_at": "2026-12-06T22:35:00.510506+00:00",
+  "generated_at": "2026-12-07T05:44:10.848310+00:00",
   "items": [
+    {
+      "title": "NVDA Vs. AMD: Why This Analyst Sees Nvidia Maintaining Its AI Chip Dominance Over AMD",
+      "summary": "Analyst Paul Meeks highlighted Nvidia's link in the broader technology ecosystem and strong demand.",
+      "pub_date": "2026-12-07T05:15:49Z",
+      "source": "Stocktwits",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nvda-vs-amd-why-analyst-051549110.html"
+    },
+    {
+      "title": "$1,000 in AMD 10 Years Ago Is Worth $52,889 Today. $1,000 in the S&P 500? Just $3,329",
+      "summary": "Key Takeaways$1,000 put into AMD on Dec. 2, 2016 was worth $52,889 at the Nov.",
+      "pub_date": "2026-12-07T00:50:16Z",
+      "source": "TIKR",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/1-000-amd-10-years-005016960.html"
+    },
     {
       "title": "Musk Says Anthropic\u2019s Founders Left OpenAI Because They \u201cDidn\u2019t Trust Sam Altman for Good Reason.\u201d Microsoft Backs OpenAI",
       "summary": "Key TakeawaysElon Musk said on Nov. 6 that Anthropic\u2019s founders left OpenAI because they didn\u2019t trust Sam Altman, and Anthropic CEO Dario Amodei has said much the same himself.",
@@ -43,20 +57,6 @@
       "pub_date": "2026-12-05T20:22:04Z",
       "source": "TIKR",
       "url": "https://finance.yahoo.com/markets/stocks/articles/intel-45-doubling-server-chip-202204035.html"
-    },
-    {
-      "title": "Intel Lost 39% in Three Months. Its Data Center Sales Just Grew 78%",
-      "summary": "Key TakeawaysIntel fell 7. 2% on Friday as a Wall Street Journal report on OpenAI\u2019s revenue shortfall hit chip stocks, extending a 38.",
-      "pub_date": "2026-12-05T20:21:35Z",
-      "source": "TIKR",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/intel-lost-39-three-months-202135041.html"
-    },
-    {
-      "title": "Advanced Micro Devices (AMD) Grapples With AI Demand Questions After A Major Customer Misses By 20%",
-      "summary": "Advanced Micro Devices (NasdaqGS:AMD) shares dropped after reports that OpenAI missed internal revenue targets by about 20% in recent months. The reported revenue shortfall has raised concerns about OpenAI's spending plans for AI infrastructure capacity tied to high-performance chips. Investors questioned demand assumptions for AMD's Instinct accelerators and Helios rack systems that were linked to OpenAI related workloads. The OpenAI revenue miss and potential impact on AMD's AI chip demand...",
-      "pub_date": "2026-12-05T18:08:52Z",
-      "source": "Simply Wall St.",
-      "url": "https://finance.yahoo.com/technology/ai/articles/advanced-micro-devices-amd-grapples-180852048.html"
     }
   ]
 }

@@ -1,7 +1,14 @@
 {
   "ticker": "STX",
-  "generated_at": "2026-12-06T22:36:31.075172+00:00",
+  "generated_at": "2026-12-07T05:45:14.125506+00:00",
   "items": [
+    {
+      "title": "Goldman Warns of \u201cNot Enough Data Center Shells\u201d by 2028. Micron Has 75% of 2027 Sold",
+      "summary": "Key TakeawaysMicron stock fell 14% on Nov. 20, after a Goldman Sachs note warned of too many chips and too few data center buildings by 2028.",
+      "pub_date": "2026-12-06T23:35:15Z",
+      "source": "TIKR",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/goldman-warns-not-enough-data-233515116.html"
+    },
     {
       "title": "Micron Is Down 11% in a Month. Goldman Sachs Just Upgraded It to Buy With a $1,100 Target. Can MU Get Back to $800?",
       "summary": "Memory stocks cracked on AI spending fears, a NAND price warning and an OpenAI revenue miss, yet Goldman just flipped bullish on Micron. One upcoming earnings report could decide whether the sell-off was a buying window or the start of something worse.",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-04T16:28:19Z",
       "source": "TIKR",
       "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-falls-5-openai-stalled-162819340.html"
-    },
-    {
-      "title": "Can Enterprise Storage Demand Diversify Seagate's Revenue Base?",
-      "summary": "STX is gaining momentum in enterprise storage as AI-driven demand, higher-capacity drives and deeper OEM engagement unlock growth beyond hyperscale customers.",
-      "pub_date": "2026-12-04T12:27:00Z",
-      "source": "Zacks",
-      "url": "https://finance.yahoo.com/technology/articles/enterprise-storage-demand-diversify-seagates-122700241.html"
     }
   ]
 }

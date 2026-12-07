@@ -1,11 +1,18 @@
 {
   "ticker": "CME",
-  "generated_at": "2026-12-06T22:35:16.368823+00:00",
+  "generated_at": "2026-12-07T05:44:21.331101+00:00",
   "items": [
     {
-      "title": "Stock Futures, 23-Hour Trading, the Fed, Nvidia\u2019s Huang, and Much More",
+      "title": "Trump Says US Economy Needs \u2018A Giant Rate Cut\u2019 \u2013 But Markets See Another Fed Hike Coming This Week",
+      "summary": "U.S. President Donald Trump said in a Sunday post on Truth Social that the Federal Reserve needs to act quickly amid a deflationary environment in the country.",
+      "pub_date": "2026-12-07T01:33:14Z",
+      "source": "Stocktwits",
+      "url": "https://finance.yahoo.com/economy/policy/articles/trump-says-us-economy-needs-013314903.html"
+    },
+    {
+      "title": "Stock Futures Edge Higher Ahead of Historic 23-Hour Trading Launch and Fed Week",
       "summary": "Futures are staying, 23-hour trading starts for five exchanges, the Fed meets, and Nvidia\u2019s CEO Jensen Huang heads back to Capitol Hill.",
-      "pub_date": "2026-12-06T21:04:00Z",
+      "pub_date": "2026-12-06T23:27:00Z",
       "source": "Barrons.com",
       "url": "https://www.barrons.com/articles/stock-futures-23-hour-trading-fed-rate-nvidia-huang-c7e39ef0?siteid=yhoof2&yptr=yahoo"
     },
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-04T17:00:00Z",
       "source": "Zacks",
       "url": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-watch-tokenized-securities-170000043.html"
-    },
-    {
-      "title": "BC-Lumber Futures",
-      "summary": "NEW YORK (AP) \u2014 Prices as of 4:05:00 PM Friday, December 04.Contract Open High Low Last Change Today's Volume Thursday's Volume  Jan 27 535.",
-      "pub_date": "2026-12-04T15:30:17Z",
-      "source": "Associated Press",
-      "url": "https://finance.yahoo.com/markets/commodities/articles/bc-lumber-futures-153017827.html"
     }
   ]
 }
