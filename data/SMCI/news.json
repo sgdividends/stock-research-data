@@ -1,7 +1,21 @@
 {
   "ticker": "SMCI",
-  "generated_at": "2026-12-07T21:18:42.522337+00:00",
+  "generated_at": "2026-12-08T09:25:58.158268+00:00",
   "items": [
+    {
+      "title": "NVDA Dips 14% In December: Nvidia Lawyer Reveals Chipmaker Did Not Inform OEMs After Blacklisting Megaspeed, Blocked Some Super Micro Deals",
+      "summary": "Tim Teter confirmed several blocked deals with server-computer provider Super Micro over concerns about the potential end users of the chipmaker\u2019s technology.",
+      "pub_date": "2026-12-08T02:43:28Z",
+      "source": "Stocktwits",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nvda-dips-14-december-nvidia-024328775.html"
+    },
+    {
+      "title": "Citi Just Cut Its Nvidia Target to $190 From $240. It Still Sees 45% Upside",
+      "summary": "Key TakeawaysCiti cut its Nvidia price target to $190 from $240 and kept its Buy rating. Almost all of the cut came from a lower multiple tied to Nvidia\u2019s governance problems.",
+      "pub_date": "2026-12-07T22:45:31Z",
+      "source": "TIKR",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/citi-just-cut-nvidia-target-224531665.html"
+    },
     {
       "title": "It\u2019s Another Ugly Day for Chip and Cloud Computing Stocks",
       "summary": "The \u201cpicks-and-shovels\u201d of the AI trade have taken a beating recently, and semiconductors, server manufacturers, and other stocks tied to the AI buildout are leading indexes lower again on Monday.",
@@ -43,20 +57,6 @@
       "pub_date": "2026-12-07T14:06:00Z",
       "source": "Zacks",
       "url": "https://finance.yahoo.com/markets/stocks/articles/smci-plunges-31-buy-sell-140600277.html"
-    },
-    {
-      "title": "NVIDIA misses filing deadline as investigation widens",
-      "summary": "Nvidia Corp (NASDAQ:NVDA, XETRA:NVD) has failed to file its quarterly report on time, as the chipmaker grapples with the fallout from the Jensen Huang affair. Shares were down over 5% in premarket trading on Monday. The company said in a regulatory filing on Friday that it could not submit its...",
-      "pub_date": "2026-12-07T13:53:00Z",
-      "source": "Proactive",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-misses-filing-deadline-investigation-135300890.html"
-    },
-    {
-      "title": "Taiwan Works With the US to Probe AI Servers Bound for China. Who\u2019s Exposed",
-      "summary": "Taiwan says several smuggling cases are already in the courts, and Washington is tightening its own rules. Of the three biggest U.S. names in AI servers, only one looks truly vulnerable, and it may not be the one you expect.",
-      "pub_date": "2026-12-07T12:48:58Z",
-      "source": "24/7 Wall St.",
-      "url": "https://finance.yahoo.com/technology/ai/articles/taiwan-works-us-probe-ai-124858038.html"
     }
   ]
 }

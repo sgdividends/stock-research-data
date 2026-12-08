@@ -1,7 +1,35 @@
 {
   "ticker": "NVDA",
-  "generated_at": "2026-12-07T21:18:27.879737+00:00",
+  "generated_at": "2026-12-08T09:25:47.421071+00:00",
   "items": [
+    {
+      "title": "Wall Street is sorting the AI trade by who can pay for it",
+      "summary": "Microsoft, Amazon, Google and Meta held up today while CoreWeave, Oracle, Nebius and IREN sold off. Deirdre Bosa explains why that split is about to get wider. With the Fed set to hike again this week, the neoclouds that borrow billions to buy Nvidia chips before they have customers are getting squeezed: Bloomberg Intelligence just cut its 2027-2030 neocloud spending forecast by 40%, CoreWeave's bonds were yielding around 18% versus 5% for Treasuries, and the company chose to dilute shareholders with a $3 billion stock sale instead.",
+      "pub_date": "2026-12-07T22:22:10Z",
+      "source": "Yahoo Finance Video",
+      "url": "https://finance.yahoo.com/video/wall-street-is-sorting-the-ai-trade-by-who-can-pay-for-it-222210093.html"
+    },
+    {
+      "title": "What Vance's call for stronger export controls could mean for open source AI",
+      "summary": "US Vice President JD Vance has called on Congress to establish stronger export controls around AI semiconductor chips in response to Nvidia (NVDA) CEO Jensen Huang's series of testimonies last week.\n\nIn the Loop Host Ejaaz Ahamadeen sits down with Deirdre Bosa to discuss what this signals about possible shifting tides in how the government views AI development.",
+      "pub_date": "2026-12-07T21:40:54Z",
+      "source": "Yahoo Finance Video",
+      "url": "https://finance.yahoo.com/video/what-vances-call-for-stronger-export-controls-could-mean-for-open-source-ai-214054553.html"
+    },
+    {
+      "title": "Wall Street is getting pickier about the AI build-out. Here's how.",
+      "summary": "CoreWeave (CRWV), Oracle (ORCL), Nebius (NBIS), and IREN (IREN) stocks are selling off on Monday as the AI build-out enters a more expensive \u2014 and selective \u2014 phase. Deirdre Bosa takes a closer look.",
+      "pub_date": "2026-12-07T21:38:21Z",
+      "source": "Yahoo Finance Video",
+      "url": "https://finance.yahoo.com/video/wall-street-is-getting-pickier-about-the-ai-build-out-heres-how-213821210.html"
+    },
+    {
+      "title": "Why Cerebras is partnering with Nvidia",
+      "summary": "Cerebras (CBRS) CEO Andrew Feldman joins Deirdre Bosa Live to discuss why they are partnering with Nvidia (NVDA) and AMD (AMD).",
+      "pub_date": "2026-12-07T21:29:15Z",
+      "source": "Yahoo Finance Video",
+      "url": "https://finance.yahoo.com/video/why-cerebras-is-partnering-with-nvidia-212915662.html"
+    },
     {
       "title": "Nvidia's 'secret agreement,' shareholder lawsuit send stock lower",
       "summary": "Nvidia stock faced additional headwinds on Monday.",
@@ -17,13 +45,6 @@
       "url": "https://finance.yahoo.com/video/where-investors-should-be-looking-for-opportunity-beyond-ai-184559962.html"
     },
     {
-      "title": "Jensen Huang's odds of exiting Nvidia again are nearly a coin flip as a key Nvidia filing deadline looms",
-      "summary": "Nvidia's stock has erased its comeback rally as bettors price a real chance Huang leaves again.",
-      "pub_date": "2026-12-07T17:56:47Z",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/article/jensen-huangs-odds-of-exiting-nvidia-again-are-nearly-a-coin-flip-as-a-key-nvidia-filing-deadline-looms-175647763.html"
-    },
-    {
       "title": "23 hours a day trading, Musk merger off the table, Nvidia's long and rocky road ahead",
       "summary": "The Market Hang Host and Founders ETFs Portfolio Manager Michael Monaghan and his panel of experts weigh in on stock trading extending to 23 hours a day and whether it's a precursor to AI agent trading. Plus, the panel discusses whether the deal is off the table for good or if the door remains open to a future merger between Elon Musk's two companies, Tesla (TSLA) and SpaceX (SPCX). \n\nToday's Market Hang features Yahoo Finance's Julie Hyman, CS McKee Senior Portfolio Manager Mario Tufano, Slatestone Wealth Chief Equity Strategist Erin Gibbs, and Tema ETFs Chief Investment Strategist Paisley Nardini.",
       "pub_date": "2026-12-07T18:37:45Z",
@@ -36,27 +57,6 @@
       "pub_date": "2026-12-07T18:35:48Z",
       "source": "Yahoo Finance Video",
       "url": "https://finance.yahoo.com/video/should-investors-expect-nvidia-stock-to-suffer-further-183548105.html"
-    },
-    {
-      "title": "Former Intel CEO Brian Krzanich has a message for Nvidia's Jensen Huang after his own scandal",
-      "summary": "Some helpful advice to Jensen Huang from a top tech exec that has been there.",
-      "pub_date": "2026-12-07T16:04:50Z",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/article/former-intel-ceo-brian-krzanich-has-a-message-for-nvidias-jensen-huang-after-his-own-scandal-160450371.html"
-    },
-    {
-      "title": "CoreWeave, Nebius, and Iren stocks sink as analyst cuts neocloud spending forecast",
-      "summary": "Neocloud stocks fell on Monday as the AI trade remained under pressure.",
-      "pub_date": "2026-12-07T15:50:17Z",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/article/coreweave-nebius-and-iren-stocks-sink-as-analyst-cuts-neocloud-spending-forecast-155017936.html"
-    },
-    {
-      "title": "A Fed tightening cycle could be bigger risk to stocks, AI trade",
-      "summary": "Yahoo Finance Executive Editor Brian Sozzi turns his attention to the Federal Reserve's next policy meeting this week, which investors expect to conclude with a hike in interest rates.",
-      "pub_date": "2026-12-07T15:41:03Z",
-      "source": "Yahoo Finance Video",
-      "url": "https://finance.yahoo.com/video/a-fed-tightening-cycle-could-be-bigger-risk-to-stocks-ai-trade-154103827.html"
     }
   ]
 }

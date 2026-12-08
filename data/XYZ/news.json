@@ -1,7 +1,14 @@
 {
   "ticker": "XYZ",
-  "generated_at": "2026-12-07T21:19:03.610508+00:00",
+  "generated_at": "2026-12-08T09:26:16.071299+00:00",
   "items": [
+    {
+      "title": "BlackRock and Fidelity line up behind Bitcoin's quantum fix",
+      "summary": "Bitcoin developers set a January deadline for quantum-resistant signatures, and some of Wall Street\u2019s biggest names promise to help.",
+      "pub_date": "2026-12-07T23:27:54Z",
+      "source": "TheStreet",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/blackrock-fidelity-line-behind-bitcoins-232754776.html"
+    },
     {
       "title": "BlackRock, Coinbase and Galaxy Throw Weight Behind Bitcoin Quantum Defense Plan",
       "summary": "The Bitcoin Security Consortium pledged to fund, review and test developers' plan to add post-quantum signatures, while respecting Bitcoin's open development process.",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-04T16:08:56Z",
       "source": "Investor's Business Daily",
       "url": "https://www.investors.com/research/americas-greatest-opportunities-block-xyz-stock-buy-points-breakout/?src=A00220&yptr=yahoo"
-    },
-    {
-      "title": "AI-related job cuts resurge in November",
-      "summary": "Layoffs tied to AI spiked after three relatively quiet months, amid a growing debate over the technology's impact on the workforce.",
-      "pub_date": "2026-12-03T20:13:22Z",
-      "source": "CFO Dive",
-      "url": "https://finance.yahoo.com/technology/ai/articles/ai-related-job-cuts-resurge-201322283.html"
     }
   ]
 }

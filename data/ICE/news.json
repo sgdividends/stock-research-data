@@ -1,7 +1,14 @@
 {
   "ticker": "ICE",
-  "generated_at": "2026-12-07T21:18:06.346276+00:00",
+  "generated_at": "2026-12-08T09:25:30.788448+00:00",
   "items": [
+    {
+      "title": "Intercontinental Exchange (ICE) To Accept USDC For Crypto Futures Margin",
+      "summary": "Intercontinental Exchange (NYSE: ICE) plans to accept USDC stablecoin as margin collateral for cryptocurrency futures trades. The new setup will allow near real-time margin payments, including outside traditional banking hours, for eligible clearing members. ICE aims to use USDC funding to reduce collateral shortfalls and broaden payment options for digital asset futures participants. The shift to USDC margin for crypto futures is only one piece of what this clearing move could mean for ICE...",
+      "pub_date": "2026-12-08T03:22:46Z",
+      "source": "Simply Wall St.",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/intercontinental-exchange-ice-accept-usdc-032246322.html"
+    },
     {
       "title": "What the New Shift to 23/5 Trading Means for You and Your Portfolio",
       "summary": "The NYSE and Nasdaq launched overnight trading on Sunday, December 6. Here's what to know before you trade after hours.",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-03T16:20:00Z",
       "source": "Zacks",
       "url": "https://finance.yahoo.com/markets/options/articles/extended-trading-treasury-clearing-boost-162000427.html"
-    },
-    {
-      "title": "Intercontinental Exchange Stock: Is ICE Outperforming the Financial Services Sector?",
-      "summary": "Over the past year, Intercontinental Exchange has underperformed the Financial Services sector, and analysts remain somewhat bullish on the stock.",
-      "pub_date": "2026-12-03T14:50:27Z",
-      "source": "Barchart",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/intercontinental-exchange-stock-ice-outperforming-145027613.html"
     }
   ]
 }

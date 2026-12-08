@@ -1,7 +1,14 @@
 {
   "ticker": "ABBV",
-  "generated_at": "2026-12-07T21:17:15.617013+00:00",
+  "generated_at": "2026-12-08T09:24:51.265995+00:00",
   "items": [
+    {
+      "title": "Health Care Roundup: Market Talk",
+      "summary": "Find insights on Genmab\u2019s co-developed lymphoma drug, Roche\u2019s Gazyva drug and more in the latest Market Talks from the Health Care sector.",
+      "pub_date": "2026-12-07T22:05:00Z",
+      "source": "The Wall Street Journal",
+      "url": "https://www.wsj.com/business/health-care-roundup-market-talk-6d4eca81?siteid=yhoof2&yptr=yahoo"
+    },
     {
       "title": "AbbVie Stocks Rise Despite FDA Feedback Delaying Epcoritamab Filing",
       "summary": "AbbVie and Genmab will commission an independent review of Phase 3 lymphoma data before a U.S. submission, with no new date.",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-07T13:14:14Z",
       "source": "Market Exclusive",
       "url": "https://finance.yahoo.com/healthcare/articles/weekly-roundup-cannabis-sector-psychedelic-131414086.html"
-    },
-    {
-      "title": "Genmab Stock Down on FDA Feedback for AbbVie-Partnered Cancer Drug",
-      "summary": "GMAB's Epkinly filing faces a delay after FDA feedback; find out what the additional data review means for its label expansion.",
-      "pub_date": "2026-12-07T12:27:00Z",
-      "source": "Zacks",
-      "url": "https://finance.yahoo.com/healthcare/articles/genmab-stock-down-fda-feedback-122700850.html"
     }
   ]
 }
