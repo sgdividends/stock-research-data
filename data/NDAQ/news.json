@@ -1,7 +1,14 @@
 {
   "ticker": "NDAQ",
-  "generated_at": "2026-12-08T09:25:45.500850+00:00",
+  "generated_at": "2026-12-08T22:57:10.295419+00:00",
   "items": [
+    {
+      "title": "Wall Street After Dark: Nasdaq Opens the 23-Hour Market",
+      "summary": "Nasdaq and other exchanges launched 23-hour, five-day trading on Dec. 6, challenging private overnight venues, while brokerages like Schwab, Robinhood and Interactive Brokers take different approaches to the new sessions.",
+      "pub_date": "2026-12-07T18:05:00Z",
+      "source": "MarketBeat",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-dark-nasdaq-opens-180500845.html"
+    },
     {
       "title": "The Zacks Analyst Blog Highlights Intercontinental Exchange, Nasdaq, Coinbase, CME Group and Robinhood",
       "summary": "Intercontinental Exchange, Nasdaq, Coinbase, CME Group and Robinhood are included in this Analyst Blog.",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-04T15:14:34Z",
       "source": "Simply Wall St.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/3-stocks-riding-shift-23-151434248.html"
-    },
-    {
-      "title": "Nasdaq Charged $8 Million Civil Penalty by US SEC for Not Complying With Listing Rules for Microcap IPOs",
-      "summary": "Nasdaq (NDAQ) will pay $8 million to settle Securities and Exchange Commission charges that it faile",
-      "pub_date": "2026-12-04T14:44:19Z",
-      "source": "MT Newswires",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-charged-8-million-civil-144419854.html"
     }
   ]
 }

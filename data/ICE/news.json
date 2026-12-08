@@ -1,7 +1,21 @@
 {
   "ticker": "ICE",
-  "generated_at": "2026-12-08T09:25:30.788448+00:00",
+  "generated_at": "2026-12-08T22:56:53.574440+00:00",
   "items": [
+    {
+      "title": "NYSE owner wants a dollar that works when banks don't",
+      "summary": "ICE wants brokers to be able to take Circle\u2019s USDC as margin, starting with crypto futures.",
+      "pub_date": "2026-12-08T20:00:00Z",
+      "source": "TheStreet",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/nyse-owner-wants-dollar-works-200000713.html"
+    },
+    {
+      "title": "Intercontinental Exchange To Accept USDC Stablecoin As Collateral",
+      "summary": "Intercontinental Exchange (NYSE: $ICE) will allow customers to use Circle\u2019s (NYSE: $CRCL) USDC stablecoin (CR...",
+      "pub_date": "2026-12-08T15:12:00Z",
+      "source": "CryptoProwl",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/intercontinental-exchange-accept-usdc-stablecoin-151200013.html"
+    },
     {
       "title": "Intercontinental Exchange (ICE) To Accept USDC For Crypto Futures Margin",
       "summary": "Intercontinental Exchange (NYSE: ICE) plans to accept USDC stablecoin as margin collateral for cryptocurrency futures trades. The new setup will allow near real-time margin payments, including outside traditional banking hours, for eligible clearing members. ICE aims to use USDC funding to reduce collateral shortfalls and broaden payment options for digital asset futures participants. The shift to USDC margin for crypto futures is only one piece of what this clearing move could mean for ICE...",
@@ -43,20 +57,6 @@
       "pub_date": "2026-12-04T15:17:28Z",
       "source": "Yahoo Finance Video",
       "url": "https://finance.yahoo.com/video/the-us-lost-6000-jobs-in-november-the-fed-will-hike-anyway-151728182.html"
-    },
-    {
-      "title": "3 Stocks Riding The Shift To 23 Hour US Market Trading",
-      "summary": "Wall Street is about to feel more like a 24-hour airport than a 9:30 to 4:00 office. With major U.S. exchanges moving toward 23/5 trading, prices can react to overseas headlines while most investors are still asleep. That shift could create fresh openings for those watching the right tickers. This article walks through 3 stocks exposed to the extended-hours story and explains how that link might matter to your portfolio decisions. The three stocks below are only a small sample of what sits...",
-      "pub_date": "2026-12-04T15:14:34Z",
-      "source": "Simply Wall St.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/3-stocks-riding-shift-23-151434248.html"
-    },
-    {
-      "title": "Can Extended Trading and Treasury Clearing Boost CME Group's Growth?",
-      "summary": "CME's planned Treasury clearing launch and record trading volumes could open new revenue opportunities. Can capital efficiencies help sustain growth?",
-      "pub_date": "2026-12-03T16:20:00Z",
-      "source": "Zacks",
-      "url": "https://finance.yahoo.com/markets/options/articles/extended-trading-treasury-clearing-boost-162000427.html"
     }
   ]
 }

@@ -1,7 +1,14 @@
 {
   "ticker": "TECH",
-  "generated_at": "2026-12-08T09:26:02.641359+00:00",
+  "generated_at": "2026-12-08T22:57:28.465860+00:00",
   "items": [
+    {
+      "title": "Rocket Companies Stock Climbs as JPMorgan Upgrades It",
+      "summary": "The call comes days after Rocket joined the S&P 500",
+      "pub_date": "2026-12-08T20:08:23Z",
+      "source": "GuruFocus.com",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/rocket-companies-stock-climbs-jpmorgan-200823435.html"
+    },
     {
       "title": "Merck (MRK) Faces New Lung Cancer Pressure After Rival Reports 30% Lower Progression or Death Risk",
       "summary": "Merck (NYSE:MRK) has closed its US$11.3b acquisition of Bio-Techne Corporation, expanding its Life Science business footprint. The deal brings Bio-Techne's technologies in spatial biology, multi-omics, proteomics, precision diagnostics, and cell and gene therapy under Merck. Management expects the transaction to be immediately accretive to both sales growth and EBITDA margin for the combined Life Science unit. The completed Bio-Techne acquisition reshapes Merck's life science mix beyond...",
@@ -50,13 +57,6 @@
       "pub_date": "2026-11-23T15:08:42Z",
       "source": "Insider Monkey",
       "url": "https://finance.yahoo.com/healthcare/articles/makes-bio-techne-tech-good-150842671.html"
-    },
-    {
-      "title": "Are Wall Street Analysts Predicting Bio-Techne Stock Will Climb or Sink?",
-      "summary": "Bio-Techne has outperformed the broader market over the past year, but analysts are cautious about the stock\u2019s prospects.",
-      "pub_date": "2026-11-19T12:15:49Z",
-      "source": "Barchart",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-analysts-predicting-bio-121549178.html"
     }
   ]
 }
