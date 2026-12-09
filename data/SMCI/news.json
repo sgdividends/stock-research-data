@@ -1,6 +1,6 @@
 {
   "ticker": "SMCI",
-  "generated_at": "2026-12-08T22:57:24.816880+00:00",
+  "generated_at": "2026-12-09T09:03:29.403329+00:00",
   "items": [
     {
       "title": "Justice Department indicts Chinese executive in Nvidia chip smuggling case",
@@ -15,6 +15,13 @@
       "pub_date": "2026-12-08T19:37:26Z",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/markets/article/nvidias-legal-headache-may-only-be-beginning-expert-193726679.html"
+    },
+    {
+      "title": "Why Super Micro Computer Stock Slumped Today",
+      "summary": "Two former employees of the company were indicted by federal prosecutors.",
+      "pub_date": "2026-12-08T22:52:18Z",
+      "source": "Motley Fool",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/why-super-micro-computer-stock-225218242.html"
     },
     {
       "title": "U.S. Accuses Chinese Executive of Helping Megaspeed Divert Nvidia Chips",
@@ -38,25 +45,18 @@
       "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-08-2026/card/stocks-to-watch-nvidia-spacex-toll-brothers-Uiz6iFvXkGxuY8QCZwAy?siteid=yhoof2&yptr=yahoo"
     },
     {
+      "title": "Nvidia\u2019s China Problem Just Got Worse With a New DOJ Indictment",
+      "summary": "A Chinese CEO conspired to illegally buy Nvidia chips on behalf of Megaspeed, according to an updated Department of Justice indictment.",
+      "pub_date": "2026-12-08T21:23:00Z",
+      "source": "Barrons.com",
+      "url": "https://www.barrons.com/articles/megaspeed-ally-worked-to-divert-chips-to-china-doj-alleges-nvidia-stock-falls-ae02a67f?siteid=yhoof2&yptr=yahoo"
+    },
+    {
       "title": "Super Micro Computer vs. Dell: Which AI Server Stock Is the Better Buy?",
       "summary": "The choice comes down to how you feel about Super Micro Computer's accounting practices.",
       "pub_date": "2026-12-08T21:20:02Z",
       "source": "Motley Fool",
       "url": "https://finance.yahoo.com/technology/ai/articles/super-micro-computer-vs-dell-212002359.html"
-    },
-    {
-      "title": "Nvidia Stock Is \u201cNot Coming Back,\u201d Warns Dan Nathan. Gene Munster Sees 80% Growth. Who\u2019s Right?",
-      "summary": "Key TakeawaysNvidia has lost more than $2 trillion of market value since October. Dan Nathan called it dead money, and Gene Munster said it will grow 80% or better.",
-      "pub_date": "2026-12-08T21:05:33Z",
-      "source": "TIKR",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-not-coming-back-210533895.html"
-    },
-    {
-      "title": "Stocks Break Three-Day Losing Streak as Traders Shift Focus to Fed Rate Decision",
-      "summary": "A new survey showed that market figures expect the central bank to hike rates and do it once again in spring.",
-      "pub_date": "2026-12-08T21:02:34Z",
-      "source": "International Business Times",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/stocks-break-three-day-losing-210234885.html"
     }
   ]
 }

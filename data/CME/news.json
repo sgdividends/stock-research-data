@@ -1,6 +1,6 @@
 {
   "ticker": "CME",
-  "generated_at": "2026-12-08T22:56:30.136234+00:00",
+  "generated_at": "2026-12-09T09:02:26.869645+00:00",
   "items": [
     {
       "title": "Fed meeting live updates: Federal Reserve meets for final interest rate decision of 2026, with dot plot in focus",
@@ -8,6 +8,34 @@
       "pub_date": "2026-12-08T15:35:11Z",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/economy/live/fed-meeting-live-updates-federal-reserve-meets-for-final-interest-rate-decision-of-2026-with-dot-plot-in-focus-153511028.html"
+    },
+    {
+      "title": "Will Treasury Clearing Launch Change CME's (CME) Narrative",
+      "summary": "CME Group has launched CME Securities Clearing, an SEC registered clearing agency that has already processed its first U.S. Treasury transaction. It is built to support required central clearing of eligible cash Treasuries by December 31, 2026 and repo by June 30, 2027. The new clearing house allows eligible participants to offset margin across cash Treasuries, repo and CME Group interest rate futures. This could influence how capital costs and liquidity shape demand for the wider CME Group...",
+      "pub_date": "2026-12-09T06:13:47Z",
+      "source": "Simply Wall St.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/treasury-clearing-launch-change-cmes-061347842.html"
+    },
+    {
+      "title": "Dollar at 21-month peak before Fed, kiwi firms after RBNZ hike",
+      "summary": "SHANGHAI/SINGAPORE, Dec 9 (Reuters) - The dollar held near a 21-month high on Wednesday as markets awaited the Federal Reserve's interest rate decision later in the day, while the New Zealand dollar",
+      "pub_date": "2026-12-09T05:26:42Z",
+      "source": "Reuters",
+      "url": "https://finance.yahoo.com/markets/currencies/articles/dollar-21-month-peak-fed-052642363.html"
+    },
+    {
+      "title": "What Is CME Group (CME) Really Changing With Its New Treasury Clearing Arm?",
+      "summary": "CME Group (NasdaqGS:CME) has launched CME Securities Clearing as a new registered securities clearing agency for U.S. Treasuries. The service is positioned to clear U.S. Treasury repos and cash trades ahead of the SEC central clearing mandate taking effect. CME Securities Clearing is designed to let clients combine margin across futures, options, interest rate swaps and U.S. Treasury activity. CME Group's launch of CME Securities Clearing deserves to be weighed alongside the rest of our...",
+      "pub_date": "2026-12-09T04:28:48Z",
+      "source": "Simply Wall St.",
+      "url": "https://finance.yahoo.com/markets/options/articles/cme-group-cme-really-changing-042848789.html"
+    },
+    {
+      "title": "Fed\u2019s Final Rate Decision Of 2026: 25 Bps Rate Hike \u2018Almost Certain\u2019, Say Retail Traders In A Poll",
+      "summary": "According to a Stocktwits poll, 56% of retail investors predict the Federal Reserve will announce a 25-basis-point rate hike to bring the target funds rate to between 4.00% and 4.25%.",
+      "pub_date": "2026-12-09T01:58:22Z",
+      "source": "Stocktwits",
+      "url": "https://finance.yahoo.com/economy/policy/articles/fed-final-rate-decision-2026-015822166.html"
     },
     {
       "title": "Update: Dow Ends 3-Day Slide Ahead of Fed Rate Decision",
@@ -29,34 +57,6 @@
       "pub_date": "2026-12-08T19:16:03Z",
       "source": "decrypt",
       "url": "https://finance.yahoo.com/economy/policy/articles/fed-decide-interest-rates-tomorrow-191603870.html"
-    },
-    {
-      "title": "FOMC Seen Raising Rates at December Meeting, Watching Economic Projections",
-      "summary": "The Federal Open Market Committee is widely expected to lift its target range at its meeting this we",
-      "pub_date": "2026-12-08T18:35:15Z",
-      "source": "MT Newswires",
-      "url": "https://finance.yahoo.com/economy/policy/articles/fomc-seen-raising-rates-december-183515581.html"
-    },
-    {
-      "title": "CFTC Roundtable Puts 24/7 Derivatives Questions on the Agenda",
-      "summary": "The Dec. 15 public session separates questions about asset suitability, clearing and market operations; the agenda sets out topics for discussion, not a policy decision.",
-      "pub_date": "2026-12-08T15:59:05Z",
-      "source": "Forkast News",
-      "url": "https://finance.yahoo.com/markets/options/articles/cftc-roundtable-puts-24-7-155905859.html"
-    },
-    {
-      "title": "BC-Lumber Futures",
-      "summary": "NEW YORK (AP) \u2014 Prices as of 4:05:00 PM Tuesday, December 08.Contract Open High Low Last Change Today's Volume Monday's Volume  Jan 27 545.",
-      "pub_date": "2026-12-08T15:30:14Z",
-      "source": "Associated Press",
-      "url": "https://finance.yahoo.com/markets/commodities/articles/bc-lumber-futures-153014622.html"
-    },
-    {
-      "title": "Wall Street Futures Point Higher After Two Sessions of Losses as Investors Await Fed Decision: Dow Jones, S&P, Nasdaq",
-      "summary": "US stock index futures pointed towards a higher opening on Tuesday, with equities positioned to recover some ground following two consecutive sessions of substantial losses. Investors may seek to purchase shares at lower valuations following the recent market declines, with technology stocks potentially contributing to an initial recovery after concerns surrounding artificial intelligence investments weighed on the sector.",
-      "pub_date": "2026-12-08T14:07:29Z",
-      "source": "InvestorsHub",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-futures-point-higher-140729930.html"
     }
   ]
 }
