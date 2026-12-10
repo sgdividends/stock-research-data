@@ -1,62 +1,62 @@
 {
   "ticker": "INTC",
-  "generated_at": "2026-12-09T09:02:56.136425+00:00",
+  "generated_at": "2026-12-10T02:09:16.754146+00:00",
   "items": [
     {
-      "title": "INTC Stock Slides Overnight: Intel Sees Nvidia Taking AI Server CPU Share \u2014 But Bets AI Agents Could Double Its Opportunity",
-      "summary": "The firm sees AI agents eventually accounting for 50% of the server market, twice the 25% it expects for host chips.",
-      "pub_date": "2026-12-09T04:21:08Z",
-      "source": "Stocktwits",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/intc-stock-slides-overnight-intel-042108643.html"
+      "title": "The Fed's rate hike puts AI's debt-fueled boom under pressure",
+      "summary": "The AI boom is getting more expensive. The Federal Reserve's latest quarter-point rate hike adds pressure to an industry increasingly reliant on borrowed money to fund its massive data center build-out. As credit costs rise and lenders grow more cautious, pressure is mounting on neocloud companies like Nscale, with potential consequences for Nvidia (NVDA) and AI leaders such as Anthropic (ANT). Deirdre Bosa breaks down why the cost of money could become one of the biggest challenges facing the AI trade.\n\n",
+      "pub_date": "2026-12-09T22:05:45Z",
+      "source": "Yahoo Finance Video",
+      "url": "https://finance.yahoo.com/video/the-feds-rate-hike-puts-ais-debt-fueled-boom-under-pressure-220545128.html"
     },
     {
-      "title": "Intel Sees PC Weakness Into 2027 as Server Demand Outruns Supply",
-      "summary": "Intel (NASDAQ:INTC) expects its PC business to remain weak into 2027 while data center demand continues to outpace supply, an executive said during a discussion hosted by Wells Fargo. John Pitzer, Intel\u2019s corporate vice president of global treasury and investor relations, said the company\u2019s third-q",
-      "pub_date": "2026-12-08T21:12:16Z",
-      "source": "MarketBeat",
-      "url": "https://finance.yahoo.com/technology/articles/intel-sees-pc-weakness-2027-211216412.html"
-    },
-    {
-      "title": "What Is Intel (INTC) Bringing To Sovereign AI For Regulated Cloud Use?",
-      "summary": "Intel (NasdaqGS: INTC) announced a collaboration with Duality Technologies and Red Hat to support customer-controlled sovereign AI deployments. The partners are combining Intel confidential computing and trust services with Duality\u2019s privacy solutions and Red Hat hybrid cloud software for regulated sectors. The architecture is designed so enterprises can keep sensitive AI data and models encrypted and controlled even on external infrastructure using environment verification and post-quantum...",
-      "pub_date": "2026-12-08T21:11:33Z",
+      "title": "Core Scientific (CORZ) Names Brittany Miller COO For AI Data Center Push",
+      "summary": "Core Scientific (NasdaqGS:CORZ) appointed Brittany Miller as Chief Operating Officer to lead its data center expansion and AI infrastructure push. Miller brings leadership experience from NTT, Microsoft, and Intel, with a background in large scale cloud and data center operations. The new COO role is tied to Core Scientific's shift toward colocation and high performance computing services away from Bitcoin mining. Brittany Miller's appointment to lead AI and high performance computing build...",
+      "pub_date": "2026-12-10T01:17:45Z",
       "source": "Simply Wall St.",
-      "url": "https://finance.yahoo.com/technology/ai/articles/intel-intc-bringing-sovereign-ai-211133195.html"
+      "url": "https://finance.yahoo.com/technology/ai/articles/core-scientific-corz-names-brittany-011745233.html"
     },
     {
-      "title": "Nvidia stock posts 5th day of losses as Trump defends company, chip sector rebound fades",
-      "summary": "Nvidia stock was on pace to snap a four-day losing streak on Tuesday.",
-      "pub_date": "2026-12-08T13:38:34Z",
+      "title": "Intel Sees AI CPU Demand Surge, but Supply Constraints Threaten 2027 Growth",
+      "summary": "Intel (NASDAQ:INTC) continues to see strong demand for data center CPUs tied to artificial intelligence, but depleted inventories and production constraints will limit its ability to meet orders in the first half of 2027, Chief Financial Officer David Zinsner said at the Barclays TMT Conference. Zi",
+      "pub_date": "2026-12-09T22:12:35Z",
+      "source": "MarketBeat",
+      "url": "https://finance.yahoo.com/technology/ai/articles/intel-sees-ai-cpu-demand-221235526.html"
+    },
+    {
+      "title": "How Nvidia's chips move across the world",
+      "summary": "Nvidia chips travel the world before they end up in data centers.",
+      "pub_date": "2026-12-09T20:37:46Z",
       "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/article/nvidia-stock-poised-to-snap-4-day-losing-streak-as-trump-defends-company-chip-sector-rises-133924753.html"
+      "url": "https://finance.yahoo.com/technology/article/how-nvidias-chips-move-across-the-world-203746274.html"
     },
     {
-      "title": "\u2018It\u2019s like Tom Brady calling Raiders games\u2019: The conflict in government stock ownership",
-      "summary": "When the government owns part of a company, can it still regulate it fairly? On the latest episode of \u201cCNN Breaks It Down,\u201d CNN Senior Reporter Matt Egan explains why the incentives get murky. Go to cnn.com/BreaksItDown to watch.",
-      "pub_date": "2026-12-08T20:55:51Z",
-      "source": "CNN Business",
-      "url": "https://finance.yahoo.com/video/tom-brady-calling-raiders-games-205551243.html"
-    },
-    {
-      "title": "Intel Stocks Fall 4.90% in Chip Rout With No Company News Behind It",
-      "summary": "Intel has now fallen 11.8% across two sessions, extending a 44% three-month decline driven by PC weakness and manufacturing constraints.",
-      "pub_date": "2026-12-08T18:22:15Z",
-      "source": "GuruFocus.com",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/intel-stocks-fall-4-90-182215167.html"
-    },
-    {
-      "title": "The smartphone and PC market will continue to collapse in 2027",
-      "summary": "Smartphone and PC sales are set to continue declines in 2027.",
-      "pub_date": "2026-12-08T18:13:46Z",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/article/the-smartphone-and-pc-market-will-continue-to-collapse-in-2027-181346779.html"
-    },
-    {
-      "title": "Meta Wants 10% of AMD. That Alone Is a Compelling Reason to Buy the Stock",
-      "summary": "Meta can only collect its stake in AMD if it keeps buying chips and the stock keeps climbing. One investor sees that setup as a rare signal, and he keeps adding shares while rivals like Nvidia and Intel get passed over.",
-      "pub_date": "2026-12-08T17:45:36Z",
+      "title": "AMD Has More Than Doubled in 2026 and Just Climbed Another 4% on a Strong Day for Chip Stocks. Can the Stock Reach $500 by 2027?",
+      "summary": "AMD has left NVIDIA and Broadcom far behind this year, and its CEO just promised growth that doubles her own long-term model. Yet swelling inventory, sinking cash flow, and weak gaming sales give bears a case that could stall the climb.",
+      "pub_date": "2026-12-09T18:58:21Z",
       "source": "24/7 Wall St.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/meta-wants-10-amd-alone-174536060.html"
+      "url": "https://finance.yahoo.com/markets/stocks/articles/amd-more-doubled-2026-just-185821458.html"
+    },
+    {
+      "title": "Google says 13 quantum computers could break a bitcoin key in 21 seconds \u2014 the trick is when those machines will exist",
+      "summary": "If you own bitcoin, here's how far away the quantum threat really is.",
+      "pub_date": "2026-12-09T16:59:04Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/article/google-says-13-quantum-computers-could-break-a-bitcoin-key-in-21-seconds--the-trick-is-when-those-machines-will-exist-165904910.html"
+    },
+    {
+      "title": "BC-Most Active Stocks",
+      "summary": "NEW YORK (AP) \u2014 prices for the Nasdaq composite, NYSE and NYSE American listed most active stocks. Nasdaq most active stocks:Stock Name Volume High Low Last Change  Faraday Future Intel.",
+      "pub_date": "2026-12-09T15:33:14Z",
+      "source": "Associated Press",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/bc-most-active-stocks-153314832.html"
+    },
+    {
+      "title": "Nvidia stock poised to snap 5-day losing streak as investors await financial 10-Q report",
+      "summary": "Nvidia stock was poised to snap a 5-day losing streak on Wednesday as shares gained modestly.",
+      "pub_date": "2026-12-09T13:00:48Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/article/nvidia-stock-poised-to-snap-5-day-losing-streak-as-investors-await-financial-10-q-report-130215904.html"
     }
   ]
 }

@@ -1,7 +1,21 @@
 {
   "ticker": "NXPI",
-  "generated_at": "2026-12-09T09:03:13.787473+00:00",
+  "generated_at": "2026-12-10T02:09:35.216472+00:00",
   "items": [
+    {
+      "title": "ADI Surges 22.4% in a Year: Time to Buy, Sell or Hold the Stock?",
+      "summary": "Analog Devices' AI infrastructure demand, industrial recovery and high switching costs strengthen its growth prospects.",
+      "pub_date": "2026-12-09T14:24:00Z",
+      "source": "Zacks",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/adi-surges-22-4-time-142400148.html"
+    },
+    {
+      "title": "Can TXN's Embedded Processing Segment Sustain Its Recovery?",
+      "summary": "TXN's Embedded Processing recovery gains momentum as rising demand, a pending acquisition and improving factory utilization offer further growth potential.",
+      "pub_date": "2026-12-09T11:15:00Z",
+      "source": "Zacks",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/txns-embedded-processing-segment-sustain-111500717.html"
+    },
     {
       "title": "NXP Semiconductors (NXPI) Stock Dips While Market Gains: Key Facts",
       "summary": "In the latest trading session, NXP Semiconductors (NXPI) closed at $255.08, marking a -5.03% move from the previous day.",
@@ -43,20 +57,6 @@
       "pub_date": "2026-12-03T13:59:16Z",
       "source": "Investing.com",
       "url": "https://finance.yahoo.com/markets/stocks/articles/goldman-shuffles-chip-ratings-micron-135916467.html"
-    },
-    {
-      "title": "NXP Semiconductors Vs Micron: Which Stock Is The Better Buy?",
-      "summary": "NXP Semiconductors and Micron Technology are both bets that chips stay scarce enough for chipmakers to charge more. On the figures both companies report, Micron leads on almost every count, but that lead rests on a profit margin that was thin two years ago. Choosing between them comes down to how long scarce memory lasts.",
-      "pub_date": "2026-12-03T11:45:12Z",
-      "source": "Trefis",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/nxp-semiconductors-vs-micron-stock-114512877.html"
-    },
-    {
-      "title": "Will AI Accelerator Launch Change NXP Semiconductors' (NXPI) Narrative",
-      "summary": "Ezurio previously announced the GW16168, a USA made M.2 AI accelerator using NXP Semiconductors' Ara240 neural processing unit, offered with the GW11062 evaluation kit for on device AI workloads without cloud connectivity. This design win highlights demand for NXP Semiconductors' dedicated AI hardware in edge deployments, where customers want to keep inference local for latency, privacy and bandwidth reasons. Next, the focus shifts to how NXP Semiconductors' Ara240 powered edge AI...",
-      "pub_date": "2026-12-01T23:13:48Z",
-      "source": "Simply Wall St.",
-      "url": "https://finance.yahoo.com/technology/ai/articles/ai-accelerator-launch-change-nxp-231348865.html"
     }
   ]
 }

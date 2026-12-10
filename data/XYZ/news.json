@@ -1,7 +1,21 @@
 {
   "ticker": "XYZ",
-  "generated_at": "2026-12-09T09:03:46.162188+00:00",
+  "generated_at": "2026-12-10T02:09:58.750699+00:00",
   "items": [
+    {
+      "title": "Block Built a $3.24B Gross-Profit Ecosystem, But SoFi\u2019s Charter Saves $745M a Year",
+      "summary": "Two fintechs beat earnings within days of each other, and both want to be your one app for money. One runs on borrowers and AI bets, the other on a bank charter. Which structure holds up if credit turns?",
+      "pub_date": "2026-12-09T15:45:18Z",
+      "source": "24/7 Wall St.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/block-built-3-24b-gross-154518716.html"
+    },
+    {
+      "title": "Bitcoin Jumps as ETF Investors Buy the Dip",
+      "summary": "The price of bitcoin is back above $50,000 as it continues to recover from a weekend crash driven by fears of an AI breakthrough in cryptography.",
+      "pub_date": "2026-12-09T15:09:33Z",
+      "source": "The Wall Street Journal",
+      "url": "https://www.wsj.com/livecoverage/fed-meeting-interest-rates-12-09-2026/card/bitcoin-jumps-as-etf-investors-buy-the-dip-uLEuNefrDHI9FznWHC0w?siteid=yhoof2&yptr=yahoo"
+    },
     {
       "title": "Nearly 9,000 email addresses from Jack Dorsey\u2019s wallet app leaked",
       "summary": "A breach at shipping vendor AfterShip exposed 8,708 Bitkey customer emails and more than 1,100 street addresses.",
@@ -43,20 +57,6 @@
       "pub_date": "2026-12-07T23:27:54Z",
       "source": "TheStreet",
       "url": "https://finance.yahoo.com/markets/crypto/articles/blackrock-fidelity-line-behind-bitcoins-232754776.html"
-    },
-    {
-      "title": "Bitcoin rises on report of push to address quantum concerns backed by BlackRock and Fidelity",
-      "summary": "A nine-firm consortium said it will back Bitcoin developers' upgrade plans as Coinbase and Binance harden defenses.",
-      "pub_date": "2026-12-07T17:55:30Z",
-      "source": "Fortune",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-rises-report-push-address-175530728.html"
-    },
-    {
-      "title": "BlackRock, Coinbase and Galaxy Throw Weight Behind Bitcoin Quantum Defense Plan",
-      "summary": "The Bitcoin Security Consortium pledged to fund, review and test developers' plan to add post-quantum signatures, while respecting Bitcoin's open development process.",
-      "pub_date": "2026-12-07T17:46:04Z",
-      "source": "decrypt",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/blackrock-coinbase-galaxy-throw-weight-174604266.html"
     }
   ]
 }
