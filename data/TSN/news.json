@@ -1,7 +1,14 @@
 {
   "ticker": "TSN",
-  "generated_at": "2026-12-10T02:09:52.057486+00:00",
+  "generated_at": "2026-12-10T19:09:43.393327+00:00",
   "items": [
+    {
+      "title": "JBS, National Beef face wide-ranging USDA review",
+      "summary": "The move follows growing US government scrutiny of the country's beef supply chain under the Trump administration.",
+      "pub_date": "2026-12-10T18:18:18Z",
+      "source": "Just Food",
+      "url": "https://finance.yahoo.com/economy/policy/articles/jbs-national-beef-face-wide-122541799.html"
+    },
     {
       "title": "Tyson Foods (TSN) Stock Dips While Market Gains: Key Facts",
       "summary": "In the latest trading session, Tyson Foods (TSN) closed at $62.61, marking a -2.17% move from the previous day.",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-03T13:00:04Z",
       "source": "Zacks",
       "url": "https://finance.yahoo.com/markets/stocks/articles/know-beyond-why-tyson-foods-130004192.html"
-    },
-    {
-      "title": "Tyson takes steps to boost beef supply as production reset shows promise",
-      "summary": "The meat processor is projecting reduced operating losses for the segment after consolidating production to fewer plants earlier this year.",
-      "pub_date": "2026-12-01T12:06:00Z",
-      "source": "Supply Chain Dive",
-      "url": "https://finance.yahoo.com/economy/articles/tyson-takes-steps-boost-beef-120600031.html"
     }
   ]
 }

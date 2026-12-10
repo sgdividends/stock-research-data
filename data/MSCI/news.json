@@ -1,7 +1,14 @@
 {
   "ticker": "MSCI",
-  "generated_at": "2026-12-10T02:09:31.222701+00:00",
+  "generated_at": "2026-12-10T19:09:15.741200+00:00",
   "items": [
+    {
+      "title": "Is MSCI Inc. Stock Outperforming the Dow?",
+      "summary": "MSCI has outpaced the Dow Jones over the past year, with analysts maintaining a generally positive outlook on the stock.",
+      "pub_date": "2026-12-10T11:57:09Z",
+      "source": "Barchart",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/msci-inc-stock-outperforming-dow-115709956.html"
+    },
     {
       "title": "MSCI Just Removed Strategy Stock From Its Indexes. Here's the Contrarian Case for Buying MSTR Now.",
       "summary": "Index removal and a Bitcoin crash have sent Strategy stock plummeting.",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-01T22:00:00Z",
       "source": "TheStreet",
       "url": "https://finance.yahoo.com/markets/stocks/articles/strategy-stock-jumps-despite-msci-220000626.html"
-    },
-    {
-      "title": "Does MSCI Removal Change The Bull Case For Yellow Cake Stock (AIM:YCA)?",
-      "summary": "Yellow Cake, a listed uranium holding vehicle, was removed from the MSCI universe on 30 November after new rules excluded non operating, passive asset companies. This change could alter how index linked investors treat the stock. The MSCI deletion sharpens focus on Yellow Cake\u2019s structure as a fund like holder of uranium rather than an operating miner. This may reshape who owns the shares and how liquidity behaves around index tracking flows. We will now look at how Yellow Cake\u2019s index...",
-      "pub_date": "2026-12-01T21:10:49Z",
-      "source": "Simply Wall St.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/does-msci-removal-change-bull-211049892.html"
     }
   ]
 }

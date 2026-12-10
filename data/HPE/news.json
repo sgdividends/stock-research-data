@@ -1,7 +1,21 @@
 {
   "ticker": "HPE",
-  "generated_at": "2026-12-10T02:09:14.419747+00:00",
+  "generated_at": "2026-12-10T19:08:55.393300+00:00",
   "items": [
+    {
+      "title": "Hewlett Packard Enterprise Sees Networking Growth Accelerating as Supply Catches Up",
+      "summary": "Hewlett Packard Enterprise (NYSE:HPE) expects networking revenue growth to accelerate in the second half of the year as it works through component supply delays, Chief Strategy Officer Shannon Cross said during a discussion with Barclays analyst Tim Long. Cross said demand is strong across campus a",
+      "pub_date": "2026-12-10T16:14:33Z",
+      "source": "MarketBeat",
+      "url": "https://finance.yahoo.com/technology/articles/hewlett-packard-enterprise-sees-networking-161433542.html"
+    },
+    {
+      "title": "HPE Plunges 36% From Its 52-Week High: Hold or Fold the Stock?",
+      "summary": "Hewlett Packard Enterprise stock plunges 35.8% from its 52-week high, despite strong AI infrastructure growth and networking momentum.",
+      "pub_date": "2026-12-10T14:54:00Z",
+      "source": "Zacks",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/hpe-plunges-36-52-week-145400193.html"
+    },
     {
       "title": "How Nvidia's chips move across the world",
       "summary": "Nvidia chips travel the world before they end up in data centers.",
@@ -43,20 +57,6 @@
       "pub_date": "2026-12-09T12:26:46Z",
       "source": "TIKR",
       "url": "https://finance.yahoo.com/markets/stocks/articles/dell-real-winner-nvidia-says-122646542.html"
-    },
-    {
-      "title": "Super Micro Sinks 7% as Nvidia Lawyer Testifies It Was Able to \u201cBlock Several Super Micro Opportunities\u201d",
-      "summary": "Key TakeawaysSuper Micro fell 7% after Nvidia\u2019s top lawyer testified that Nvidia blocked several of its deals. That adds a supply risk, since GPU systems make up most of Super Micro\u2019s sales.",
-      "pub_date": "2026-12-08T16:29:22Z",
-      "source": "TIKR",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/super-micro-sinks-7-nvidia-162922076.html"
-    },
-    {
-      "title": "AVGO Set to Report Q4 Earnings: Buy, Sell or Hold Broadcom Stock?",
-      "summary": "Broadcom's Q4 earnings are likely to reflect robust AI accelerator and networking demand, but margin pressure and stretched valuation warrant caution.",
-      "pub_date": "2026-12-08T14:21:00Z",
-      "source": "Zacks",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/avgo-set-report-q4-earnings-142100497.html"
     }
   ]
 }

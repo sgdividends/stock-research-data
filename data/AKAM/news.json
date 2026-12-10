@@ -1,7 +1,14 @@
 {
   "ticker": "AKAM",
-  "generated_at": "2026-12-10T02:08:47.080111+00:00",
+  "generated_at": "2026-12-10T19:08:07.294579+00:00",
   "items": [
+    {
+      "title": "Will Nebius Partnership Help Cloudflare Capture Enterprise AI Demand?",
+      "summary": "NET partners with Nebius to expand its enterprise AI presence, combining edge networking, security and cloud infrastructure to support AI applications at scale.",
+      "pub_date": "2026-12-10T13:35:00Z",
+      "source": "Zacks",
+      "url": "https://finance.yahoo.com/technology/ai/articles/nebius-partnership-help-cloudflare-capture-133500445.html"
+    },
     {
       "title": "Cloudflare Sinks 7% as Crypto Backlash Spreads Breach Rumors: Company Says They Have \u201cZero Merit\u201d",
       "summary": "Key TakeawaysCloudflare shares fell 7% today after crypto backers angry at CEO Matthew Prince\u2019s Bitcoin warnings spread rumors of a breach, which the company says have \u201czero merit. \u201dFormer Binance CEO Changpeng Zhao named Akamai first among alternatives to Cloudflare, but no single customer made up 10% or more of Cloudflare\u2019s 2025 revenue.",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-07T15:09:12Z",
       "source": "Simply Wall St.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/akamai-technologies-akam-wins-ai-150912836.html"
-    },
-    {
-      "title": "Akamai Stock After AI Cloud Expansion Has The Bull Case Changed?",
-      "summary": "Akamai Technologies recently reported a new wave of enterprise deployments and multiphase capacity expansions across its cloud computing platform, with organizations using Akamai Cloud to run high-density AI compute, NVIDIA RTX PRO 6000 and Blackwell GPU instances, and real-time edge telemetry across sectors such as banking, hospitality, retail, manufacturing, and media. A notable shift is how large enterprises and AI developers are pairing Akamai\u2019s edge network, Kubernetes Engine, and...",
-      "pub_date": "2026-12-07T14:10:00Z",
-      "source": "Simply Wall St.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/akamai-stock-ai-cloud-expansion-141000325.html"
     }
   ]
 }

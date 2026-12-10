@@ -1,62 +1,62 @@
 {
   "ticker": "INTC",
-  "generated_at": "2026-12-10T02:09:16.754146+00:00",
+  "generated_at": "2026-12-10T19:08:58.495807+00:00",
   "items": [
     {
-      "title": "The Fed's rate hike puts AI's debt-fueled boom under pressure",
-      "summary": "The AI boom is getting more expensive. The Federal Reserve's latest quarter-point rate hike adds pressure to an industry increasingly reliant on borrowed money to fund its massive data center build-out. As credit costs rise and lenders grow more cautious, pressure is mounting on neocloud companies like Nscale, with potential consequences for Nvidia (NVDA) and AI leaders such as Anthropic (ANT). Deirdre Bosa breaks down why the cost of money could become one of the biggest challenges facing the AI trade.\n\n",
-      "pub_date": "2026-12-09T22:05:45Z",
-      "source": "Yahoo Finance Video",
-      "url": "https://finance.yahoo.com/video/the-feds-rate-hike-puts-ais-debt-fueled-boom-under-pressure-220545128.html"
-    },
-    {
-      "title": "Core Scientific (CORZ) Names Brittany Miller COO For AI Data Center Push",
-      "summary": "Core Scientific (NasdaqGS:CORZ) appointed Brittany Miller as Chief Operating Officer to lead its data center expansion and AI infrastructure push. Miller brings leadership experience from NTT, Microsoft, and Intel, with a background in large scale cloud and data center operations. The new COO role is tied to Core Scientific's shift toward colocation and high performance computing services away from Bitcoin mining. Brittany Miller's appointment to lead AI and high performance computing build...",
-      "pub_date": "2026-12-10T01:17:45Z",
-      "source": "Simply Wall St.",
-      "url": "https://finance.yahoo.com/technology/ai/articles/core-scientific-corz-names-brittany-011745233.html"
-    },
-    {
-      "title": "Intel Sees AI CPU Demand Surge, but Supply Constraints Threaten 2027 Growth",
-      "summary": "Intel (NASDAQ:INTC) continues to see strong demand for data center CPUs tied to artificial intelligence, but depleted inventories and production constraints will limit its ability to meet orders in the first half of 2027, Chief Financial Officer David Zinsner said at the Barclays TMT Conference. Zi",
-      "pub_date": "2026-12-09T22:12:35Z",
-      "source": "MarketBeat",
-      "url": "https://finance.yahoo.com/technology/ai/articles/intel-sees-ai-cpu-demand-221235526.html"
-    },
-    {
-      "title": "How Nvidia's chips move across the world",
-      "summary": "Nvidia chips travel the world before they end up in data centers.",
-      "pub_date": "2026-12-09T20:37:46Z",
+      "title": "Stock market sell-off wipes $1.5 trillion off Wall Street as Nvidia sinks to November low",
+      "summary": "Nearly every S&P 500 stock is falling as inflation and turmoil at Nvidia weigh on Wall Street.",
+      "pub_date": "2026-12-10T17:52:29Z",
       "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/article/how-nvidias-chips-move-across-the-world-203746274.html"
+      "url": "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html"
     },
     {
-      "title": "AMD Has More Than Doubled in 2026 and Just Climbed Another 4% on a Strong Day for Chip Stocks. Can the Stock Reach $500 by 2027?",
-      "summary": "AMD has left NVIDIA and Broadcom far behind this year, and its CEO just promised growth that doubles her own long-term model. Yet swelling inventory, sinking cash flow, and weak gaming sales give bears a case that could stall the climb.",
-      "pub_date": "2026-12-09T18:58:21Z",
+      "title": "Intel Slides 5% as Chip Stocks Extend Their Selloff, Leaving It Down 10% for the Week but Still Up 48% This Year",
+      "summary": "A Fed rate hike and jitters over AI financing are hammering semiconductors, yet Broadcom is rising while Applied Materials sinks. Intel's data center boom meets a stubborn PC slump, and the next earnings report could decide which side wins.",
+      "pub_date": "2026-12-10T18:05:04Z",
       "source": "24/7 Wall St.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/amd-more-doubled-2026-just-185821458.html"
+      "url": "https://finance.yahoo.com/markets/stocks/articles/intel-slides-5-chip-stocks-180504939.html"
     },
     {
-      "title": "Google says 13 quantum computers could break a bitcoin key in 21 seconds \u2014 the trick is when those machines will exist",
-      "summary": "If you own bitcoin, here's how far away the quantum threat really is.",
-      "pub_date": "2026-12-09T16:59:04Z",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/article/google-says-13-quantum-computers-could-break-a-bitcoin-key-in-21-seconds--the-trick-is-when-those-machines-will-exist-165904910.html"
+      "title": "Intel\u2019s 45% Drop Over 3 Months: Why One Analyst Still Sees 145% Gains Within a Year After Its Recent Troubles",
+      "summary": "Intel's data center business is booming and its newest chip node is in production, yet the stock cratered in a single quarter. One bullish analyst sees a path back, but it only works if a few fragile pieces fall into place.",
+      "pub_date": "2026-12-10T17:45:39Z",
+      "source": "24/7 Wall St.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/intel-45-drop-over-3-174539186.html"
+    },
+    {
+      "title": "AMD Falls 4% Despite Broadcom Gaining 4% After an Upbeat Earnings Report, as AI Chip Stocks Go Their Separate Ways",
+      "summary": "One AI chip giant reported blowout numbers and rallied while its rivals sold off together. The split reveals how differently these businesses make money, and why AMD's 96% run this year now faces a harder test.",
+      "pub_date": "2026-12-10T17:04:04Z",
+      "source": "24/7 Wall St.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/amd-falls-4-despite-broadcom-170404199.html"
+    },
+    {
+      "title": "Prediction: This Could Be One of the Best Stocks to Own Through 2030",
+      "summary": "Microsoft's Azure is growing nearly 50% and a $677 billion backlog keeps swelling, yet the stock keeps sliding. Heavy AI spending has spooked investors, and one steep valuation puzzle decides whether a four-year comeback is even possible.",
+      "pub_date": "2026-12-10T15:47:12Z",
+      "source": "24/7 Wall St.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/prediction-could-one-best-stocks-154712236.html"
+    },
+    {
+      "title": "Bears Predict Another Memory Glut for Micron, Yet Customers Just Wired $32 Billion in Deposits And I\u2019m Buying",
+      "summary": "Every time a bear warns of the next memory glut, one investor checks what Micron's own customers are doing with their cash. Their behavior tells a very different story, but one risk could still hurt.",
+      "pub_date": "2026-12-10T15:45:21Z",
+      "source": "24/7 Wall St.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/bears-predict-another-memory-glut-154521827.html"
     },
     {
       "title": "BC-Most Active Stocks",
-      "summary": "NEW YORK (AP) \u2014 prices for the Nasdaq composite, NYSE and NYSE American listed most active stocks. Nasdaq most active stocks:Stock Name Volume High Low Last Change  Faraday Future Intel.",
-      "pub_date": "2026-12-09T15:33:14Z",
+      "summary": "NEW YORK (AP) \u2014 prices for the Nasdaq composite, NYSE and NYSE American listed most active stocks. Nasdaq most active stocks:Stock Name Volume High Low Last Change  Olenox Industries Inc.",
+      "pub_date": "2026-12-10T15:33:14Z",
       "source": "Associated Press",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/bc-most-active-stocks-153314832.html"
+      "url": "https://finance.yahoo.com/markets/stocks/articles/bc-most-active-stocks-153314671.html"
     },
     {
-      "title": "Nvidia stock poised to snap 5-day losing streak as investors await financial 10-Q report",
-      "summary": "Nvidia stock was poised to snap a 5-day losing streak on Wednesday as shares gained modestly.",
-      "pub_date": "2026-12-09T13:00:48Z",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/article/nvidia-stock-poised-to-snap-5-day-losing-streak-as-investors-await-financial-10-q-report-130215904.html"
+      "title": "Intel Sinks 5% on AI Financing Fears as CFO Says Challenge Is \u201cStill on the Supply Side\u201d",
+      "summary": "Key TakeawaysIntel fell 5% this morning after an AI data center\u2019s financing pause and the Fed\u2019s hawkish tone. CFO David Zinsner said Intel can\u2019t make enough server CPUs for AI demand until new capacity arrives in the second half of 2027.",
+      "pub_date": "2026-12-10T15:31:53Z",
+      "source": "TIKR",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/intel-sinks-5-ai-financing-153153839.html"
     }
   ]
 }

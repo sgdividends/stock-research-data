@@ -1,7 +1,28 @@
 {
   "ticker": "PANW",
-  "generated_at": "2026-12-10T02:09:36.596736+00:00",
+  "generated_at": "2026-12-10T19:09:21.786101+00:00",
   "items": [
+    {
+      "title": "IBM CEO: Post-Quantum Fixes Could Take \u201c2% of the Entire Enterprise Tech Spending.\u201d That\u2019s Budget Taken From Software",
+      "summary": "Key TakeawaysIBM (IBM:NYSE) CEO Arvind Krishna said fixing encryption for the quantum era could take about 2% of enterprise tech spending over two years. Baird\u2019s Ted Mortonson says IT budgets grow about 4% a year, so that money will most likely come out of other software.",
+      "pub_date": "2026-12-10T15:51:27Z",
+      "source": "TIKR",
+      "url": "https://finance.yahoo.com/technology/articles/ibm-ceo-post-quantum-fixes-155127518.html"
+    },
+    {
+      "title": "Cybersecurity Stock Fortinet Makes Comeback As It Approaches Buy Point",
+      "summary": "Fortinet stock is being aided by broad encryption fears.",
+      "pub_date": "2026-12-10T13:00:42Z",
+      "source": "Investor's Business Daily",
+      "url": "https://www.investors.com/stock-lists/ibd-big-cap-20/fortinet-stock-encryption-buy-point-cybersecurity/?src=A00220&yptr=yahoo"
+    },
+    {
+      "title": "Cisco Soars 19% in a Week as the NSA Pushes Post-Quantum Encryption: \u201cTime to Accelerate, Not Pause,\u201d Cisco Says",
+      "summary": "Key TakeawaysCisco stock is up 19% in the past week after the NSA told national security systems to speed up their move to post-quantum encryption. That upgrade runs through routers, switches and firewalls, and Palo Alto Networks and Fortinet rose on the same push.",
+      "pub_date": "2026-12-10T12:58:55Z",
+      "source": "TIKR",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/cisco-soars-19-week-nsa-125855643.html"
+    },
     {
       "title": "Don't Let the Rally Fool You: SentinelOne Stock Is Still Undervalued",
       "summary": "SentinelOne stock surged after earnings, but the stock is still very undervalued.",
@@ -36,27 +57,6 @@
       "pub_date": "2026-12-09T17:58:07Z",
       "source": "24/7 Wall St.",
       "url": "https://finance.yahoo.com/markets/crypto/articles/michael-burry-called-bitcoin-rat-175807170.html"
-    },
-    {
-      "title": "Is Palo Alto Networks (PANW) Overvalued After The NSA Quantum Warning And Guidance Lift?",
-      "summary": "Palo Alto Networks (PANW) has become a flashpoint in the quantum security story after an NSA advisory on post quantum encryption coincided with a sharp rally in leading cybersecurity stocks. For context, Palo Alto Networks is not just reacting to a headline spike. The share price has climbed 3.51% in the latest session to US$471.11 and logged a 7 day share price return of 18.5%, with a 30 day move of 50.11% as investors connect the NSA\u2019s post quantum warning, raised guidance for fiscal 2027,...",
-      "pub_date": "2026-12-09T17:13:10Z",
-      "source": "Simply Wall St.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/palo-alto-networks-panw-overvalued-171310423.html"
-    },
-    {
-      "title": "Michael Burry Takes Aim at 2 of Wall Street's Hottest Stocks",
-      "summary": "The legendary investor is challenging Wall Street's latest obsession.",
-      "pub_date": "2026-12-09T16:40:24Z",
-      "source": "GuruFocus.com",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-takes-aim-2-164024989.html"
-    },
-    {
-      "title": "Burry Says \u201cCharlie Munger Was Right. In The End, Bitcoin Is Rat Poison,\u201d After Crypto Stocks Crashed On AI And Quantum Fears. If You Think The Answer Is Betting On Cybersecurity Stocks Instead, Burry Has A Different Idea",
-      "summary": "Crypto stocks cratered on quantum fears, and cybersecurity shares soared as the obvious safe haven. Michael Burry sees that rush differently, and he has already put money behind a bet most investors would not expect.",
-      "pub_date": "2026-12-09T15:30:50Z",
-      "source": "24/7 Wall St.",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/burry-says-charlie-munger-end-153050769.html"
     }
   ]
 }

@@ -1,7 +1,21 @@
 {
   "ticker": "IBKR",
-  "generated_at": "2026-12-10T02:09:15.884283+00:00",
+  "generated_at": "2026-12-10T19:08:57.260214+00:00",
   "items": [
+    {
+      "title": "Chainlink Launches AI-Backed Service to Settle Prediction Markets Faster",
+      "summary": "Chainlink (CRYPTO: $LINK) launched a service on Thursday that uses several AI models to suggest the winning outcome...",
+      "pub_date": "2026-12-10T18:01:00Z",
+      "source": "CryptoProwl",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/chainlink-launches-ai-backed-settle-180100193.html"
+    },
+    {
+      "title": "The Zacks Analyst Blog Highlights Robinhood, Interactive Brokers and Charles Schwab",
+      "summary": "Robinhood, Interactive Brokers and Charles Schwab are included in this Analyst Blog.",
+      "pub_date": "2026-12-10T06:16:00Z",
+      "source": "Zacks",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-robinhood-061600234.html"
+    },
     {
       "title": "Interactive Brokers Group vs. Upstart: Which Stock Is a Better Buy?",
       "summary": "Interactive Brokers reaches more than 170 electronic exchanges, while Upstart's AI lending model leans on a small group of partners.",
@@ -43,20 +57,6 @@
       "pub_date": "2026-12-08T16:59:28Z",
       "source": "MT Newswires",
       "url": "https://finance.yahoo.com/markets/stocks/articles/alternative-asset-managers-online-brokers-165928540.html"
-    },
-    {
-      "title": "IBKR Expands Overnight Trading: Can Innovation Drive Growth?",
-      "summary": "Interactive Brokers expands overnight trading as AI integration and product innovation create opportunities for higher trading activity and revenue growth.",
-      "pub_date": "2026-12-08T14:50:00Z",
-      "source": "Zacks",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/ibkr-expands-overnight-trading-innovation-145000757.html"
-    },
-    {
-      "title": "Coinbase Plummeted 55% in 2026: 180% Gains Await Those Who Buy Today According to One Pro Analyst",
-      "summary": "Wall Street still loves Coinbase even as bitcoin sinks and revenue shrinks. One bullish analyst sees a target far above the crowd, but falling estimates hint at a trap. Which signal should investors trust before buying this crypto slump?",
-      "pub_date": "2026-12-08T12:15:13Z",
-      "source": "24/7 Wall St.",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-plummeted-55-2026-180-121513184.html"
     }
   ]
 }

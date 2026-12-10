@@ -1,7 +1,28 @@
 {
   "ticker": "ICE",
-  "generated_at": "2026-12-10T02:09:16.122548+00:00",
+  "generated_at": "2026-12-10T19:08:57.561001+00:00",
   "items": [
+    {
+      "title": "NYSE Moves Closer to Tokenized Stock Trading With Clear Street Deal",
+      "summary": "The New York Stock Exchange has chosen Clear Street as the clearing broker for NYSE Digital ATS, its planned venue ...",
+      "pub_date": "2026-12-10T15:30:00Z",
+      "source": "CryptoProwl",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/nyse-moves-closer-tokenized-stock-153000390.html"
+    },
+    {
+      "title": "Intercontinental Exchange (ICE) Stock Gets Fair Value Bump As Analyst Targets Shift",
+      "summary": "The fair value estimate for Intercontinental Exchange has shifted from US$191.07 to US$199.13, giving investors an updated reference point for where some analysts currently anchor pricing. This adjustment sits alongside a busy few months of research activity, as price targets across the Street cluster in a wide US$190 to US$290 range and reflect different views on growth drivers and execution risk. As you read on, you will see how these changing targets fit into the broader narrative and how...",
+      "pub_date": "2026-12-10T05:25:20Z",
+      "source": "Simply Wall St.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/intercontinental-exchange-ice-stock-gets-052520158.html"
+    },
+    {
+      "title": "Intercontinental Exchange (ICE) Adds USDC Margin But Is The Valuation Already Priced In",
+      "summary": "Intercontinental Exchange (ICE) is moving deeper into digital assets after ICE Futures U.S. approved USD Coin as eligible margin for cryptocurrency futures, allowing round the clock collateral movements via blockchain. The recent move to accept USDC as margin comes as Intercontinental Exchange\u2019s share price has been firming, with a 1-day share price return of 1.65%, a 30-day share price return of 5.78% and a 90-day share price return of 18.15%, while total shareholder return of 16.31% over...",
+      "pub_date": "2026-12-10T04:26:33Z",
+      "source": "Simply Wall St.",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/intercontinental-exchange-ice-adds-usdc-042633501.html"
+    },
     {
       "title": "Polymarket's $1B Fundraise Stalls as Kalshi Pulls Away in Prediction Market Race",
       "summary": "Polymarket\u2019s attempt to raise $1 billion at a valuation of more than $20 billion has stalled as investors grow concerned about competition from rival Kalshi and mounting political opposition to prediction markets, according to the Financial Times.Since Polymarket began fundraising...",
@@ -36,27 +57,6 @@
       "pub_date": "2026-12-09T16:22:27Z",
       "source": "Insider Monkey",
       "url": "https://finance.yahoo.com/markets/stocks/articles/intercontinental-exchange-ice-positioned-benefit-162227675.html"
-    },
-    {
-      "title": "CME Group, Nasdaq and Intercontinental Exchange Are Turning Trading Activity Into Growing Dividends",
-      "summary": "When markets sink, most portfolios bleed, but three exchange operators quietly collect more fees and raise payouts year after year. One even hands shareholders a surprise bonus. Which one has the safest cushion, and where does the risk hide?",
-      "pub_date": "2026-12-09T12:17:04Z",
-      "source": "24/7 Wall St.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/cme-group-nasdaq-intercontinental-exchange-121704556.html"
-    },
-    {
-      "title": "NYSE owner wants a dollar that works when banks don't",
-      "summary": "ICE wants brokers to be able to take Circle\u2019s USDC as margin, starting with crypto futures.",
-      "pub_date": "2026-12-08T20:00:00Z",
-      "source": "TheStreet",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/nyse-owner-wants-dollar-works-200000713.html"
-    },
-    {
-      "title": "Intercontinental Exchange To Accept USDC Stablecoin As Collateral",
-      "summary": "Intercontinental Exchange (NYSE: $ICE) will allow customers to use Circle\u2019s (NYSE: $CRCL) USDC stablecoin (CR...",
-      "pub_date": "2026-12-08T15:12:00Z",
-      "source": "CryptoProwl",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/intercontinental-exchange-accept-usdc-stablecoin-151200013.html"
     }
   ]
 }

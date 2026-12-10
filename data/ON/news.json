@@ -1,7 +1,14 @@
 {
   "ticker": "ON",
-  "generated_at": "2026-12-10T02:09:35.795084+00:00",
+  "generated_at": "2026-12-10T19:09:20.726807+00:00",
   "items": [
+    {
+      "title": "Is the Options Market Predicting a Spike in ON Semiconductor Stock?",
+      "summary": "Investors need to pay close attention to ON stock based on the movements in the options market lately.",
+      "pub_date": "2026-12-10T12:50:00Z",
+      "source": "Zacks",
+      "url": "https://finance.yahoo.com/markets/options/articles/options-market-predicting-spike-semiconductor-125000942.html"
+    },
     {
       "title": "onsemi Sees AI Data Center Revenue Doubling in 2027 as Industrial Demand Improves",
       "summary": "onsemi (NASDAQ:ON) expects improving industrial demand and continued growth in AI data centers to support its business into 2027, while low automotive inventories and demand for power chips are creating constraints in some product areas, executives said at an industry conference. CEO Hassane El-Kho",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-03T14:37:05Z",
       "source": "The Fly",
       "url": "https://finance.yahoo.com/markets/stocks/articles/micron-upgraded-instacart-downgraded-wall-143705030.html"
-    },
-    {
-      "title": "Goldman shuffles chip ratings: Micron, MKS up; NXP, Onsemi, Camtek down",
-      "summary": "Investing.com -- Goldman Sachs reshuffled its semiconductor ratings in its 2027 outlook, upgrading Micron Technology, MKS and Texas Instruments while downgrading Seagate Technology, NXP Semiconductors, Onsemi and Camtek.",
-      "pub_date": "2026-12-03T13:59:16Z",
-      "source": "Investing.com",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/goldman-shuffles-chip-ratings-micron-135916467.html"
     }
   ]
 }
