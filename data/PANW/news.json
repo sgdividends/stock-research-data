@@ -1,7 +1,21 @@
 {
   "ticker": "PANW",
-  "generated_at": "2026-12-10T19:09:21.786101+00:00",
+  "generated_at": "2026-12-11T09:57:55.555099+00:00",
   "items": [
+    {
+      "title": "\u2018Never Seen A Threat Environment Like This Before\u2019: Palo Alto CEO Warns As Cybersecurity Stocks Rally On Rising Attacks, AI Fears",
+      "summary": "Some investors like Michael Burry, however, believe the cybersecurity upside forecasts are inflated.",
+      "pub_date": "2026-12-11T08:29:43Z",
+      "source": "Stocktwits",
+      "url": "https://finance.yahoo.com/technology/ai/articles/never-seen-threat-environment-palo-082943667.html"
+    },
+    {
+      "title": "Palo Alto Networks Sees AI Attacks and Quantum Shift Fueling Security Demand",
+      "summary": "Palo Alto Networks (NASDAQ:PANW) expects artificial intelligence-driven attacks and the transition to post-quantum cryptography to spur demand for security and technology upgrades, Chairman and CEO Nikesh Arora said at the Barclays Tech Conference. Arora said attackers are using AI tools to repeate",
+      "pub_date": "2026-12-11T00:12:48Z",
+      "source": "MarketBeat",
+      "url": "https://finance.yahoo.com/technology/ai/articles/palo-alto-networks-sees-ai-001248524.html"
+    },
     {
       "title": "IBM CEO: Post-Quantum Fixes Could Take \u201c2% of the Entire Enterprise Tech Spending.\u201d That\u2019s Budget Taken From Software",
       "summary": "Key TakeawaysIBM (IBM:NYSE) CEO Arvind Krishna said fixing encryption for the quantum era could take about 2% of enterprise tech spending over two years. Baird\u2019s Ted Mortonson says IT budgets grow about 4% a year, so that money will most likely come out of other software.",
@@ -43,20 +57,6 @@
       "pub_date": "2026-12-09T21:42:28Z",
       "source": "Yahoo Finance Video",
       "url": "https://finance.yahoo.com/video/the-biggest-winners-and-losers-of-the-2026-ai-trade-214228931.html"
-    },
-    {
-      "title": "Palo Alto CEO Warns Of 'Y2K-Scale' Cryptography Shift, Says 'Sooner We Start, The Better'",
-      "summary": "In an interview with CNBC, the CEO noted that with more advanced AI models, the need for coordinated work across all internet-facing hardware, software, applications, and enterprise systems to move away from classical cryptography has vastly accelerated.",
-      "pub_date": "2026-12-09T19:25:21Z",
-      "source": "Stocktwits",
-      "url": "https://finance.yahoo.com/technology/ai/articles/palo-alto-ceo-warns-y2k-192521421.html"
-    },
-    {
-      "title": "Michael Burry Called Bitcoin \u2018Rat Poison.\u2019 A 60-Year-Old Who Bought 1,000 Strategy Shares at $59 Just Watched It Jump 8% Anyway. Here\u2019s How Much His Gain Has Grown",
-      "summary": "Michael Burry called Bitcoin rat poison, then Bitcoin and its biggest corporate backer bounced within a day. A five-year Strategy holder watched his paper gain double, but one year-old buyer sits on a deep loss. Who is really exposed here?",
-      "pub_date": "2026-12-09T17:58:07Z",
-      "source": "24/7 Wall St.",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/michael-burry-called-bitcoin-rat-175807170.html"
     }
   ]
 }

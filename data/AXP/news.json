@@ -1,7 +1,21 @@
 {
   "ticker": "AXP",
-  "generated_at": "2026-12-10T19:08:12.844644+00:00",
+  "generated_at": "2026-12-11T09:57:09.934753+00:00",
   "items": [
+    {
+      "title": "Principal Financial Group, American Express Reporting Outages",
+      "summary": "Principal Financial Group has been experiencing issues since Dec. 2, when it told customers that it had identified \u201csuspicious activity in our technology environment.\u201d",
+      "pub_date": "2026-12-10T23:03:00Z",
+      "source": "Barrons.com",
+      "url": "https://www.barrons.com/articles/principal-financial-american-express-outages-fae5bb0b?siteid=yhoof2&yptr=yahoo"
+    },
+    {
+      "title": "American Express (AXP) Falls More Steeply Than Broader Market: What Investors Need to Know",
+      "summary": "American Express (AXP) reached $302.18 at the closing of the latest trading day, reflecting a -3.06% change compared to its last close.",
+      "pub_date": "2026-12-10T21:50:04Z",
+      "source": "Zacks",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/american-express-axp-falls-more-215004156.html"
+    },
     {
       "title": "AXP Uses AI to Turn Travel and Dining Discovery Into New Growth Drivers",
       "summary": "American Express is leveraging AI-powered travel and dining tools to personalize Card Member experiences, boost engagement and unlock new revenue opportunities.",
@@ -43,20 +57,6 @@
       "pub_date": "2026-12-10T09:43:23Z",
       "source": "TIKR",
       "url": "https://finance.yahoo.com/economy/articles/mastercard-sees-no-cracks-consumer-094323326.html"
-    },
-    {
-      "title": "Bank stocks are flashing a warning about consumers and the economy that the rest of the market hasn\u2019t caught on to yet",
-      "summary": "Investors are blaming AI and quantum computing for the selloff in bank stocks, but they are missing a deeper message about the economy that the rest of the market hasn\u2019t absorbed.",
-      "pub_date": "2026-12-09T21:03:00Z",
-      "source": "MarketWatch",
-      "url": "https://finance.yahoo.com/economy/articles/bank-stocks-flashing-warning-consumers-210300789.html"
-    },
-    {
-      "title": "NUBURU Advances Orbit Software Platform, Targeting Q1 2027 Launch as Dual-Use Defense Opportunity Expands",
-      "summary": "NUBURU (AMEX:BURU) is progressing the development of its next-generation operational resilience software platform, with core modules completed and an initial production release targeted for Q1 2027. The latest milestone strengthens the company\u2019s strategy to expand across defence, aerospace and critical infrastructure markets, while building a software business with significant commercial potential.",
-      "pub_date": "2026-12-09T18:57:04Z",
-      "source": "InvestorsHub",
-      "url": "https://finance.yahoo.com/technology/ai/articles/nuburu-advances-orbit-software-platform-185704619.html"
     }
   ]
 }
