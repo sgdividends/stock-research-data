@@ -1,20 +1,34 @@
 {
   "ticker": "DASH",
-  "generated_at": "2026-12-11T09:57:21.587469+00:00",
+  "generated_at": "2026-12-12T04:57:44.652054+00:00",
   "items": [
+    {
+      "title": "Guggenheim Cut Its Uber Target to $110. It Still Sees 82% Upside",
+      "summary": "Key TakeawaysGuggenheim cut its Uber price target to $110 from $125 on Dec. 11 and kept its Buy rating, a target still 82% above the stock\u2019s price.",
+      "pub_date": "2026-12-11T15:30:03Z",
+      "source": "TIKR",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/guggenheim-cut-uber-target-110-153003632.html"
+    },
+    {
+      "title": "Meta Faces AI Competition as WhatsApp Restrictions Loom",
+      "summary": "AI startup Instinct is expanding to other messaging platforms ahead of Meta's new restrictions.",
+      "pub_date": "2026-12-11T15:06:59Z",
+      "source": "GuruFocus.com",
+      "url": "https://finance.yahoo.com/technology/ai/articles/meta-faces-ai-competition-whatsapp-150659496.html"
+    },
+    {
+      "title": "Costco Reports Robust Membership Growth, Same-Store Sales Ahead of Holidays",
+      "summary": "For the fiscal first quarter ended Nov. 22, the week before Thanksgiving, an increase in same-store sales of 11% beat Wall Street estimates of 7.7%.",
+      "pub_date": "2026-12-11T10:18:00Z",
+      "source": "Barrons.com",
+      "url": "https://www.barrons.com/articles/costco-earnings-stock-price-80f092b5?siteid=yhoof2&yptr=yahoo"
+    },
     {
       "title": "DoorDash is making delivery cheaper, but Investors aren't cheering",
       "summary": "DoorDash keeps adding perks for customers, but Wall Street worries about what they cost the company.",
       "pub_date": "2026-12-11T01:03:00Z",
       "source": "TheStreet",
       "url": "https://finance.yahoo.com/markets/stocks/articles/doordash-making-delivery-cheaper-investors-010300084.html"
-    },
-    {
-      "title": "Costco Reports Robust Membership Growth, Same-Store Sales Ahead of Holidays",
-      "summary": "For the fiscal first quarter ending Nov. 22, the week before Thanksgiving, same-store sales of 11% were much better than the 7.7% that Wall Street was looking for.",
-      "pub_date": "2026-12-10T23:12:00Z",
-      "source": "Barrons.com",
-      "url": "https://www.barrons.com/articles/costco-earnings-stock-price-80f092b5?siteid=yhoof2&yptr=yahoo"
     },
     {
       "title": "DoorDash\u2019s Forward P/E Is 24x, Less Than a Third of Its 5-Year Average of 95x. Is the Discount Earned?",
@@ -43,20 +57,6 @@
       "pub_date": "2026-12-10T15:40:02Z",
       "source": "Zacks",
       "url": "https://finance.yahoo.com/markets/stocks/articles/beke-dash-better-value-stock-154002703.html"
-    },
-    {
-      "title": "Coinbase to Make Bitcoin Holdings Quantum-Resistant by January 2027",
-      "summary": "Coinbase (NASDAQ: $COIN) plans to upgrade all Bitcoin (CRYPTO: $BTC) held in its custody to protect against potenti...",
-      "pub_date": "2026-12-10T15:29:00Z",
-      "source": "CryptoProwl",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-bitcoin-holdings-quantum-resistant-152900549.html"
-    },
-    {
-      "title": "Are Options Traders Betting on a Big Move in DoorDash Stock?",
-      "summary": "Investors need to pay close attention to DASH stock based on the movements in the options market lately.",
-      "pub_date": "2026-12-10T12:52:00Z",
-      "source": "Zacks",
-      "url": "https://finance.yahoo.com/markets/options/articles/options-traders-betting-big-move-125200521.html"
     }
   ]
 }

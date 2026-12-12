@@ -1,7 +1,14 @@
 {
   "ticker": "IT",
-  "generated_at": "2026-12-11T09:57:40.924899+00:00",
+  "generated_at": "2026-12-12T04:58:07.052823+00:00",
   "items": [
+    {
+      "title": "Gartner Stock: Is IT Underperforming the Technology Sector?",
+      "summary": "Over the past year, Gartner has underperformed the technology sector, and analysts remain skeptical about the stock.",
+      "pub_date": "2026-12-11T10:24:02Z",
+      "source": "Barchart",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/gartner-stock-underperforming-technology-sector-102402229.html"
+    },
     {
       "title": "2027 Tech Catalysts: 4 AI and Quantum Stocks to Buy for Solid Gains",
       "summary": "Four AI and quantum stocks could benefit from rising semiconductor demand, expanding commercial applications and key technology milestones in 2027.",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-03T15:30:14Z",
       "source": "Zacks",
       "url": "https://finance.yahoo.com/markets/stocks/articles/why-gartner-down-11-5-153014809.html"
-    },
-    {
-      "title": "Gartner (IT) AI Budget Survey Puts Its Valuation Back In Focus",
-      "summary": "AI survey spotlight puts Gartner in focus A new Gartner (IT) survey indicating that 92% of organizations plan to raise AI budgets in 2027, often by trimming selling, general and administrative spending, has pulled fresh attention to the research provider's role in AI planning. For investors watching the ticker, Gartner\u2019s share price has slipped in recent months, with a 30 day share price return of down 22.04% and a year to date share price return of down 22.63%. The 1 year total shareholder...",
-      "pub_date": "2026-12-03T12:11:30Z",
-      "source": "Simply Wall St.",
-      "url": "https://finance.yahoo.com/technology/ai/articles/gartner-ai-budget-survey-puts-121130397.html"
     }
   ]
 }

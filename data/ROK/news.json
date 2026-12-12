@@ -1,7 +1,14 @@
 {
   "ticker": "ROK",
-  "generated_at": "2026-12-11T09:58:02.808202+00:00",
+  "generated_at": "2026-12-12T04:58:35.355130+00:00",
   "items": [
+    {
+      "title": "Can Eaton's Expanding Electrical Business Drive Higher Free Cash Flow?",
+      "summary": "ETN's electrical expansion and rising backlog could boost free cash flow as new factories ramp up. Can stronger output unlock more cash?",
+      "pub_date": "2026-12-11T16:25:00Z",
+      "source": "Zacks",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/eatons-expanding-electrical-business-drive-162500713.html"
+    },
     {
       "title": "3 Industrial Dividend Stocks Cashing In on Data Centers, Aerospace and Factory Automation",
       "summary": "Retirees chasing fat yields often miss where the real paycheck growth hides. Three industrial giants pay modest yields today, yet one has raised its dividend for seven decades straight. What is fueling those raises might surprise you.",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-04T11:13:43Z",
       "source": "Simply Wall St.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/rockwell-automation-rok-expands-ai-111343534.html"
-    },
-    {
-      "title": "Rockwell Automation (ROK) Unveils Fully Offline AI For Factories With A New Partnership",
-      "summary": "Rockwell Automation (NYSE:ROK) and NVIDIA announced a partnership to deliver fully offline AI solutions for industrial automation, highlighted at NVIDIA GTC 2026. The new systems run AI models on local NVIDIA hardware inside factories, removing reliance on external cloud connections for real time control. Rockwell is pitching the on site approach as a way for manufacturers to keep proprietary production data and process IP within their own facilities. The move into secure offline industrial...",
-      "pub_date": "2026-12-04T08:15:35Z",
-      "source": "Simply Wall St.",
-      "url": "https://finance.yahoo.com/technology/ai/articles/rockwell-automation-rok-unveils-fully-081535112.html"
     }
   ]
 }

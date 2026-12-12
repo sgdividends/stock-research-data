@@ -1,7 +1,21 @@
 {
   "ticker": "APH",
-  "generated_at": "2026-12-11T09:57:08.445643+00:00",
+  "generated_at": "2026-12-12T04:57:27.568192+00:00",
   "items": [
+    {
+      "title": "Which AI data center stocks are best positioned to outperform into 2027?",
+      "summary": "Investing.com -- Data center names are mixed after a rough stretch. All three data center ETFs fell 3\u20135% on Dec 10. Their 6-month returns are also negative: DTCR -25.1%, RACK -25.4% and IDGT -18.7% (ETF screener snapshot, which may lag live prices).",
+      "pub_date": "2026-12-11T14:18:52Z",
+      "source": "Investing.com",
+      "url": "https://finance.yahoo.com/technology/ai/articles/ai-data-center-stocks-best-141852478.html"
+    },
+    {
+      "title": "Can Amphenol (APH) Stock Rally After This Drop?",
+      "summary": "Today's big story: Why Love The Yo-Yo Economy.",
+      "pub_date": "2026-12-11T11:06:54Z",
+      "source": "Trefis",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/amphenol-aph-stock-rally-drop-110654259.html"
+    },
     {
       "title": "Cable Launch Could Be A Game Changer For Marvell Stock (MRVL)",
       "summary": "Marvell Technology has rolled out an active electrical cable product line that combines its Alaska A DSPs and firmware with high volume manufacturing from partners like Amphenol, Infraeo and Molex, targeting longer reach copper links for dense AI data centers. The new AECs use Marvell\u2019s interoperability lab and firmware tuning to ship each cable pre configured for a specific customer environment, aiming to shorten deployment times and help hyperscalers push rack density while managing...",
@@ -43,20 +57,6 @@
       "pub_date": "2026-12-09T13:18:20Z",
       "source": "Trefis",
       "url": "https://finance.yahoo.com/markets/stocks/articles/amphenol-stocks-winning-streak-skill-131820671.html"
-    },
-    {
-      "title": "Marvell Is Going After Credo\u2019s Biggest Business",
-      "summary": "A $128.9 billion chip giant just walked into the one product line that powers Credo's growth, and the stock was already sliding. One customer holds unusual sway over what happens next, and the setup may be less grim than the chart suggests.",
-      "pub_date": "2026-12-09T12:57:17Z",
-      "source": "24/7 Wall St.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/marvell-going-credo-biggest-business-125717420.html"
-    },
-    {
-      "title": "Marvell Takes Aim at Credo's Cable Business",
-      "summary": "Marvell's new copper cables reach up to 12 meters at 800G",
-      "pub_date": "2026-12-08T17:30:11Z",
-      "source": "GuruFocus.com",
-      "url": "https://finance.yahoo.com/technology/articles/marvell-takes-aim-credos-cable-173011119.html"
     }
   ]
 }
