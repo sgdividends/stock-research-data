@@ -1,11 +1,18 @@
 {
   "ticker": "JPM",
-  "generated_at": "2026-12-12T04:58:08.423582+00:00",
+  "generated_at": "2026-12-12T23:37:05.821188+00:00",
   "items": [
     {
       "title": "Correcties en aanvullingen",
       "summary": "Correcties en aanvullingen voor de editie van 12 december 2026.",
       "pub_date": "2026-12-12T02:53:00Z",
+      "source": "The Wall Street Journal",
+      "url": "https://www.wsj.com/articles/corrections-amplifications-ce5ea943?siteid=yhoof2&yptr=yahoo"
+    },
+    {
+      "title": "Corrections et amplifications",
+      "summary": "Corrections et amplifications pour l'\u00e9dition du 12 d\u00e9cembre 2026.",
+      "pub_date": "2026-12-12T02:52:00Z",
       "source": "The Wall Street Journal",
       "url": "https://www.wsj.com/articles/corrections-amplifications-ce5ea943?siteid=yhoof2&yptr=yahoo"
     },
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-11T19:12:09Z",
       "source": "Simply Wall St.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/arcos-dorados-holdings-arco-stock-191209699.html"
-    },
-    {
-      "title": "JPMorgan Chase (JPM) Loses Daniel Pinto As Jamie Dimon Successor Search Continues",
-      "summary": "JPMorgan Chase (NYSE:JPM) confirmed the departure of longtime president and chief operating officer Daniel Pinto, the bank's No. 2 executive. Pinto's exit comes as JPMorgan Chase continues an extended search for a successor to chair and CEO Jamie Dimon. The firm has invested hundreds of millions of dollars in executive retention packages while keeping its CEO succession timeline unspecified. Daniel Pinto leaving the No. 2 role at JPMorgan Chase is a key leadership shift to weigh against the...",
-      "pub_date": "2026-12-11T18:24:15Z",
-      "source": "Simply Wall St.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-chase-jpm-loses-daniel-182415492.html"
     }
   ]
 }
