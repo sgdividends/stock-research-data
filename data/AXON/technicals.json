@@ -1,7 +1,7 @@
 {
   "ticker": "AXON",
   "as_of": "2026-12-11",
-  "generated_at": "2026-12-11T22:39:48.063526+00:00",
+  "generated_at": "2026-12-12T21:16:04.937014+00:00",
   "close": 394.08,
   "rsi_14": 58.47,
   "rsi_14_pctile_1y": 80.2,
@@ -21,7 +21,7 @@
   "bb_pctb": 0.828,
   "bb_pctb_pctile_1y": 83.6,
   "atr_14": 21.89,
-  "atr_pct": 5.55,
+  "atr_pct": 5.56,
   "week52_high": 665.07,
   "week52_low": 289.69,
   "note": "Support/resistance still needs a manual read of price action -- not automated here. Percentile ranks are vs this ticker's own trailing 1yr distribution, not cross-sectional vs the rest of the universe (see data/_screener.json for that)."

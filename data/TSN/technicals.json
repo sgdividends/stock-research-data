@@ -1,7 +1,7 @@
 {
   "ticker": "TSN",
   "as_of": "2026-12-11",
-  "generated_at": "2026-12-11T22:40:07.263453+00:00",
+  "generated_at": "2026-12-12T21:16:33.355227+00:00",
   "close": 62.74,
   "rsi_14": 55.12,
   "rsi_14_pctile_1y": 60.8,
@@ -21,7 +21,7 @@
   "bb_pctb": 0.418,
   "bb_pctb_pctile_1y": 35.8,
   "atr_14": 1.6,
-  "atr_pct": 2.55,
+  "atr_pct": 2.56,
   "week52_high": 69.48,
   "week52_low": 49.96,
   "note": "Support/resistance still needs a manual read of price action -- not automated here. Percentile ranks are vs this ticker's own trailing 1yr distribution, not cross-sectional vs the rest of the universe (see data/_screener.json for that)."

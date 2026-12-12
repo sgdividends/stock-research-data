@@ -1,7 +1,7 @@
 {
   "ticker": "PNC",
   "as_of": "2026-12-11",
-  "generated_at": "2026-12-11T22:40:02.562667+00:00",
+  "generated_at": "2026-12-12T21:16:26.497587+00:00",
   "close": 197.44,
   "rsi_14": 23.71,
   "rsi_14_pctile_1y": 0.0,
@@ -23,6 +23,6 @@
   "atr_14": 5.49,
   "atr_pct": 2.78,
   "week52_high": 258.96,
-  "week52_low": 197.44,
+  "week52_low": 197.43,
   "note": "Support/resistance still needs a manual read of price action -- not automated here. Percentile ranks are vs this ticker's own trailing 1yr distribution, not cross-sectional vs the rest of the universe (see data/_screener.json for that)."
 }

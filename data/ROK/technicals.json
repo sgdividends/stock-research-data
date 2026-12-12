@@ -1,7 +1,7 @@
 {
   "ticker": "ROK",
   "as_of": "2026-12-11",
-  "generated_at": "2026-12-11T22:40:02.706278+00:00",
+  "generated_at": "2026-12-12T21:16:26.618288+00:00",
   "close": 386.16,
   "rsi_14": 43.92,
   "rsi_14_pctile_1y": 30.4,
@@ -20,8 +20,8 @@
   "bb_lower": 370.46,
   "bb_pctb": 0.372,
   "bb_pctb_pctile_1y": 40.9,
-  "atr_14": 12.82,
-  "atr_pct": 3.32,
+  "atr_14": 12.84,
+  "atr_pct": 3.33,
   "week52_high": 497.36,
   "week52_low": 347.53,
   "note": "Support/resistance still needs a manual read of price action -- not automated here. Percentile ranks are vs this ticker's own trailing 1yr distribution, not cross-sectional vs the rest of the universe (see data/_screener.json for that)."

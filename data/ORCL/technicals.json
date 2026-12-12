@@ -1,7 +1,7 @@
 {
   "ticker": "ORCL",
   "as_of": "2026-12-11",
-  "generated_at": "2026-12-11T22:40:02.423030+00:00",
+  "generated_at": "2026-12-12T21:16:26.381159+00:00",
   "close": 97.18,
   "rsi_14": 37.37,
   "rsi_14_pctile_1y": 19.0,
@@ -20,8 +20,8 @@
   "bb_lower": 90.62,
   "bb_pctb": 0.202,
   "bb_pctb_pctile_1y": 30.2,
-  "atr_14": 6.75,
-  "atr_pct": 6.95,
+  "atr_14": 6.76,
+  "atr_pct": 6.96,
   "week52_high": 250.25,
   "week52_low": 92.27,
   "note": "Support/resistance still needs a manual read of price action -- not automated here. Percentile ranks are vs this ticker's own trailing 1yr distribution, not cross-sectional vs the rest of the universe (see data/_screener.json for that)."

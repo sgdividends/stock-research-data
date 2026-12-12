@@ -1,7 +1,7 @@
 {
   "ticker": "KIM",
   "as_of": "2026-12-11",
-  "generated_at": "2026-12-11T22:39:57.613501+00:00",
+  "generated_at": "2026-12-12T21:16:19.468121+00:00",
   "close": 24.91,
   "rsi_14": 45.2,
   "rsi_14_pctile_1y": 24.5,
@@ -21,7 +21,7 @@
   "bb_pctb": 0.042,
   "bb_pctb_pctile_1y": 7.8,
   "atr_14": 0.41,
-  "atr_pct": 1.66,
+  "atr_pct": 1.67,
   "week52_high": 26.65,
   "week52_low": 19.9,
   "note": "Support/resistance still needs a manual read of price action -- not automated here. Percentile ranks are vs this ticker's own trailing 1yr distribution, not cross-sectional vs the rest of the universe (see data/_screener.json for that)."

@@ -1,7 +1,7 @@
 {
   "ticker": "CL",
   "as_of": "2026-12-11",
-  "generated_at": "2026-12-11T22:39:48.356137+00:00",
+  "generated_at": "2026-12-12T21:16:05.178429+00:00",
   "close": 96.65,
   "rsi_14": 46.07,
   "rsi_14_pctile_1y": 27.0,
@@ -20,8 +20,8 @@
   "bb_lower": 96.71,
   "bb_pctb": -0.015,
   "bb_pctb_pctile_1y": 2.2,
-  "atr_14": 2.06,
-  "atr_pct": 2.13,
+  "atr_14": 2.1,
+  "atr_pct": 2.18,
   "week52_high": 101.81,
   "week52_low": 75.96,
   "note": "Support/resistance still needs a manual read of price action -- not automated here. Percentile ranks are vs this ticker's own trailing 1yr distribution, not cross-sectional vs the rest of the universe (see data/_screener.json for that)."

@@ -1,7 +1,7 @@
 {
   "ticker": "RL",
   "as_of": "2026-12-11",
-  "generated_at": "2026-12-11T22:40:02.693234+00:00",
+  "generated_at": "2026-12-12T21:16:26.607395+00:00",
   "close": 390.64,
   "rsi_14": 49.8,
   "rsi_14_pctile_1y": 46.8,
@@ -20,8 +20,8 @@
   "bb_lower": 369.94,
   "bb_pctb": 0.477,
   "bb_pctb_pctile_1y": 45.3,
-  "atr_14": 12.78,
-  "atr_pct": 3.27,
+  "atr_14": 12.81,
+  "atr_pct": 3.28,
   "week52_high": 421.6,
   "week52_low": 317.23,
   "note": "Support/resistance still needs a manual read of price action -- not automated here. Percentile ranks are vs this ticker's own trailing 1yr distribution, not cross-sectional vs the rest of the universe (see data/_screener.json for that)."

@@ -1,7 +1,7 @@
 {
   "ticker": "BR",
   "as_of": "2026-12-11",
-  "generated_at": "2026-12-11T22:39:48.184701+00:00",
+  "generated_at": "2026-12-12T21:16:05.036540+00:00",
   "close": 196.97,
   "rsi_14": 64.24,
   "rsi_14_pctile_1y": 83.1,
@@ -20,8 +20,8 @@
   "bb_lower": 175.33,
   "bb_pctb": 0.915,
   "bb_pctb_pctile_1y": 87.5,
-  "atr_14": 5.2,
-  "atr_pct": 2.64,
+  "atr_14": 5.24,
+  "atr_pct": 2.66,
   "week52_high": 232.89,
   "week52_low": 133.83,
   "note": "Support/resistance still needs a manual read of price action -- not automated here. Percentile ranks are vs this ticker's own trailing 1yr distribution, not cross-sectional vs the rest of the universe (see data/_screener.json for that)."

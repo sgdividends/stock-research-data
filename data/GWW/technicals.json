@@ -1,7 +1,7 @@
 {
   "ticker": "GWW",
   "as_of": "2026-12-11",
-  "generated_at": "2026-12-11T22:39:57.274807+00:00",
+  "generated_at": "2026-12-12T21:16:19.153893+00:00",
   "close": 1425.41,
   "rsi_14": 49.03,
   "rsi_14_pctile_1y": 27.4,
@@ -20,8 +20,8 @@
   "bb_lower": 1373.85,
   "bb_pctb": 0.387,
   "bb_pctb_pctile_1y": 24.6,
-  "atr_14": 32.56,
-  "atr_pct": 2.28,
+  "atr_14": 32.58,
+  "atr_pct": 2.29,
   "week52_high": 1521.41,
   "week52_low": 996.28,
   "note": "Support/resistance still needs a manual read of price action -- not automated here. Percentile ranks are vs this ticker's own trailing 1yr distribution, not cross-sectional vs the rest of the universe (see data/_screener.json for that)."

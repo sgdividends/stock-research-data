@@ -1,7 +1,7 @@
 {
   "ticker": "STT",
   "as_of": "2026-12-11",
-  "generated_at": "2026-12-11T22:40:07.080159+00:00",
+  "generated_at": "2026-12-12T21:16:33.192949+00:00",
   "close": 155.05,
   "rsi_14": 34.32,
   "rsi_14_pctile_1y": 5.9,
@@ -20,8 +20,8 @@
   "bb_lower": 153.74,
   "bb_pctb": 0.072,
   "bb_pctb_pctile_1y": 8.6,
-  "atr_14": 4.8,
-  "atr_pct": 3.09,
+  "atr_14": 5.01,
+  "atr_pct": 3.23,
   "week52_high": 195.93,
   "week52_low": 116.15,
   "note": "Support/resistance still needs a manual read of price action -- not automated here. Percentile ranks are vs this ticker's own trailing 1yr distribution, not cross-sectional vs the rest of the universe (see data/_screener.json for that)."

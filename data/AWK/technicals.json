@@ -1,7 +1,7 @@
 {
   "ticker": "AWK",
   "as_of": "2026-12-11",
-  "generated_at": "2026-12-11T22:39:48.057185+00:00",
+  "generated_at": "2026-12-12T21:16:04.931749+00:00",
   "close": 157.89,
   "rsi_14": 64.95,
   "rsi_14_pctile_1y": 91.1,
@@ -22,7 +22,7 @@
   "bb_pctb_pctile_1y": 74.1,
   "atr_14": 2.98,
   "atr_pct": 1.89,
-  "week52_high": 160.01,
+  "week52_high": 160.02,
   "week52_low": 120.57,
   "note": "Support/resistance still needs a manual read of price action -- not automated here. Percentile ranks are vs this ticker's own trailing 1yr distribution, not cross-sectional vs the rest of the universe (see data/_screener.json for that)."
 }

@@ -1,7 +1,7 @@
 {
   "ticker": "FICO",
   "as_of": "2026-12-11",
-  "generated_at": "2026-12-11T22:39:52.936561+00:00",
+  "generated_at": "2026-12-12T21:16:12.218853+00:00",
   "close": 611.59,
   "rsi_14": 27.02,
   "rsi_14_pctile_1y": 7.2,
@@ -20,8 +20,8 @@
   "bb_lower": 615.71,
   "bb_pctb": -0.033,
   "bb_pctb_pctile_1y": 6.0,
-  "atr_14": 31.03,
-  "atr_pct": 5.07,
+  "atr_14": 31.07,
+  "atr_pct": 5.08,
   "week52_high": 1858.91,
   "week52_low": 586.05,
   "note": "Support/resistance still needs a manual read of price action -- not automated here. Percentile ranks are vs this ticker's own trailing 1yr distribution, not cross-sectional vs the rest of the universe (see data/_screener.json for that)."

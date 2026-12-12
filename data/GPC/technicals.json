@@ -1,7 +1,7 @@
 {
   "ticker": "GPC",
   "as_of": "2026-12-11",
-  "generated_at": "2026-12-11T22:39:57.247791+00:00",
+  "generated_at": "2026-12-12T21:16:19.132060+00:00",
   "close": 121.91,
   "rsi_14": 45.81,
   "rsi_14_pctile_1y": 43.0,
@@ -20,8 +20,8 @@
   "bb_lower": 119.19,
   "bb_pctb": 0.372,
   "bb_pctb_pctile_1y": 36.6,
-  "atr_14": 4.0,
-  "atr_pct": 3.28,
+  "atr_14": 4.01,
+  "atr_pct": 3.29,
   "week52_high": 151.57,
   "week52_low": 90.78,
   "note": "Support/resistance still needs a manual read of price action -- not automated here. Percentile ranks are vs this ticker's own trailing 1yr distribution, not cross-sectional vs the rest of the universe (see data/_screener.json for that)."

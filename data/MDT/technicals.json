@@ -1,7 +1,7 @@
 {
   "ticker": "MDT",
   "as_of": "2026-12-11",
-  "generated_at": "2026-12-11T22:40:02.097254+00:00",
+  "generated_at": "2026-12-12T21:16:26.105495+00:00",
   "close": 91.3,
   "rsi_14": 37.25,
   "rsi_14_pctile_1y": 24.1,
@@ -21,7 +21,7 @@
   "bb_pctb": 0.175,
   "bb_pctb_pctile_1y": 24.1,
   "atr_14": 2.56,
-  "atr_pct": 2.8,
+  "atr_pct": 2.81,
   "week52_high": 106.2,
   "week52_low": 73.31,
   "note": "Support/resistance still needs a manual read of price action -- not automated here. Percentile ranks are vs this ticker's own trailing 1yr distribution, not cross-sectional vs the rest of the universe (see data/_screener.json for that)."

@@ -1,7 +1,7 @@
 {
   "ticker": "CEG",
   "as_of": "2026-12-11",
-  "generated_at": "2026-12-11T22:39:48.299047+00:00",
+  "generated_at": "2026-12-12T21:16:05.130552+00:00",
   "close": 225.93,
   "rsi_14": 37.18,
   "rsi_14_pctile_1y": 12.7,
@@ -23,6 +23,6 @@
   "atr_14": 11.84,
   "atr_pct": 5.24,
   "week52_high": 380.78,
-  "week52_low": 225.44,
+  "week52_low": 225.43,
   "note": "Support/resistance still needs a manual read of price action -- not automated here. Percentile ranks are vs this ticker's own trailing 1yr distribution, not cross-sectional vs the rest of the universe (see data/_screener.json for that)."
 }

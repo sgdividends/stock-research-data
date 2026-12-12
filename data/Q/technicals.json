@@ -1,7 +1,7 @@
 {
   "ticker": "Q",
   "as_of": "2026-12-11",
-  "generated_at": "2026-12-11T22:40:02.641414+00:00",
+  "generated_at": "2026-12-12T21:16:26.563904+00:00",
   "close": 106.23,
   "rsi_14": 42.49,
   "rsi_14_pctile_1y": 16.9,
@@ -20,8 +20,8 @@
   "bb_lower": 102.91,
   "bb_pctb": 0.17,
   "bb_pctb_pctile_1y": 13.8,
-  "atr_14": 6.09,
-  "atr_pct": 5.73,
+  "atr_14": 6.1,
+  "atr_pct": 5.74,
   "week52_high": 177.28,
   "week52_low": 75.65,
   "note": "Support/resistance still needs a manual read of price action -- not automated here. Percentile ranks are vs this ticker's own trailing 1yr distribution, not cross-sectional vs the rest of the universe (see data/_screener.json for that)."

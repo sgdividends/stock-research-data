@@ -1,7 +1,7 @@
 {
   "ticker": "UBER",
   "as_of": "2026-12-11",
-  "generated_at": "2026-12-11T22:40:07.308891+00:00",
+  "generated_at": "2026-12-12T21:16:33.393989+00:00",
   "close": 60.37,
   "rsi_14": 28.47,
   "rsi_14_pctile_1y": 2.1,
@@ -23,6 +23,6 @@
   "atr_14": 2.1,
   "atr_pct": 3.48,
   "week52_high": 88.24,
-  "week52_low": 59.81,
+  "week52_low": 59.79,
   "note": "Support/resistance still needs a manual read of price action -- not automated here. Percentile ranks are vs this ticker's own trailing 1yr distribution, not cross-sectional vs the rest of the universe (see data/_screener.json for that)."
 }

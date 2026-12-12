@@ -1,7 +1,7 @@
 {
   "ticker": "AMP",
   "as_of": "2026-12-11",
-  "generated_at": "2026-12-11T22:39:47.947749+00:00",
+  "generated_at": "2026-12-12T21:16:04.841882+00:00",
   "close": 466.84,
   "rsi_14": 31.1,
   "rsi_14_pctile_1y": 3.0,
@@ -20,8 +20,8 @@
   "bb_lower": 472.83,
   "bb_pctb": -0.123,
   "bb_pctb_pctile_1y": 2.6,
-  "atr_14": 12.78,
-  "atr_pct": 2.74,
+  "atr_14": 12.97,
+  "atr_pct": 2.78,
   "week52_high": 572.56,
   "week52_low": 422.37,
   "note": "Support/resistance still needs a manual read of price action -- not automated here. Percentile ranks are vs this ticker's own trailing 1yr distribution, not cross-sectional vs the rest of the universe (see data/_screener.json for that)."

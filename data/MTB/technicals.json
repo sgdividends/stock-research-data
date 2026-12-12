@@ -1,7 +1,7 @@
 {
   "ticker": "MTB",
   "as_of": "2026-12-11",
-  "generated_at": "2026-12-11T22:40:02.231718+00:00",
+  "generated_at": "2026-12-12T21:16:26.213676+00:00",
   "close": 190.81,
   "rsi_14": 22.27,
   "rsi_14_pctile_1y": 0.0,
@@ -23,6 +23,6 @@
   "atr_14": 4.9,
   "atr_pct": 2.57,
   "week52_high": 255.95,
-  "week52_low": 190.71,
+  "week52_low": 190.68,
   "note": "Support/resistance still needs a manual read of price action -- not automated here. Percentile ranks are vs this ticker's own trailing 1yr distribution, not cross-sectional vs the rest of the universe (see data/_screener.json for that)."
 }

@@ -1,7 +1,7 @@
 {
   "ticker": "SYY",
   "as_of": "2026-12-11",
-  "generated_at": "2026-12-11T22:40:07.131922+00:00",
+  "generated_at": "2026-12-12T21:16:33.238586+00:00",
   "close": 78.15,
   "rsi_14": 42.64,
   "rsi_14_pctile_1y": 27.0,
@@ -20,8 +20,8 @@
   "bb_lower": 76.06,
   "bb_pctb": 0.25,
   "bb_pctb_pctile_1y": 25.9,
-  "atr_14": 1.82,
-  "atr_pct": 2.33,
+  "atr_14": 1.83,
+  "atr_pct": 2.34,
   "week52_high": 91.85,
   "week52_low": 68.19,
   "note": "Support/resistance still needs a manual read of price action -- not automated here. Percentile ranks are vs this ticker's own trailing 1yr distribution, not cross-sectional vs the rest of the universe (see data/_screener.json for that)."

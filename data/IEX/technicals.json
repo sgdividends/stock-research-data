@@ -1,7 +1,7 @@
 {
   "ticker": "IEX",
   "as_of": "2026-12-11",
-  "generated_at": "2026-12-11T22:39:57.442195+00:00",
+  "generated_at": "2026-12-12T21:16:19.294233+00:00",
   "close": 226.04,
   "rsi_14": 43.69,
   "rsi_14_pctile_1y": 14.8,
@@ -20,8 +20,8 @@
   "bb_lower": 220.34,
   "bb_pctb": 0.263,
   "bb_pctb_pctile_1y": 19.0,
-  "atr_14": 5.86,
-  "atr_pct": 2.59,
+  "atr_14": 5.88,
+  "atr_pct": 2.6,
   "week52_high": 243.8,
   "week52_low": 175.82,
   "note": "Support/resistance still needs a manual read of price action -- not automated here. Percentile ranks are vs this ticker's own trailing 1yr distribution, not cross-sectional vs the rest of the universe (see data/_screener.json for that)."

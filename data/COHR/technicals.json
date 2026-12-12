@@ -1,7 +1,7 @@
 {
   "ticker": "COHR",
   "as_of": "2026-12-11",
-  "generated_at": "2026-12-11T22:39:52.407290+00:00",
+  "generated_at": "2026-12-12T21:16:11.779202+00:00",
   "close": 255.83,
   "rsi_14": 56.11,
   "rsi_14_pctile_1y": 64.6,
@@ -20,8 +20,8 @@
   "bb_lower": 181.13,
   "bb_pctb": 0.79,
   "bb_pctb_pctile_1y": 73.7,
-  "atr_14": 23.21,
-  "atr_pct": 9.07,
+  "atr_14": 23.22,
+  "atr_pct": 9.08,
   "week52_high": 440.0,
   "week52_low": 160.23,
   "note": "Support/resistance still needs a manual read of price action -- not automated here. Percentile ranks are vs this ticker's own trailing 1yr distribution, not cross-sectional vs the rest of the universe (see data/_screener.json for that)."

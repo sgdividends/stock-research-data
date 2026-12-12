@@ -1,7 +1,7 @@
 {
   "ticker": "NRG",
   "as_of": "2026-12-11",
-  "generated_at": "2026-12-11T22:40:02.318620+00:00",
+  "generated_at": "2026-12-12T21:16:26.298367+00:00",
   "close": 96.77,
   "rsi_14": 49.45,
   "rsi_14_pctile_1y": 69.6,
@@ -20,8 +20,8 @@
   "bb_lower": 88.38,
   "bb_pctb": 0.528,
   "bb_pctb_pctile_1y": 67.7,
-  "atr_14": 4.73,
-  "atr_pct": 4.88,
+  "atr_14": 4.74,
+  "atr_pct": 4.89,
   "week52_high": 189.96,
   "week52_low": 79.65,
   "note": "Support/resistance still needs a manual read of price action -- not automated here. Percentile ranks are vs this ticker's own trailing 1yr distribution, not cross-sectional vs the rest of the universe (see data/_screener.json for that)."

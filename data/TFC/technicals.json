@@ -1,7 +1,7 @@
 {
   "ticker": "TFC",
   "as_of": "2026-12-11",
-  "generated_at": "2026-12-11T22:40:07.171878+00:00",
+  "generated_at": "2026-12-12T21:16:33.274653+00:00",
   "close": 42.15,
   "rsi_14": 23.85,
   "rsi_14_pctile_1y": 0.0,
@@ -23,6 +23,6 @@
   "atr_14": 1.22,
   "atr_pct": 2.89,
   "week52_high": 56.2,
-  "week52_low": 42.1,
+  "week52_low": 42.11,
   "note": "Support/resistance still needs a manual read of price action -- not automated here. Percentile ranks are vs this ticker's own trailing 1yr distribution, not cross-sectional vs the rest of the universe (see data/_screener.json for that)."
 }

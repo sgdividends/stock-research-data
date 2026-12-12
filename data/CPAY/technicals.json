@@ -1,7 +1,7 @@
 {
   "ticker": "CPAY",
   "as_of": "2026-12-11",
-  "generated_at": "2026-12-11T22:39:52.445034+00:00",
+  "generated_at": "2026-12-12T21:16:11.811345+00:00",
   "close": 436.07,
   "rsi_14": 43.5,
   "rsi_14_pctile_1y": 12.2,
@@ -20,8 +20,8 @@
   "bb_lower": 431.73,
   "bb_pctb": 0.102,
   "bb_pctb_pctile_1y": 6.9,
-  "atr_14": 12.26,
-  "atr_pct": 2.81,
+  "atr_14": 13.6,
+  "atr_pct": 3.12,
   "week52_high": 479.53,
   "week52_low": 281.16,
   "note": "Support/resistance still needs a manual read of price action -- not automated here. Percentile ranks are vs this ticker's own trailing 1yr distribution, not cross-sectional vs the rest of the universe (see data/_screener.json for that)."

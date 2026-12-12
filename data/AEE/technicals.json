@@ -1,7 +1,7 @@
 {
   "ticker": "AEE",
   "as_of": "2026-12-11",
-  "generated_at": "2026-12-11T22:39:47.818152+00:00",
+  "generated_at": "2026-12-12T21:16:04.753468+00:00",
   "close": 105.22,
   "rsi_14": 27.95,
   "rsi_14_pctile_1y": 2.5,
@@ -20,8 +20,8 @@
   "bb_lower": 108.13,
   "bb_pctb": -0.318,
   "bb_pctb_pctile_1y": 0.0,
-  "atr_14": 2.01,
-  "atr_pct": 1.91,
+  "atr_14": 2.02,
+  "atr_pct": 1.92,
   "week52_high": 118.32,
   "week52_low": 96.57,
   "note": "Support/resistance still needs a manual read of price action -- not automated here. Percentile ranks are vs this ticker's own trailing 1yr distribution, not cross-sectional vs the rest of the universe (see data/_screener.json for that)."

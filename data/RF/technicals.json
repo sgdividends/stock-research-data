@@ -1,7 +1,7 @@
 {
   "ticker": "RF",
   "as_of": "2026-12-11",
-  "generated_at": "2026-12-11T22:40:02.680095+00:00",
+  "generated_at": "2026-12-12T21:16:26.596509+00:00",
   "close": 24.4,
   "rsi_14": 23.04,
   "rsi_14_pctile_1y": 0.4,
@@ -21,7 +21,7 @@
   "bb_pctb": -0.08,
   "bb_pctb_pctile_1y": 3.0,
   "atr_14": 0.68,
-  "atr_pct": 2.78,
+  "atr_pct": 2.77,
   "week52_high": 32.47,
   "week52_low": 24.39,
   "note": "Support/resistance still needs a manual read of price action -- not automated here. Percentile ranks are vs this ticker's own trailing 1yr distribution, not cross-sectional vs the rest of the universe (see data/_screener.json for that)."

@@ -1,7 +1,7 @@
 {
   "ticker": "BX",
   "as_of": "2026-12-11",
-  "generated_at": "2026-12-11T22:39:48.210254+00:00",
+  "generated_at": "2026-12-12T21:16:05.057517+00:00",
   "close": 113.25,
   "rsi_14": 40.88,
   "rsi_14_pctile_1y": 32.1,
@@ -20,8 +20,8 @@
   "bb_lower": 111.39,
   "bb_pctb": 0.133,
   "bb_pctb_pctile_1y": 18.1,
-  "atr_14": 4.15,
-  "atr_pct": 3.66,
+  "atr_14": 4.16,
+  "atr_pct": 3.67,
   "week52_high": 165.14,
   "week52_low": 101.73,
   "note": "Support/resistance still needs a manual read of price action -- not automated here. Percentile ranks are vs this ticker's own trailing 1yr distribution, not cross-sectional vs the rest of the universe (see data/_screener.json for that)."
