@@ -1,7 +1,49 @@
 {
   "ticker": "MSFT",
-  "generated_at": "2026-12-12T23:37:16.434564+00:00",
+  "generated_at": "2026-12-13T11:13:56.255277+00:00",
   "items": [
+    {
+      "title": "3 Tech Giants to Buy in December and Hold for 20 Years",
+      "summary": "These dominant tech companies have the scale to keep growing for decades.",
+      "pub_date": "2026-12-13T10:25:01Z",
+      "source": "Motley Fool",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/3-tech-giants-buy-december-102501124.html"
+    },
+    {
+      "title": "Opinion: Anthropic Is Going to Launch \u201ca Windows Mac OS Competitor,\u201d per Jason Calacanis. Microsoft and Apple Should Worry",
+      "summary": "Key TakeawaysJason Calacanis said on This Week in Startups that Anthropic is going to launch email, a Slack rival and \u201ca Windows Mac OS competitor. \u201d Anthropic hasn\u2019t announced any such plan.",
+      "pub_date": "2026-12-13T09:35:56Z",
+      "source": "TIKR",
+      "url": "https://finance.yahoo.com/technology/ai/articles/opinion-anthropic-going-launch-windows-093556078.html"
+    },
+    {
+      "title": "An NSA Warning Just Rattled Crypto. 2 Cybersecurity Stocks Poised to Profit From the Fear Heading Into 2027",
+      "summary": "Palo Alto and Cloudflare are already addressing emerging threats.",
+      "pub_date": "2026-12-13T05:20:02Z",
+      "source": "Motley Fool",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/nsa-warning-just-rattled-crypto-052002927.html"
+    },
+    {
+      "title": "OpenAI\u2019s Value Is Slipping to \u201c$1.2 or $1.1\u201d Trillion, per Dan Nathan. That\u2019s Bad News for Microsoft",
+      "summary": "Key TakeawaysDan Nathan said OpenAI set out to raise $30 billion at a $1. 4 trillion valuation and will now raise $12 billion at $1.",
+      "pub_date": "2026-12-13T03:52:51Z",
+      "source": "TIKR",
+      "url": "https://finance.yahoo.com/technology/ai/articles/openai-value-slipping-1-2-035251522.html"
+    },
+    {
+      "title": "5 urgent governance challenges AI must answer",
+      "summary": "Investing.com -- Artificial intelligence development is increasingly outpacing existing governance frameworks, presenting five interconnected challenges that could shape the industry\u2019s growth and investment outlook, according to Deutsche Bank.",
+      "pub_date": "2026-12-13T03:04:46Z",
+      "source": "Investing.com",
+      "url": "https://finance.yahoo.com/technology/ai/articles/5-urgent-governance-challenges-ai-030446701.html"
+    },
+    {
+      "title": "OpenAI and Anthropic \u201cAre IBM and Oracle,\u201d per an AI Startup Founder. So Who Becomes the Microsoft of AI?",
+      "summary": "Key TakeawaysFactory co-founder Eno Reyes compared OpenAI and Anthropic to IBM and Oracle, with Anthropic worth about $1. 66 trillion three weeks after its IPO.",
+      "pub_date": "2026-12-13T00:20:34Z",
+      "source": "TIKR",
+      "url": "https://finance.yahoo.com/technology/ai/articles/openai-anthropic-ibm-oracle-per-002034389.html"
+    },
     {
       "title": "NVIDIA vs. Taiwan Semiconductor Manufacturing: Which Artificial Intelligence Stock Is a Better Buy for 2027?",
       "summary": "NVIDIA designs the chips that train AI models, while Taiwan Semiconductor builds them, and the two offer very different ways to play the sector.",
@@ -15,48 +57,6 @@
       "pub_date": "2026-12-12T21:33:11Z",
       "source": "24/7 Wall St.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/billionaire-abigail-johnson-fidelity-reported-213311449.html"
-    },
-    {
-      "title": "Warren Buffett First Bought Chevron When Oil Fell Below Zero \u2013 Here\u2019s what $5,000 Invested Then is Worth",
-      "summary": "While the world panicked over oil prices below zero, Berkshire Hathaway quietly started buying an energy giant. Years later, a record production run and a Microsoft power deal raise a tougher question: is it still worth buying now?",
-      "pub_date": "2026-12-12T19:49:13Z",
-      "source": "24/7 Wall St.",
-      "url": "https://finance.yahoo.com/energy/articles/warren-buffett-first-bought-chevron-194913318.html"
-    },
-    {
-      "title": "OpenAI Looks \u201cMore and More Like the WeWork of AI,\u201d Says Gary Marcus. That\u2019s a Big Problem for Microsoft",
-      "summary": "Key TakeawaysOpenAI missed its fourth-quarter revenue targets in nearly every segment in November, The Wall Street Journal reported, as it reportedly aims to go public early in 2027. A weak IPO would put a lower public price on Microsoft\u2019s roughly 24% stake, but Microsoft\u2019s adjusted earnings already leave OpenAI out.",
-      "pub_date": "2026-12-12T19:21:00Z",
-      "source": "TIKR",
-      "url": "https://finance.yahoo.com/technology/ai/articles/openai-looks-more-more-wework-192100552.html"
-    },
-    {
-      "title": "Losing Control of AI Is \u201cNo Longer a Theoretical Risk,\u201d Says Microsoft\u2019s Brad Smith. Rules Are Coming for Microsoft Too",
-      "summary": "Key TakeawaysMicrosoft President Brad Smith said losing human control over AI is now a practical problem, and Microsoft wants lawmakers to set AI safety rules as soon as the first half of 2027. Microsoft\u2019s own proposal would reach its cloud, the OpenAI and Anthropic models it sells, and its own AI agents.",
-      "pub_date": "2026-12-12T19:20:43Z",
-      "source": "TIKR",
-      "url": "https://finance.yahoo.com/technology/ai/articles/losing-control-ai-no-longer-192043989.html"
-    },
-    {
-      "title": "The AI boom\u2019s debt bonanza is drying up amid Fed rate hikes, raising fears of a credit bust and contagion",
-      "summary": "\"The bottom line is that pricier financing through wider credit spreads may soon force a slowdown in AI capex.\"",
-      "pub_date": "2026-12-12T16:49:00Z",
-      "source": "Fortune",
-      "url": "https://finance.yahoo.com/technology/ai/articles/ai-boom-debt-bonanza-drying-164900853.html"
-    },
-    {
-      "title": "Nebius Is Down 4% in a Year Despite 571% Revenue Growth. Is It Really \u201ca Hyperscaler Model\u201d?",
-      "summary": "Key TakeawaysNebius is down 4% in a year: its own deals and results carried it to a June high, and then a neocloud financing scare that also hit CoreWeave and IREN knocked it down 72% from there. Third-quarter revenue rose 571% to $980.",
-      "pub_date": "2026-12-12T16:06:42Z",
-      "source": "TIKR",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/nebius-down-4-despite-571-160642567.html"
-    },
-    {
-      "title": "Opinion: Anthropic Is \u201cTrying to Be the Last Company of All Time,\u201d per Jason Calacanis. Software Holders Should Worry",
-      "summary": "Key TakeawaysJason Calacanis said on This Week in Startups that Anthropic is \u201ctrying to be the last company of all time,\u201d after predicting it will launch email, a Slack rival and an operating system. Calacanis doesn\u2019t think the goal is fully realistic.",
-      "pub_date": "2026-12-12T15:38:00Z",
-      "source": "TIKR",
-      "url": "https://finance.yahoo.com/technology/ai/articles/opinion-anthropic-trying-last-company-153800316.html"
     }
   ]
 }

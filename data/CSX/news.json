@@ -1,7 +1,14 @@
 {
   "ticker": "CSX",
-  "generated_at": "2026-12-12T23:36:36.835938+00:00",
+  "generated_at": "2026-12-13T11:13:05.660514+00:00",
   "items": [
+    {
+      "title": "Street Calls of the Week",
+      "summary": "Investing.com -- This is the headline analyst action for each session, with no price moves attached. Friday\u2019s call is the latest as of 10:02 AM EST.",
+      "pub_date": "2026-12-13T10:30:03Z",
+      "source": "Investing.com",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/street-calls-week-103003104.html"
+    },
     {
       "title": "Deutsche Bank downgrades 2 transportation stocks ahead of 2027",
       "summary": "Investing.com -- Deutsche Bank downgraded CSX and XPO to Hold from Buy, saying 2027 will favor stock selection over a broad call on the transportation sector.",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-05T13:00:14Z",
       "source": "Investor's Business Daily",
       "url": "https://www.investors.com/news/crowdstrike-ulta-beauty-stock-buy-points/?src=A00220&yptr=yahoo"
-    },
-    {
-      "title": "3 Dividend Stocks That Own the Rails and Machines America Runs On",
-      "summary": "Two railroads and one machine maker keep handing shareholders bigger checks, yet one of them faces a regulatory fight that could test its streak. Which dividend payers earn the trust of retirees, and where does the risk hide?",
-      "pub_date": "2026-12-04T19:17:30Z",
-      "source": "24/7 Wall St.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/3-dividend-stocks-own-rails-191730498.html"
     }
   ]
 }

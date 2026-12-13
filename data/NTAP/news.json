@@ -1,7 +1,21 @@
 {
   "ticker": "NTAP",
-  "generated_at": "2026-12-12T23:37:19.691513+00:00",
+  "generated_at": "2026-12-13T11:13:59.934514+00:00",
   "items": [
+    {
+      "title": "NetApp Sees AI Demand Driving Growth Despite Higher Storage Costs",
+      "summary": "NetApp (NASDAQ:NTAP) is seeing broad demand for data infrastructure as customers modernize their systems for artificial intelligence, even as higher component costs push up storage prices, CEO George Kurian said at the Nasdaq Conference. Kurian said the company\u2019s second-quarter revenue and hybrid c",
+      "pub_date": "2026-12-13T11:12:09Z",
+      "source": "MarketBeat",
+      "url": "https://finance.yahoo.com/technology/ai/articles/netapp-sees-ai-demand-driving-111209563.html"
+    },
+    {
+      "title": "NetApp Sees AI Storage Demand Climb as Novus Revenue Nears and Cloud Growth Holds Steady",
+      "summary": "NetApp (NASDAQ:NTAP) is seeing stronger demand for data infrastructure as customers modernize systems and invest in artificial intelligence, Chief Financial Officer Wissam Jabre said during a discussion hosted by Barclays analyst Tim Long. Jabre said NetApp\u2019s second-quarter revenue rose 35%, with a",
+      "pub_date": "2026-12-13T00:12:02Z",
+      "source": "MarketBeat",
+      "url": "https://finance.yahoo.com/technology/ai/articles/netapp-sees-ai-storage-demand-001202129.html"
+    },
     {
       "title": "Moving 1-2% of NAND to SLC Cuts Bit Growth \u201c5 Points, 6 Points, 7 Points\u201d, per UBS. Sandisk Likes That",
       "summary": "Key TakeawaysUBS analyst Tim Arcuri said that if AI customers ran just 1% to 2% of NAND bits in SLC mode, industry bit growth would fall by 5 to 7 points. That would tighten flash supply without a new fab, just as TrendForce and Bernstein call for memory prices to fall or peak.",
@@ -43,20 +57,6 @@
       "pub_date": "2026-12-08T20:17:24Z",
       "source": "24/7 Wall St.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/3-dividend-stocks-behind-drives-201724607.html"
-    },
-    {
-      "title": "Reasons to Buy Penguin Solutions Stock Despite a 34% Six-Month Decline",
-      "summary": "PENG's AI infrastructure growth, rising earnings estimates and discounted valuation stand out despite a 34% six-month share-price drop.",
-      "pub_date": "2026-12-08T17:27:00Z",
-      "source": "Zacks",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/reasons-buy-penguin-solutions-stock-172700231.html"
-    },
-    {
-      "title": "Western Digital's Neocloud Opportunity: Can it Fuel HDD Growth?",
-      "summary": "WDC eyes new HDD growth opportunities as rising storage demand from neocloud providers and AI labs complements traditional hyperscale demand.",
-      "pub_date": "2026-12-08T13:25:00Z",
-      "source": "Zacks",
-      "url": "https://finance.yahoo.com/technology/ai/articles/western-digitals-neocloud-opportunity-fuel-132500724.html"
     }
   ]
 }

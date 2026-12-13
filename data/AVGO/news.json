@@ -1,62 +1,62 @@
 {
   "ticker": "AVGO",
-  "generated_at": "2026-12-12T23:36:24.153191+00:00",
+  "generated_at": "2026-12-13T11:12:49.660786+00:00",
   "items": [
+    {
+      "title": "The AI infrastructure trade set for 2 key rebuttals as Lutnick heads for Congress: What to watch this week",
+      "summary": "After yet another dramatic week filled with more Nvidia intrigue and scandal, a turbulent stock market, and a more hawkish Fed, investors go into their last full week before Christmas feeling just a little on edge.",
+      "pub_date": "2026-12-13T11:00:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/article/the-ai-infrastructure-trade-set-for-2-key-rebuttals-as-lutnick-heads-for-congress-what-to-watch-this-week-110000359.html"
+    },
+    {
+      "title": "Palantir Billionaire Peter Thiel Buys an AI Index Fund That Can Crush the S&P 500 in 2027 (and Beyond)",
+      "summary": "Thiel Macro made a semiconductor fund its largest holding in the third quarter.",
+      "pub_date": "2026-12-13T10:32:02Z",
+      "source": "Motley Fool",
+      "url": "https://finance.yahoo.com/technology/ai/articles/palantir-billionaire-peter-thiel-buys-103202161.html"
+    },
+    {
+      "title": "Nvidia \u201cHas Its Problems Right Now. Broadcom Does Not,\u201d per Stephanie Link. Is It Time to Switch?",
+      "summary": "Key TakeawaysNvidia (NVDA) faces regulatory and governance concerns despite reporting 103% quarterly revenue growth. Broadcom (AVGO) reported 245% growth in AI semiconductor revenue and has a stronger two-year earnings growth outlook.",
+      "pub_date": "2026-12-13T09:50:36Z",
+      "source": "TIKR",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-problems-now-broadcom-does-095036272.html"
+    },
+    {
+      "title": "NVDA, AMD, AVGO Stocks In Focus As US Closes 3 China AI Chip Loopholes \u2014 IO Fund Flags Key Risks",
+      "summary": "Analysts at IO Fund noted that these new rules could create additional compliance hurdles for Nvidia, AMD and other companies selling advanced computing chips.",
+      "pub_date": "2026-12-13T08:30:50Z",
+      "source": "Stocktwits",
+      "url": "https://finance.yahoo.com/technology/ai/articles/nvda-amd-avgo-stocks-focus-083050434.html"
+    },
+    {
+      "title": "\u201cFor Every Nvidia, You Have a Broadcom,\u201d per Stephanie Link. Broadcom Holders Get the Steadier Half of AI",
+      "summary": "Key TakeawaysBroadcom (AVGO) reported fourth-quarter revenue of $35. 4 billion, up 97%, while AI semiconductor revenue surged 245%.",
+      "pub_date": "2026-12-13T07:52:02Z",
+      "source": "TIKR",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/every-nvidia-broadcom-per-stephanie-075202509.html"
+    },
+    {
+      "title": "Broadcom CEO Expects AI Customers to Outgrow Its Financial 'Crutches'",
+      "summary": "Quick Read Broadcom beat fourth-quarter revenue and earnings estimates, issued stronger-than-expected first-quarter guidance and raised its fiscal 2027 AI revenue forecast by $10 billion to $125 billion. AI semiconductor revenue surged 245% year over year to $22.3 billion, while CEO...",
+      "pub_date": "2026-12-13T02:30:05Z",
+      "source": "Benzinga",
+      "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-ceo-expects-ai-customers-023005871.html"
+    },
+    {
+      "title": "What Is Broadcom (AVGO) Really Building With Its New AI Chip Partnership?",
+      "summary": "Broadcom (NasdaqGS:AVGO) is working on an undisclosed AI chip partnership that industry sources link to SpaceX's xAI project. The semiconductor supplier is reported to be engaged with xAI on potential custom accelerators tailored to the lab's model training needs. Management has been supporting early-stage AI customers such as Anthropic while indicating an expectation of future stand-alone financial footing for these partners. The emerging Broadcom and xAI chip collaboration matters...",
+      "pub_date": "2026-12-13T01:10:11Z",
+      "source": "Simply Wall St.",
+      "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-avgo-really-building-ai-011011585.html"
+    },
     {
       "title": "\u201cAlmost 80% or More of the Cuts\u201d Came From GPU Volumes, per Bloomberg Intelligence. Nvidia Absorbs Most of the Downgrade",
       "summary": "Key TakeawaysBloomberg Intelligence\u2019s Kunjan Sobhani says \u201calmost 80% or more\u201d of the firm\u2019s latest chip forecast cuts, which start in 2028, came from GPU unit volumes. That puts most of the downgrade on Nvidia and on AMD\u2019s GPUs, while the custom chips Broadcom sells were cut much less.",
       "pub_date": "2026-12-12T19:44:18Z",
       "source": "TIKR",
       "url": "https://finance.yahoo.com/markets/stocks/articles/almost-80-more-cuts-came-194418582.html"
-    },
-    {
-      "title": "Broadcom CEO Hock Tan Is Only Counting on 60% of AI Data Centers Coming Online in 2028: Here's Why AI Demand Will Get a 'Haircut'",
-      "summary": "Quick Read Broadcom CEO Hock Tan expects only about 60% of the roughly 40 data center sites tracked for 2028 to come online, citing financing, permitting, power and supply-chain constraints. The company builds that uncertainty into its forecasts by applying...",
-      "pub_date": "2026-12-12T19:30:06Z",
-      "source": "Benzinga",
-      "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-ceo-hock-tan-only-193006065.html"
-    },
-    {
-      "title": "Broadcom Is \u201ca Net Beneficiary\u201d of Any Nvidia Trouble, per an Analyst. Nvidia\u2019s Mess Is Broadcom\u2019s Opening",
-      "summary": "Key TakeawaysNvidia (NVDA:NASDAQ)\u2018s late quarterly report, filed Dec. 9, warned it could face material fines over possible US export-control violations.",
-      "pub_date": "2026-12-12T17:36:22Z",
-      "source": "TIKR",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-net-beneficiary-nvidia-trouble-173622367.html"
-    },
-    {
-      "title": "Broadcom's AI Sales Just Surged 245%, Yet the Stock Is Still Down Over 30%. Here's the Exact Price I'd Pay to Buy It for 2027.",
-      "summary": "Broadcom just raised its fiscal 2027 AI chip outlook to $125 billion, yet shares remain more than 30% below their 52-week high. Here is what a long-term cash-flow model says the stock could be worth -- and the exact entry price I'd wait for.",
-      "pub_date": "2026-12-12T17:20:02Z",
-      "source": "Motley Fool",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/broadcoms-ai-sales-just-surged-172002088.html"
-    },
-    {
-      "title": "Broadcom\u2019s AI Chips Beat by $600 Million. Nothing Else Moved the Needle",
-      "summary": "Key TakeawaysBroadcom (AVGO:NASDAQ)\u2018s fiscal Q4 revenue rose 97% to $35. 4 billion, and its AI chip revenue rose 245% to $22.",
-      "pub_date": "2026-12-12T12:38:36Z",
-      "source": "TIKR",
-      "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-ai-chips-beat-600-123836227.html"
-    },
-    {
-      "title": "Is xAI Broadcom\u2019s Mystery Fifth AI Customer? Two Analysts Think So",
-      "summary": "Hock Tan says Broadcom serves all five frontier AI labs but won't name them, and two analysts think they've spotted the missing one. The stock jumped anyway, yet one omission from Tan's forecast may matter far more than any customer name.",
-      "pub_date": "2026-12-12T12:32:24Z",
-      "source": "24/7 Wall St.",
-      "url": "https://finance.yahoo.com/technology/ai/articles/xai-broadcom-mystery-fifth-ai-123224293.html"
-    },
-    {
-      "title": "Broadcom Is Propping Up Two AI Startups, but Hock Tan Expects Them to Walk Soon: 'We Expect Them to Be Independent\u2026'",
-      "summary": "Quick Read Broadcom CEO Hock Tan said the company is carefully backing the computing commitments of two early-stage AI customers but expects both startups to become financially independent as they grow. Tan pointed to Anthropic\u2019s IPO as a positive sign...",
-      "pub_date": "2026-12-12T12:30:05Z",
-      "source": "Benzinga",
-      "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-propping-two-ai-startups-123005351.html"
-    },
-    {
-      "title": "Broadcom Just Proved Why It's a Better Buy Than Nvidia for 2027",
-      "summary": "Nvidia's new filings show widening investigations, while Broadcom explained how its custom chips are winning business from GPUs.",
-      "pub_date": "2026-12-12T12:23:01Z",
-      "source": "Motley Fool",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-just-proved-why-better-122301111.html"
     }
   ]
 }

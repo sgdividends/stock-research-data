@@ -1,7 +1,21 @@
 {
   "ticker": "COIN",
-  "generated_at": "2026-12-12T23:36:34.746400+00:00",
+  "generated_at": "2026-12-13T11:13:02.413307+00:00",
   "items": [
+    {
+      "title": "Coinbase Global (COIN) Gets Washington Ruling That Erases $4 Million Staking Fine",
+      "summary": "Coinbase Global (NasdaqGS:COIN) won a ruling in Washington state that its crypto staking service is not a security. A Washington administrative law judge overturned a previous regulatory order and voided a US$4 million fine against Coinbase. The decision applies to Coinbase's staking program under Washington law and addresses how those services are classified by the state. This Washington ruling that Coinbase staking is not a security is an important piece to weigh alongside the rest of our...",
+      "pub_date": "2026-12-13T07:07:46Z",
+      "source": "Simply Wall St.",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-global-coin-gets-washington-070746033.html"
+    },
+    {
+      "title": "How Coinbase Engineers Are Using AI Agents",
+      "summary": "Jesse Pollak, creator and head of Base, walks through the zero-retention models, PII filtering and agent approval rules that let Coinbase move fast with AI while raising its security bar. From Unchained, the no-hype resource for all things crypto.",
+      "pub_date": "2026-12-13T03:00:00Z",
+      "source": "Unchained",
+      "url": "https://finance.yahoo.com/video/coinbase-engineers-using-ai-agents-030000802.html"
+    },
     {
       "title": "How Much Bitcoin Would You Need to Become a Millionaire?",
       "summary": "Bitcoin just hit a three-year low after the longest slump in its history, and the price of a millionaire's stack is shifting fast. Quantum fears, ETF outflows, and bold forecasts will decide whether that window stays open.",
@@ -43,20 +57,6 @@
       "pub_date": "2026-12-12T08:16:15Z",
       "source": "BeInCrypto",
       "url": "https://finance.yahoo.com/markets/crypto/articles/ai-agents-ever-pay-bitcoin-081615587.html"
-    },
-    {
-      "title": "Coinbase CEO Brian Armstrong Says Bitcoin Could Become AI's Preferred Currency \u2014 Echoes Elon Musk's Energy Thesis",
-      "summary": "According to the CEO, Bitcoin is an existing currency backed by energy and computing resources, unlike traditional fiat currencies.",
-      "pub_date": "2026-12-12T04:11:51Z",
-      "source": "Stocktwits",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-ceo-brian-armstrong-says-041151404.html"
-    },
-    {
-      "title": "Trump Media\u2019s Bitcoin Lender Can Sell Its Collateral Without A Margin Call If The Loan Reaches 87% Of The Coins\u2019 Value. The Company Has Has Reportedly Already Been Issued Multiple Margin Calls",
-      "summary": "Buried in Trump Media's Bitcoin loan is a clause that lets the lender skip the warning and act on its own. With margin calls reportedly already sent and the stock sliding to record lows, what does the fine print allow?",
-      "pub_date": "2026-12-11T23:58:15Z",
-      "source": "24/7 Wall St.",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/trump-media-bitcoin-lender-sell-235815770.html"
     }
   ]
 }

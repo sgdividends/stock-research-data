@@ -1,7 +1,14 @@
 {
   "ticker": "ADP",
-  "generated_at": "2026-12-12T23:36:18.351138+00:00",
+  "generated_at": "2026-12-13T11:12:42.853507+00:00",
   "items": [
+    {
+      "title": "Street Calls of the Week",
+      "summary": "Investing.com -- This is the headline analyst action for each session, with no price moves attached. Friday\u2019s call is the latest as of 10:02 AM EST.",
+      "pub_date": "2026-12-13T10:30:03Z",
+      "source": "Investing.com",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/street-calls-week-103003104.html"
+    },
     {
       "title": "Is Avnet (AVT) Stock Outpacing Its Computer and Technology Peers This Year?",
       "summary": "Here is how Avnet (AVT) and Automatic Data Processing (ADP) have performed compared to their sector so far this year.",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-09T13:00:06Z",
       "source": "Benzinga",
       "url": "https://finance.yahoo.com/markets/articles/saving-10-75k-salary-retirement-130006494.html"
-    },
-    {
-      "title": "Automatic Data Processing (ADP) Dividend Hike Keeps Valuation Questions Front And Center",
-      "summary": "Automatic Data Processing (ADP) lifted its quarterly dividend from $1.70 to $1.90, extending a 52-year streak of annual increases and putting the payout policy firmly in focus for income-oriented investors. At a share price of $321.71, Automatic Data Processing has logged a 21.30% 90 day share price return and a 27.22% year to date share price return, while its 1 year total shareholder return of 28.20% points to momentum that recent dividend and guidance updates have kept firmly in the...",
-      "pub_date": "2026-12-09T12:13:02Z",
-      "source": "Simply Wall St.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/automatic-data-processing-adp-dividend-121302903.html"
     }
   ]
 }
