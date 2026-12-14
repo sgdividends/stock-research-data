@@ -1,7 +1,14 @@
 {
   "ticker": "IT",
-  "generated_at": "2026-12-13T11:13:40.510004+00:00",
+  "generated_at": "2026-12-14T03:04:24.560023+00:00",
   "items": [
+    {
+      "title": "AI Was Supposed to Make Coding Cheaper. Gartner Predicts It Will Cost More Than Human Developers",
+      "summary": "Quick Read Gartner predicts that 80% of enterprises will face significant budget overruns from usage-based AI coding tools by 2027. Poor-quality AI-generated code, unused software licenses and unexpected usage fees are adding to software development costs. AI Coding Mistakes Eating...",
+      "pub_date": "2026-12-13T19:00:07Z",
+      "source": "Benzinga",
+      "url": "https://finance.yahoo.com/technology/ai/articles/ai-supposed-coding-cheaper-gartner-190007855.html"
+    },
     {
       "title": "Gartner Stock: Is IT Underperforming the Technology Sector?",
       "summary": "Over the past year, Gartner has underperformed the technology sector, and analysts remain skeptical about the stock.",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-04T03:16:06Z",
       "source": "Simply Wall St.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/datadog-ddog-named-leader-gartners-031606479.html"
-    },
-    {
-      "title": "Why Is Gartner (IT) Down 11.5% Since Last Earnings Report?",
-      "summary": "Gartner (IT) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues.",
-      "pub_date": "2026-12-03T15:30:14Z",
-      "source": "Zacks",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/why-gartner-down-11-5-153014809.html"
     }
   ]
 }

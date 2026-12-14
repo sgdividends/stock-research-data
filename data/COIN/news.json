@@ -1,7 +1,28 @@
 {
   "ticker": "COIN",
-  "generated_at": "2026-12-13T11:13:02.413307+00:00",
+  "generated_at": "2026-12-14T03:04:00.903065+00:00",
   "items": [
+    {
+      "title": "Why Does Trump Media Keep Sending Bitcoin to Binance? Is It Selling to Cover Debt?",
+      "summary": "Hundreds of Bitcoin are moving from a Trump Media wallet to an exchange the company never named as a lender, just as hefty loan payments and a reported margin call collide. The reason may be hiding in the details.",
+      "pub_date": "2026-12-13T18:01:48Z",
+      "source": "24/7 Wall St.",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/why-does-trump-media-keep-180148602.html"
+    },
+    {
+      "title": "Coinbase lifts crypto borrowing caps to $15 million against Bitcoin",
+      "summary": "Coinbase said on Thursday, December 10, that eligible customers can now borrow up to $15 million against Bitcoin through its crypto-backed loans product, roughly triple the previous ceiling. The raise lands on a sizable book: roughly $1.7 billion of the more than $3.4 billion the product has reportedly originated since ...",
+      "pub_date": "2026-12-13T10:31:20Z",
+      "source": "Coinspeaker",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-lifts-crypto-borrowing-caps-103120015.html"
+    },
+    {
+      "title": "Coinbase to shield 85% of stored crypto from quantum risk by end of February",
+      "summary": "Coinbase said on Thursday, December 10, that it will move stored crypto to single-use wallets and put quantum safeguards around 85% of all assets on its platform by February 28, 2027. The announcement, posted by the exchange\u2019s official account, commits Coinbase to finish upgrading all stored Bitcoin (BTC) by January ...",
+      "pub_date": "2026-12-13T09:18:44Z",
+      "source": "99bitcoins",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-shield-85-stored-crypto-091844694.html"
+    },
     {
       "title": "Coinbase Global (COIN) Gets Washington Ruling That Erases $4 Million Staking Fine",
       "summary": "Coinbase Global (NasdaqGS:COIN) won a ruling in Washington state that its crypto staking service is not a security. A Washington administrative law judge overturned a previous regulatory order and voided a US$4 million fine against Coinbase. The decision applies to Coinbase's staking program under Washington law and addresses how those services are classified by the state. This Washington ruling that Coinbase staking is not a security is an important piece to weigh alongside the rest of our...",
@@ -36,27 +57,6 @@
       "pub_date": "2026-12-12T16:31:03Z",
       "source": "24/7 Wall St.",
       "url": "https://finance.yahoo.com/markets/crypto/articles/bill-gates-says-ai-break-163103537.html"
-    },
-    {
-      "title": "What Is Mastercard (MA) Doing To Prepare Payments For The Quantum Era?",
-      "summary": "Mastercard (NYSE:MA) joined the Solana Foundation's new Post-Quantum Working Group on payment security in December 2026. The consortium also includes Coinbase, Stripe and other members focused on quantum-resistant cryptography for digital transactions. The working group aims to test and refine post-quantum cryptographic standards tailored to high-volume payment and settlement systems. Mastercard's move to join Solana's post-quantum cryptography consortium is an important context point...",
-      "pub_date": "2026-12-12T15:13:51Z",
-      "source": "Simply Wall St.",
-      "url": "https://finance.yahoo.com/technology/ai/articles/mastercard-ma-doing-prepare-payments-151351807.html"
-    },
-    {
-      "title": "19 stocks that were up at least 5% as the S&P 500 sank this week",
-      "summary": "Stocks bucking the week\u2019s downward trend included Meta Platforms, Broadcom and Coinbase.",
-      "pub_date": "2026-12-12T13:17:00Z",
-      "source": "MarketWatch",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/19-stocks-were-least-5-131700629.html"
-    },
-    {
-      "title": "Will AI Agents Ever Pay in Crypto? Brian Armstrong's Case vs. Coinbase's Data",
-      "summary": "Brian Armstrong says AI will pick crypto as money. Coinbase's AI agents pay in USDC, a dollar token that earns Coinbase millions.",
-      "pub_date": "2026-12-12T08:16:15Z",
-      "source": "BeInCrypto",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/ai-agents-ever-pay-bitcoin-081615587.html"
     }
   ]
 }

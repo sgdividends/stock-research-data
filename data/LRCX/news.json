@@ -1,7 +1,28 @@
 {
   "ticker": "LRCX",
-  "generated_at": "2026-12-13T11:13:47.913219+00:00",
+  "generated_at": "2026-12-14T03:04:29.551528+00:00",
   "items": [
+    {
+      "title": "A Korean Memory Maker Will \u201cReduce NAND Equipment Orders\u201d, per FundaAI. Less Supply Helps Sandisk. The Reason Doesn\u2019t",
+      "summary": "Key TakeawaysResearch firm FundaAI says a Korean memory maker told its equipment supplier it will cut NAND equipment orders and cancel some fab expansion plans. Less new NAND supply helps Sandisk\u2019s prices, but FundaAI ties the cut to weak confidence in long-term NAND demand, which Sandisk\u2019s growth depends on.",
+      "pub_date": "2026-12-13T20:21:26Z",
+      "source": "TIKR",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/korean-memory-maker-reduce-nand-202126953.html"
+    },
+    {
+      "title": "Memory Prices Needn\u2019t Fall \u201cUntil Memory Makers Lose Money Again\u201d, per SemiAnalysis. This Downturn Looks Shallower for Micron",
+      "summary": "Key TakeawaysSemiAnalysis expects memory prices to fall, but says they don\u2019t need to fall until memory makers lose money again. AI buyers are scrambling for memory as phone makers never did, and new supply keeps getting costlier, so suppliers need high margins to keep building.",
+      "pub_date": "2026-12-13T12:22:05Z",
+      "source": "TIKR",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/memory-prices-needn-t-fall-122205070.html"
+    },
+    {
+      "title": "SLC NAND \u201cCould Start to Drive Maybe Tens of Exabytes\u201d of Demand, Says Sandisk\u2019s CEO. Flash Supply Could Get Tighter",
+      "summary": "Key TakeawaysSandisk CEO David Goeckeler said customers\u2019 use cases for SLC flash \u201ccould start to drive maybe tens of exabytes of demand\u201d over the next couple of years. SLC stores one bit per cell, so each exabyte uses three to four times the usual wafer capacity, and Goeckeler estimates even a small shift could cut 20% supply growth to about 16%.",
+      "pub_date": "2026-12-13T12:06:38Z",
+      "source": "TIKR",
+      "url": "https://finance.yahoo.com/technology/articles/slc-nand-could-start-drive-120638601.html"
+    },
     {
       "title": "China\u2019s Alibaba, Tencent and ByteDance Want Korean Memory Deals \u201cInto 2035\u201d. Bernstein Heard Order Cuts. Who\u2019s Right?",
       "summary": "Key TakeawaysAlibaba, Tencent and ByteDance reportedly want Korean memory deals running into 2035, even as Bernstein says Chinese cloud providers cut memory orders in recent weeks. Bernstein aimed its downgrade at Micron.",
@@ -36,27 +57,6 @@
       "pub_date": "2026-12-11T21:45:03Z",
       "source": "Zacks",
       "url": "https://finance.yahoo.com/markets/stocks/articles/lam-research-lrcx-outperforms-broader-214503967.html"
-    },
-    {
-      "title": "Applied Materials Rises 4% After Leading Thursday\u2019s Rate-Hike Selloff, but the Chip Equipment Maker Is Still Down 17% in a Month",
-      "summary": "Record results and a bullish AI outlook did not stop this chip equipment giant from bleeding last week. Rates, memory prices, and China exposure all loom, and two rivals are telling very different stories about how deep the damage runs.",
-      "pub_date": "2026-12-11T20:02:47Z",
-      "source": "24/7 Wall St.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/applied-materials-rises-4-leading-200247644.html"
-    },
-    {
-      "title": "Nvidia Argues 1% of Sales Are at Risk, Gil Luria Says. He Says Up to \u201c20% of Sales.\u201d Who\u2019s Right?",
-      "summary": "Key TakeawaysGil Luria says Nvidia argues 1% of sales are at risk; he says up to 20%. China-headquartered customers brought in close to 10% of Nvidia\u2019s October-quarter revenue, the more realistic exposure.",
-      "pub_date": "2026-12-11T19:50:52Z",
-      "source": "TIKR",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-argues-1-sales-risk-195052129.html"
-    },
-    {
-      "title": "Nvidia Made Chips Available to \u201ca Carve Out That Was Selling to China,\u201d Says Mike Pence. It Warns of Fines",
-      "summary": "Key TakeawaysA revised indictment unsealed on Dec. 8 alleges that a Chinese executive worked with Super Micro\u2019s co-founder to send servers full of Nvidia chips to China for Megaspeed.",
-      "pub_date": "2026-12-11T17:42:17Z",
-      "source": "TIKR",
-      "url": "https://finance.yahoo.com/technology/articles/nvidia-made-chips-available-carve-174217074.html"
     }
   ]
 }

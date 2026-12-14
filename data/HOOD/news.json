@@ -1,7 +1,14 @@
 {
   "ticker": "HOOD",
-  "generated_at": "2026-12-13T11:13:33.673856+00:00",
+  "generated_at": "2026-12-14T03:04:19.323855+00:00",
   "items": [
+    {
+      "title": "Can You Exchange XRP for Tokenized Nvidia and Tesla Shares?",
+      "summary": "A new XRP Ledger integration lets holders trade into Nvidia and Tesla exposure, yet the token's price barely noticed. Learn what buyers actually receive, who gets locked out, and the empty order books that could decide whether this matters.",
+      "pub_date": "2026-12-13T18:19:31Z",
+      "source": "24/7 Wall St.",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/exchange-xrp-tokenized-nvidia-tesla-181931339.html"
+    },
     {
       "title": "The 5 most-traded S&P 500 stocks during overnight hours since 23/5 trading began",
       "summary": "While some S 500 stocks saw increased volumes during the new \u2018overnight\u2019 session, most of the investors who traded were based in Asia.",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-11T13:51:49Z",
       "source": "BeInCrypto",
       "url": "https://finance.yahoo.com/markets/crypto/articles/robinhood-trails-binance-tokenized-stocks-135149218.html"
-    },
-    {
-      "title": "Robinhood Event Contracts Jump 117% in November, Crypto Trading Falls 48%",
-      "summary": "Robinhood Markets (NASDAQ: $HOOD) said trading in its prediction markets more than doubled year over year in Novemb...",
-      "pub_date": "2026-12-11T13:45:00Z",
-      "source": "CryptoProwl",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/robinhood-event-contracts-jump-117-134500073.html"
     }
   ]
 }

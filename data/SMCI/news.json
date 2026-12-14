@@ -1,7 +1,28 @@
 {
   "ticker": "SMCI",
-  "generated_at": "2026-12-13T11:14:15.859216+00:00",
+  "generated_at": "2026-12-14T03:04:44.188144+00:00",
   "items": [
+    {
+      "title": "The Market Says AI Capex Is \u201cBeing Downgraded for Next Year,\u201d per David Rosenberg. That Hits Growth and Nvidia",
+      "summary": "Key TakeawaysDavid Rosenberg of Rosenberg Research said half of this year\u2019s US growth came from data center construction and AI spending, and that the stock market expects that spending to be cut next year. At the Dec.",
+      "pub_date": "2026-12-13T22:51:10Z",
+      "source": "TIKR",
+      "url": "https://finance.yahoo.com/technology/ai/articles/market-says-ai-capex-being-225110270.html"
+    },
+    {
+      "title": "Opinion: The \u201cSteroids of This AI Build-Out\u201d Will Wear Off, per Jim Chanos. Can Nvidia\u2019s Profits Hold?",
+      "summary": "Key TakeawaysShort seller Jim Chanos said it remains to be seen how much \u201cthe steroids of this AI build-out wear off\u201d and what that does to profits. Nvidia\u2019s operating margin nearly tripled from the year ended January 2023 to the year ended January 2026, so it has the most to give back if spending slows.",
+      "pub_date": "2026-12-13T21:36:27Z",
+      "source": "TIKR",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/opinion-steroids-ai-build-wear-213627205.html"
+    },
+    {
+      "title": "Open Models Are \u201can Endangered Species in Washington,\u201d Says David Sacks. That\u2019s a Problem for Nvidia",
+      "summary": "Key TakeawaysDavid Sacks, the former White House AI and crypto czar who now co-chairs the President\u2019s Council of Advisors on Science and Technology, said open models will \u201ceventually be regulated out of existence\u201d in the US. That\u2019s a risk for Nvidia: its CFO says US enterprises are \u201cprobably 80%\u201d on open models, which often run on Nvidia systems bought directly or from builders like Super Micro.",
+      "pub_date": "2026-12-13T12:18:13Z",
+      "source": "TIKR",
+      "url": "https://finance.yahoo.com/technology/ai/articles/open-models-endangered-species-washington-121813031.html"
+    },
     {
       "title": "Can Super Micro Computer (SMCI) Turn 99.9% Uptime Into An AI Services Edge?",
       "summary": "Super Micro Computer (NasdaqGS:SMCI) integrated DCBBS services with its SuperCloud and AI analytics platform to support AI infrastructure uptime targets. The combined offering is designed to provide a single control plane with real-time infrastructure health monitoring for large data center operators. Management is positioning the service around 99.9% AI infrastructure uptime supported by predictive maintenance and AI-driven incident response. This Super Micro Computer integration of DCBBS,...",
@@ -36,27 +57,6 @@
       "pub_date": "2026-12-11T16:08:19Z",
       "source": "24/7 Wall St.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/super-micro-down-22-month-160819531.html"
-    },
-    {
-      "title": "Nvidia Stock Has Had a Brutal Stretch. Its Late 10-Q Left the Numbers Intact",
-      "summary": "Key TakeawaysNvidia stock is nearly half off its 52-week high after the company missed Friday\u2019s 10-Q deadline, citing material weaknesses in its internal controls. Analysts still expect normalized EPS about 72% higher in fiscal 2028, and Dell just reported a record $132.",
-      "pub_date": "2026-12-11T15:51:31Z",
-      "source": "TIKR",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-had-brutal-stretch-155131688.html"
-    },
-    {
-      "title": "Super Micro Falls 4% as Nvidia Will Own Systems \u201cfor Their Entire Useful Life\u201d",
-      "summary": "Key TakeawaysSuper Micro shares fell 4% after Jensen Huang said Nvidia will keep owning systems it supplies to some regional cloud providers. Super Micro booked 70.",
-      "pub_date": "2026-12-11T15:20:24Z",
-      "source": "TIKR",
-      "url": "https://finance.yahoo.com/news/super-micro-falls-4-nvidia-152024782.html"
-    },
-    {
-      "title": "Can Penguin Solutions' Record Backlog Sustain Strong Revenue Growth?",
-      "summary": "PENG's record backlog and accelerating AI infrastructure and memory bookings support its fiscal 2027 revenue outlook of approximately 40% growth.",
-      "pub_date": "2026-12-11T13:35:00Z",
-      "source": "Zacks",
-      "url": "https://finance.yahoo.com/technology/ai/articles/penguin-solutions-record-backlog-sustain-133500599.html"
     }
   ]
 }
