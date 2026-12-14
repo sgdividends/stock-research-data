@@ -1,7 +1,14 @@
 {
   "ticker": "MKC",
-  "generated_at": "2026-12-14T03:04:31.919847+00:00",
+  "generated_at": "2026-12-14T20:19:14.029598+00:00",
   "items": [
+    {
+      "title": "Principal Financial cyberattack aftermath drags into second week",
+      "summary": "Employees at major companies including American Express and Fidelity National Financial can\u2019t access their 401(k) accounts.",
+      "pub_date": "2026-12-14T15:13:15Z",
+      "source": "Cybersecurity Dive",
+      "url": "https://finance.yahoo.com/technology/ai/articles/principal-financial-cyberattack-aftermath-drags-151315628.html"
+    },
     {
       "title": "3 Dividend Stocks Investors Are Watching As The Fed Pushes Money Toward Value",
       "summary": "The Fed is openly leaning on the stock market to cool inflation, and that puts a spotlight on quieter corners where dividends and value matter more than hype. When rapid policy shifts unsettle growth stories, investors often start hunting for solid cash flows and income that can help steady returns during choppy trading. This article walks through three U.S. dividend payers from a defensive value screener that appear especially exposed to the latest Fed-driven crosswinds. The three dividend...",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-11T20:06:21Z",
       "source": "TIKR",
       "url": "https://finance.yahoo.com/markets/stocks/articles/mccormick-snap-one-dividend-stock-200621913.html"
-    },
-    {
-      "title": "Major 401(K) Outage Forces American Express, McCormick to Issue Warnings as Principal Financial Systems Remain Down for 10th Day",
-      "summary": "A tech outage at Principal Financial has entered its 10th day, forcing companies like American Express and McCormick to warn employees about limited access to their 401(k) accounts. Find out more!",
-      "pub_date": "2026-12-11T19:37:03Z",
-      "source": "Barchart",
-      "url": "https://finance.yahoo.com/markets/options/articles/major-401-k-outage-forces-193703937.html"
     }
   ]
 }

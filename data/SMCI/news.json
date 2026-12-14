@@ -1,7 +1,21 @@
 {
   "ticker": "SMCI",
-  "generated_at": "2026-12-14T03:04:44.188144+00:00",
+  "generated_at": "2026-12-14T20:19:35.027175+00:00",
   "items": [
+    {
+      "title": "DELL is Undervalued at 8.85X P/E: Here's Why You Should Buy the Stock",
+      "summary": "Dell Technologies trades at an attractive 8.85X forward P/E despite a 130.4% rally, with robust AI server demand supporting further upside.",
+      "pub_date": "2026-12-14T16:18:00Z",
+      "source": "Zacks",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/dell-undervalued-8-85x-p-161800493.html"
+    },
+    {
+      "title": "How Big Could Dell Stock's Next Fall Be?",
+      "summary": "Dell Technologies shares lost about 9% on Friday, December 11, and have now fallen nearly half from their fall peak. That drop is not one of the market-wide sell-offs below, so if the whole market turns, a fall like that would come on top of it. How far has Dell fallen in past sell-offs compared with the S&P 500, and how long did it stay down.",
+      "pub_date": "2026-12-14T13:56:38Z",
+      "source": "Trefis",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/big-could-dell-stocks-next-135638567.html"
+    },
     {
       "title": "The Market Says AI Capex Is \u201cBeing Downgraded for Next Year,\u201d per David Rosenberg. That Hits Growth and Nvidia",
       "summary": "Key TakeawaysDavid Rosenberg of Rosenberg Research said half of this year\u2019s US growth came from data center construction and AI spending, and that the stock market expects that spending to be cut next year. At the Dec.",
@@ -43,20 +57,6 @@
       "pub_date": "2026-12-11T17:42:17Z",
       "source": "TIKR",
       "url": "https://finance.yahoo.com/technology/articles/nvidia-made-chips-available-carve-174217074.html"
-    },
-    {
-      "title": "Super Micro Is Down 14% in a Week on the AI Selloff and China Chip Probes. Time to Load Up?",
-      "summary": "Key TakeawaysSuper Micro Computer stock fell 14% in the past week as AI stocks sold off, and Dell and Nvidia also fell sharply. Dell has no legal case hanging over it and still fell almost as much, so most of the drop looks like investors souring on AI spending.",
-      "pub_date": "2026-12-11T17:08:21Z",
-      "source": "TIKR",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/super-micro-down-14-week-170821445.html"
-    },
-    {
-      "title": "Super Micro Is Down 22% in a Month as Dell Sinks 8% Today and AI Server Stocks Reel From NVIDIA\u2019s Testimony and a Taiwan Export Probe",
-      "summary": "A congressional transcript says NVIDIA quietly blocked several Super Micro deals, and Taiwan is now chasing servers that may have slipped toward China. Why is Super Micro bearing the heaviest headline risk while its bigger rivals hold most of their gains?",
-      "pub_date": "2026-12-11T16:08:19Z",
-      "source": "24/7 Wall St.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/super-micro-down-22-month-160819531.html"
     }
   ]
 }
