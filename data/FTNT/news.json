@@ -1,7 +1,21 @@
 {
   "ticker": "FTNT",
-  "generated_at": "2026-12-15T17:56:48.122368+00:00",
+  "generated_at": "2026-12-16T09:04:20.659980+00:00",
   "items": [
+    {
+      "title": "Dow Jones Futures: Techs Signal Another Strong Open After Dow, Nvidia Hit New Lows",
+      "summary": "Another solid open fizzled, with the Dow Jones and Nvidia setting fresh lows. Anthropic and Cloudflare were winners.",
+      "pub_date": "2026-12-16T04:09:47Z",
+      "source": "Investor's Business Daily",
+      "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-dow-nvidia-hit-new-lows-anthropic-spacex-cloudflare/?src=A00220&yptr=yahoo"
+    },
+    {
+      "title": "Fortinet (FTNT) Advances While Market Declines: Some Information for Investors",
+      "summary": "Fortinet (FTNT) concluded the recent trading session at $171.6, signifying a +1.92% move from its prior day's close.",
+      "pub_date": "2026-12-15T21:50:04Z",
+      "source": "Zacks",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/fortinet-ftnt-advances-while-market-215004257.html"
+    },
     {
       "title": "Cybersecurity Is Defying the Tech Sell-Off: 3 Ways to Play It in 2027",
       "summary": "Cybersecurity stocks like BUG, SentinelOne, and Netskope are surging in late 2026 amid post-quantum encryption warnings, major breaches, and strong earnings, though valuations now exceed analyst price targets.",
@@ -15,6 +29,13 @@
       "pub_date": "2026-12-15T14:15:00Z",
       "source": "Zacks",
       "url": "https://finance.yahoo.com/markets/stocks/articles/cybersecurity-etfs-emerge-compelling-growth-141500455.html"
+    },
+    {
+      "title": "The Post-Quantum \u2018Y2K\u2019: Why Hardware-First Fortinet Could Outpace Software Rivals",
+      "summary": "As enterprises prepare for the post-quantum era, could Fortinet\u2019s hardware-first model turn an encryption overhaul into a powerful growth catalyst for FTNT stock?",
+      "pub_date": "2026-12-15T12:25:19Z",
+      "source": "Barchart",
+      "url": "https://finance.yahoo.com/technology/articles/post-quantum-y2k-why-hardware-122519091.html"
     },
     {
       "title": "NET Stock Jumps on Cloudflare's $8.6B AI Deal: Can Growth Justify 43x Sales?",
@@ -36,27 +57,6 @@
       "pub_date": "2026-12-14T17:02:18Z",
       "source": "GuruFocus.com",
       "url": "https://finance.yahoo.com/markets/stocks/articles/palo-alto-networks-stocks-rise-170218823.html"
-    },
-    {
-      "title": "PANW vs. FTNT: Which Cybersecurity Stock Has an Edge Right Now?",
-      "summary": "Fortinet's lower valuation and growing AI security demand give it an edge over Palo Alto Networks, which faces near-term gross margin pressure.",
-      "pub_date": "2026-12-14T12:54:00Z",
-      "source": "Zacks",
-      "url": "https://finance.yahoo.com/technology/articles/panw-vs-ftnt-cybersecurity-stock-125400933.html"
-    },
-    {
-      "title": "Top AI Cybersecurity Stocks to Buy as Digital Threats Keep Rising",
-      "summary": "Rising cyber threats and growing AI adoption are creating new opportunities for cybersecurity companies that are integrating AI into their security platforms.",
-      "pub_date": "2026-12-14T12:48:00Z",
-      "source": "Zacks",
-      "url": "https://finance.yahoo.com/technology/ai/articles/top-ai-cybersecurity-stocks-buy-124800584.html"
-    },
-    {
-      "title": "3 Cybersecurity Stocks Retail Investors Are Watching As AI Risk Spending Shifts",
-      "summary": "AI is having a very public reality check, with Anthropic\u2019s CEO openly questioning how far anyone really understands these models, even as Anthropic\u2019s valuation near $1.6tn and share price about 40% above IPO keep the hype burning. That mix of excitement and unease is exactly where digital risk management stocks live. This article examines three cybersecurity and digital risk companies exposed to these AI headlines and explains why their stories deserve a closer look. The three stocks...",
-      "pub_date": "2026-12-14T11:10:50Z",
-      "source": "Simply Wall St.",
-      "url": "https://finance.yahoo.com/technology/ai/articles/3-cybersecurity-stocks-retail-investors-111050890.html"
     }
   ]
 }

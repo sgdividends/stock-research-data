@@ -1,20 +1,27 @@
 {
   "ticker": "AZO",
-  "generated_at": "2026-12-15T17:56:30.875008+00:00",
+  "generated_at": "2026-12-16T09:03:54.786962+00:00",
   "items": [
+    {
+      "title": "Review & Preview: Wiped Out",
+      "summary": "The Dow erased its gains for the year as all three major indexes declined.",
+      "pub_date": "2026-12-16T00:55:00Z",
+      "source": "Barrons.com",
+      "url": "https://www.barrons.com/articles/stocks-today-dow-erases-annual-gains-6223f9ea?siteid=yhoof2&yptr=yahoo"
+    },
+    {
+      "title": "A DIY Boom Ahead?",
+      "summary": "As interest rates rise, drivers keep their cars longer, prompting more purchases of replacement parts.",
+      "pub_date": "2026-12-15T18:49:00Z",
+      "source": "Barrons.com",
+      "url": "https://www.barrons.com/articles/a-diy-boom-ahead-0695ef57?siteid=yhoof2&yptr=yahoo"
+    },
     {
       "title": "3 Auto Parts Stocks for 2027 as Drivers Keep Old Vehicles on the Road",
       "summary": "With new-car prices and financing costs still high, drivers are keeping older vehicles longer-potentially supporting demand for SMP, ORLY and AZO.",
       "pub_date": "2026-12-14T14:55:00Z",
       "source": "Zacks",
       "url": "https://finance.yahoo.com/markets/stocks/articles/3-auto-parts-stocks-2027-145500724.html"
-    },
-    {
-      "title": "A DIY Boom Ahead?",
-      "summary": "As interest rates rise, drivers keep their cars longer, prompting more purchases of replacement parts.",
-      "pub_date": "2026-12-11T23:50:00Z",
-      "source": "Barrons.com",
-      "url": "https://www.barrons.com/articles/a-diy-boom-ahead-0695ef57?siteid=yhoof2&yptr=yahoo"
     },
     {
       "title": "Large-cap US stocks holding gains as broader market sells off",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-09T07:09:34Z",
       "source": "Simply Wall St.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/autozone-stock-earnings-beat-raises-070934165.html"
-    },
-    {
-      "title": "Stock Market Today, Dec. 8: Nasdaq Rebounds as Microsoft Surges 4% and AI Stocks Find Their Footing",
-      "summary": "Markets climbed higher Tuesday as Microsoft helped lift technology stocks and Charter Communications surged more than 11%, setting the stage for a closely watched Federal Reserve decision.",
-      "pub_date": "2026-12-08T22:11:03Z",
-      "source": "Motley Fool",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-8-221103315.html"
     }
   ]
 }

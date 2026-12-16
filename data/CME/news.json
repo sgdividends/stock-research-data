@@ -1,7 +1,21 @@
 {
   "ticker": "CME",
-  "generated_at": "2026-12-15T17:56:34.816010+00:00",
+  "generated_at": "2026-12-16T09:04:02.503622+00:00",
   "items": [
+    {
+      "title": "Gold Down More Than 1% on Strong Dollar, Fed Rate-Hike Bets",
+      "summary": "Gold prices fell more than 1% as a stronger dollar and expectations of further U.S. rate hikes weighed on the outlook.",
+      "pub_date": "2026-12-16T08:29:00Z",
+      "source": "The Wall Street Journal",
+      "url": "https://www.wsj.com/finance/commodities-futures/gold-falls-as-data-firms-fed-rate-hike-case-79c62cb2?siteid=yhoof2&yptr=yahoo"
+    },
+    {
+      "title": "6 Big Funds Bought CME Last Quarter, While 6 Sold. Who\u2019s Right?",
+      "summary": "Key TakeawaysSix big funds bought CME Group in the third quarter and six sold, led by Skye Global\u2019s new $24 million stake and Viking Global\u2019s $34 million exit. Viking also sold out of Intercontinental Exchange, and funds on both sides cut their Visa stakes.",
+      "pub_date": "2026-12-15T22:43:42Z",
+      "source": "TIKR",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/6-big-funds-bought-cme-224342202.html"
+    },
     {
       "title": "Coinbase Launches U.S. Stock Perps, Taking On Traditional Exchange Operators",
       "summary": "Coinbase (NASDAQ: $COIN) on Tuesday began listing perpetual futures on 57 of the largest U.S.-listed stocks and exc...",
@@ -11,7 +25,7 @@
     },
     {
       "title": "BC-Lumber Futures",
-      "summary": "NEW YORK (AP) \u2014 Prices as of 12:30:00 PM Tuesday, December 15.Contract Open High Low Last Change Today's Volume Monday's Volume  Jan 27 552.",
+      "summary": "NEW YORK (AP) \u2014 Prices as of 4:05:00 PM Tuesday, December 15.Contract Open High Low Last Change Today's Volume Monday's Volume  Jan 27 552.",
       "pub_date": "2026-12-15T15:30:14Z",
       "source": "Associated Press",
       "url": "https://finance.yahoo.com/markets/commodities/articles/bc-lumber-futures-153014654.html"
@@ -43,20 +57,6 @@
       "pub_date": "2026-12-14T15:30:12Z",
       "source": "Associated Press",
       "url": "https://finance.yahoo.com/markets/commodities/articles/bc-lumber-futures-153012931.html"
-    },
-    {
-      "title": "Oil Prices Fall To Four-Month Lows On Israel, Iran News, Inventory Rebound",
-      "summary": "Oil prices fall to August lows on Israel's Prime Minister switch, Congress' Iran war powers moves. U.S. oil stockpile rebounds.",
-      "pub_date": "2026-12-11T15:42:27Z",
-      "source": "Investor's Business Daily",
-      "url": "https://www.investors.com/news/oil-prices-fall-august-low-israel-netanyahu-iran-war-powers-oil-inventories-energy-stocks/?src=A00220&yptr=yahoo"
-    },
-    {
-      "title": "BC-Lumber Futures",
-      "summary": "NEW YORK (AP) \u2014 Prices as of 4:05:00 PM Friday, December 11.Contract Open High Low Last Change Today's Volume Thursday's Volume  Jan 27 551.",
-      "pub_date": "2026-12-11T15:31:16Z",
-      "source": "Associated Press",
-      "url": "https://finance.yahoo.com/markets/commodities/articles/bc-lumber-futures-153116678.html"
     }
   ]
 }

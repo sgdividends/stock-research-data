@@ -1,13 +1,34 @@
 {
   "ticker": "AKAM",
-  "generated_at": "2026-12-15T17:56:27.915252+00:00",
+  "generated_at": "2026-12-16T09:03:49.361771+00:00",
   "items": [
+    {
+      "title": "Akamai Technologies (AKAM) Lands AI Cloud Deployments As Capacity Buildout Widens",
+      "summary": "Akamai Technologies (NasdaqGS:AKAM) reported fresh enterprise wins on its cloud computing platform tied to production AI workloads. The company highlighted multi phase capacity expansions across its infrastructure to support specialized GPU requirements for these AI deployments. Management cited new cloud customers in Asia Pacific and migrations of workloads from larger hyperscale providers to Akamai's platform. These AI driven customer deployments and capacity build outs need to be weighed...",
+      "pub_date": "2026-12-16T01:13:53Z",
+      "source": "Simply Wall St.",
+      "url": "https://finance.yahoo.com/technology/ai/articles/akamai-technologies-akam-lands-ai-011353635.html"
+    },
     {
       "title": "Cloudflare Makes Strategic Pivot In $8.6 Billion AI Compute Deal. Here's What Investors Should Know.",
       "summary": "Cloudflare stock climbed amid a seven-year, $8.6 billion deal to provide computing infrastructure to an unnamed AI model maker.",
-      "pub_date": "2026-12-15T15:12:17Z",
+      "pub_date": "2026-12-15T21:15:01Z",
       "source": "Investor's Business Daily",
       "url": "https://www.investors.com/news/technology/cloudflare-stock/?src=A00220&yptr=yahoo"
+    },
+    {
+      "title": "Cloudflare has an edge over Akamai on AI infrastructure costs, Jefferies says",
+      "summary": "Cloudflare\u2019s (NYSE:NET) seven-year AI deal worth more than $8.6 billion requires less capital per dollar of contracted computing revenue than Akamai\u2019s agreement, according to Jefferies. The US AI customer committed $7.9 billion to CPU infrastructure and increased its software and services...",
+      "pub_date": "2026-12-15T18:57:00Z",
+      "source": "Proactive",
+      "url": "https://finance.yahoo.com/technology/ai/articles/2-cloudflare-edge-over-akamai-185700593.html"
+    },
+    {
+      "title": "Why Akamai Still Has \u2018a Lot to Prove\u2019 After Its $11.6 Billion Anthropic Deal",
+      "summary": "Citi warns heavy upfront spending for Akamai\u2019s Anthropic deal could weigh on returns even as AI-driven cybersecurity demand picks up.",
+      "pub_date": "2026-12-15T17:02:00Z",
+      "source": "Barrons.com",
+      "url": "https://www.barrons.com/articles/akamai-stock-anthropic-ai-cybersecurity-d10419da?siteid=yhoof2&yptr=yahoo"
     },
     {
       "title": "Cloudflare Soars 6% on $8.6 Billion AI Compute Deal That CFO Calls \u201cSignificantly Accretive\u201d",
@@ -36,27 +57,6 @@
       "pub_date": "2026-12-15T11:07:06Z",
       "source": "Trefis",
       "url": "https://finance.yahoo.com/technology/ai/articles/net-stock-jumps-cloudflares-8-110706879.html"
-    },
-    {
-      "title": "Cloudflare Is Up 50% in a Year. Truist Sees Another 28%",
-      "summary": "Key TakeawaysTruist kept its Buy rating on Cloudflare and raised its price target to $400 from $350, about 28% above the Dec. 14 close.",
-      "pub_date": "2026-12-15T07:01:23Z",
-      "source": "TIKR",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/cloudflare-50-truist-sees-another-070123518.html"
-    },
-    {
-      "title": "Akamai Technologies Eyes Up to $1.3 Billion in 2027 Cloud Revenue as AI Demand Grows",
-      "summary": "Akamai Technologies (NASDAQ:AKAM) expects its cloud infrastructure business to generate $1.1 billion to $1.3 billion in revenue in 2027, as demand for artificial intelligence computing helps drive growth, Chief Executive Officer Tom Leighton said at a Nasdaq conference. Leighton said Akamai has rec",
-      "pub_date": "2026-12-14T01:12:15Z",
-      "source": "MarketBeat",
-      "url": "https://finance.yahoo.com/technology/ai/articles/akamai-technologies-eyes-1-3-011215098.html"
-    },
-    {
-      "title": "3 Cybersecurity Stocks in Focus After Principal Financial Login Outage",
-      "summary": "A suspected cyberattack that has locked Principal Financial Group retirement customers out of roughly US$625b in savings is a blunt reminder that digital security is now a core part of financial risk, not a back-office chore. When access to money freezes, attention shifts to the companies trying to prevent the next outage. This article explores three cybersecurity stocks exposed to this news, and how that exposure could matter for your portfolio decisions. The three stocks below are only a...",
-      "pub_date": "2026-12-12T00:16:54Z",
-      "source": "Simply Wall St.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/3-cybersecurity-stocks-focus-principal-001654775.html"
     }
   ]
 }

@@ -1,7 +1,28 @@
 {
   "ticker": "ALL",
-  "generated_at": "2026-12-15T17:56:28.274043+00:00",
+  "generated_at": "2026-12-16T09:03:50.183142+00:00",
   "items": [
+    {
+      "title": "Allstate Discloses AI-Driven Cyberattacks. Corporate America Has a Problem.",
+      "summary": "The company says in a regulatory filing that it had taken several applications offline and restricted access to certain systems, temporarily disrupting customer service, insurance agent support, and sales of new policies.",
+      "pub_date": "2026-12-16T08:07:00Z",
+      "source": "Barrons.com",
+      "url": "https://www.barrons.com/articles/allstate-ai-cyberattack-corporate-risk-93628fcf?siteid=yhoof2&yptr=yahoo"
+    },
+    {
+      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+      "pub_date": "2026-12-15T23:48:41Z",
+      "source": "TechCrunch",
+      "url": "https://finance.yahoo.com/technology/ai/articles/allstate-finally-admits-massive-tech-234841886.html"
+    },
+    {
+      "title": "Allstate shares slip 2% after insurer discloses AI-driven cyberattacks",
+      "summary": "Investing.com -- Allstate Corp (NYSE:ALL) shares fell 2% in after-hours trading on Tuesday after the insurer disclosed that suspicious network activity detected last month stemmed from artificial intelligence-driven cyberattacks. In a Form 8-K filing with the Securities and Exchange Commission, the company said it first identified the unauthorized activity in its technology environment on November 18, 2026.",
+      "pub_date": "2026-12-15T22:59:10Z",
+      "source": "Investing.com",
+      "url": "https://finance.yahoo.com/technology/ai/articles/allstate-shares-slip-2-insurer-225910770.html"
+    },
     {
       "title": "Progressive to Expand Catastrophe Protection Through $125M Cat Bond (Revised)",
       "summary": "PGR seeks $125 million in catastrophe bond protection for 2027 as insurers tap capital markets to manage natural disaster risks as per Artemis.",
@@ -36,27 +57,6 @@
       "pub_date": "2026-12-11T21:45:02Z",
       "source": "Zacks",
       "url": "https://finance.yahoo.com/markets/stocks/articles/allstate-stock-falls-amid-market-214502614.html"
-    },
-    {
-      "title": "Allstate (ALL) Stock Moves -1.74%: What You Should Know",
-      "summary": "Allstate (ALL) closed the most recent trading day at $260.53, moving 1.74% from the previous trading session.",
-      "pub_date": "2026-12-10T21:50:03Z",
-      "source": "Zacks",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/allstate-stock-moves-1-74-215003189.html"
-    },
-    {
-      "title": "Allstate\u2019s website is down again, while agents complain of continued outages",
-      "summary": "Allstate's tech outage continues, as its website goes down again. Agents said their internal software is still impacted.",
-      "pub_date": "2026-12-10T19:18:10Z",
-      "source": "TechCrunch",
-      "url": "https://finance.yahoo.com/technology/articles/allstate-website-down-again-while-191810120.html"
-    },
-    {
-      "title": "Can Aviloo Partnership Strengthen Assurant's EV Protection Business?",
-      "summary": "AIZ's Aviloo partnership brings rapid battery checks and degradation protection to used EVs. Can dealership adoption drive growth?",
-      "pub_date": "2026-12-10T15:03:00Z",
-      "source": "Zacks",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/aviloo-partnership-strengthen-assurants-ev-150300396.html"
     }
   ]
 }

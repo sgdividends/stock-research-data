@@ -1,7 +1,14 @@
 {
   "ticker": "NTAP",
-  "generated_at": "2026-12-15T17:57:10.228401+00:00",
+  "generated_at": "2026-12-16T09:04:47.163704+00:00",
   "items": [
+    {
+      "title": "How Is NetApp\u2019s Stock Performance Compared to Other Tech Software Stocks",
+      "summary": "NetApp has outperformed the broader market over the past year, supported by strong cash flows and AI demand, while analysts remain moderately bullish.",
+      "pub_date": "2026-12-15T12:50:04Z",
+      "source": "Barchart",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/netapp-stock-performance-compared-other-125004305.html"
+    },
     {
       "title": "Will Raised Guidance Change NetApp (NTAP) Narrative",
       "summary": "NetApp reported past second quarter fiscal 2027 revenue of US$2.3b and net income of US$453m, alongside higher full year revenue, margin and earnings guidance and an affirmed US$0.52 per share dividend scheduled for January 27, 2027. The business tied these results to rising demand for AI focused storage, hybrid cloud and hyperscale offerings, supported by new platforms such as Novus and AI Data Engine that aim to deepen NetApp\u2019s role in large scale data and AI infrastructure. With that...",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-13T00:12:02Z",
       "source": "MarketBeat",
       "url": "https://finance.yahoo.com/technology/ai/articles/netapp-sees-ai-storage-demand-001202129.html"
-    },
-    {
-      "title": "Moving 1-2% of NAND to SLC Cuts Bit Growth \u201c5 Points, 6 Points, 7 Points\u201d, per UBS. Sandisk Likes That",
-      "summary": "Key TakeawaysUBS analyst Tim Arcuri said that if AI customers ran just 1% to 2% of NAND bits in SLC mode, industry bit growth would fall by 5 to 7 points. That would tighten flash supply without a new fab, just as TrendForce and Bernstein call for memory prices to fall or peak.",
-      "pub_date": "2026-12-11T15:51:59Z",
-      "source": "TIKR",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/moving-1-2-nand-slc-155159084.html"
     }
   ]
 }
