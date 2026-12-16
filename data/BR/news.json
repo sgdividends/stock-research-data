@@ -1,7 +1,14 @@
 {
   "ticker": "BR",
-  "generated_at": "2026-12-16T09:03:57.859070+00:00",
+  "generated_at": "2026-12-16T20:41:06.511024+00:00",
   "items": [
+    {
+      "title": "Is Broadridge Financial Stock Underperforming the Nasdaq?",
+      "summary": "Broadridge Financial has underperformed the Nasdaq Composite over the past year, with Wall Street analysts maintaining a fairly bullish outlook on the stock\u2019s prospects.",
+      "pub_date": "2026-12-16T11:52:16Z",
+      "source": "Barchart",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/broadridge-financial-stock-underperforming-nasdaq-115216802.html"
+    },
     {
       "title": "How Many Shares of Broadridge Financial Solutions or IBM Pay $1,000 a Month in Dividends?",
       "summary": "Key TakeawaysCollecting $1,000 a month in dividends takes 2,753 shares of Broadridge Financial Solutions, about $542,300, or 1,776 shares of IBM, about $488,900. IBM\u2019s higher yield saves about $53,300 up front, but its dividend grew 0.",
@@ -24,6 +31,20 @@
       "url": "https://finance.yahoo.com/markets/stocks/articles/hold-fold-broadridge-36-6-151100595.html"
     },
     {
+      "title": "Broadridge and LSEG partner to advance onchain repo settlement",
+      "summary": "Broadridge and LSEG have partnered to integrate DiSH into the DLR repo platform and connect DLX to LSEG's Digital Securities Depository.",
+      "pub_date": "2026-12-11T09:57:50Z",
+      "source": "The Paypers",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/broadridge-lseg-partner-advance-onchain-095750287.html"
+    },
+    {
+      "title": "DTCC and Broadridge plan on-chain proxy voting for tokenised stocks",
+      "summary": "DTCC and Broadridge have partnered to enable on-chain asset servicing for tokenised securities, starting with proxy voting for DTC-tokenised equities.",
+      "pub_date": "2026-12-10T17:31:55Z",
+      "source": "The Paypers",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/dtcc-broadridge-plan-chain-proxy-173155021.html"
+    },
+    {
       "title": "Does Raised Growth Outlook Change The Bull Case For Broadridge Financial Solutions (BR)?",
       "summary": "Broadridge Financial Solutions has recently tightened its focus on digital market infrastructure, expanding tokenization initiatives, deepening blockchain-based partnerships, and extending its Sentry platform toward front-office portfolio tools for private credit and CLO managers. The collaboration with London Stock Exchange Group and DTCC positions Broadridge inside the transaction and governance pipes of emerging onchain markets, tying its legacy proxy and processing franchise directly...",
       "pub_date": "2026-12-10T16:09:51Z",
@@ -36,27 +57,6 @@
       "pub_date": "2026-12-10T15:30:00Z",
       "source": "CryptoProwl",
       "url": "https://finance.yahoo.com/markets/crypto/articles/nyse-moves-closer-tokenized-stock-153000390.html"
-    },
-    {
-      "title": "Broadridge (BR) Stock May Be 50% Undervalued After Onchain Push",
-      "summary": "Broadridge Financial Solutions has ridden a long stretch of shareholder gains over the past five years, even though the last year has been harder going, which raises a simple question for you as an investor: Is the current price around US$196 per share adequately backed by the cash this business is expected to generate? Over the past 5 years Broadridge Financial Solutions has delivered a total return of about 20.9%, so anyone looking at the stock today is trying to judge whether that track...",
-      "pub_date": "2026-12-10T15:14:38Z",
-      "source": "Simply Wall St.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/broadridge-br-stock-may-50-151438252.html"
-    },
-    {
-      "title": "Broadridge Financial Solutions (BR) Has The Market Asking A Bigger Question",
-      "summary": "Broadridge Financial Solutions (BR) is drawing fresh attention after management raised its outlook for recurring revenue and adjusted earnings per share, while also launching a pilot to tokenize its own common stock. Recent trading reflects that shift in attention. Despite a year-to-date share price return that is down 11.03% and a 1-year total shareholder return that has declined 11.09%, Broadridge Financial Solutions has seen momentum build again, with a 7.69% 7-day share price gain and a...",
-      "pub_date": "2026-12-10T14:11:12Z",
-      "source": "Simply Wall St.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/broadridge-financial-solutions-br-market-141112756.html"
-    },
-    {
-      "title": "Broadridge Just Became the First S&P 500 Company to Tokenize Its Own Stock",
-      "summary": "Broadridge's stock jumped after it put its own shares on a ledger, but nobody can actually trade the tokens yet. Whether this pilot is real business or clever marketing hinges on one thing investors should watch before 2027.",
-      "pub_date": "2026-12-09T21:22:47Z",
-      "source": "24/7 Wall St.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/broadridge-just-became-first-p-212247630.html"
     }
   ]
 }

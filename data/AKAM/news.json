@@ -1,7 +1,21 @@
 {
   "ticker": "AKAM",
-  "generated_at": "2026-12-16T09:03:49.361771+00:00",
+  "generated_at": "2026-12-16T20:41:00.330897+00:00",
   "items": [
+    {
+      "title": "JPMorgan Raises Its Cloudflare Target to $435 After an $8.6 Billion AI Deal. Is It Still Too Low?",
+      "summary": "Key TakeawaysJPMorgan raised its Cloudflare price target to $435 from $375 on Dec. 15 and kept its Overweight rating.",
+      "pub_date": "2026-12-16T13:38:13Z",
+      "source": "TIKR",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-raises-cloudflare-target-435-133813058.html"
+    },
+    {
+      "title": "If You Ran Akamai, What Would You Fix First?",
+      "summary": "If you own Akamai Technologies, you own a profitable business and a stock that has gone nowhere. It is down about 3% in five years, while the S&P 500 returned about 58% with dividends. A strong past year, up about 27%, hasn't closed the gap.",
+      "pub_date": "2026-12-16T13:04:56Z",
+      "source": "Trefis",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/ran-akamai-fix-first-130456587.html"
+    },
     {
       "title": "Akamai Technologies (AKAM) Lands AI Cloud Deployments As Capacity Buildout Widens",
       "summary": "Akamai Technologies (NasdaqGS:AKAM) reported fresh enterprise wins on its cloud computing platform tied to production AI workloads. The company highlighted multi phase capacity expansions across its infrastructure to support specialized GPU requirements for these AI deployments. Management cited new cloud customers in Asia Pacific and migrations of workloads from larger hyperscale providers to Akamai's platform. These AI driven customer deployments and capacity build outs need to be weighed...",
@@ -43,20 +57,6 @@
       "pub_date": "2026-12-15T14:35:52Z",
       "source": "The Fly",
       "url": "https://finance.yahoo.com/markets/stocks/articles/goldman-downgraded-block-upgraded-wall-134911563.html"
-    },
-    {
-      "title": "Why Cloudflare's $8.6B AI deal will be 'good for them'",
-      "summary": "Guggenheim Securities senior research analyst and senior managing director of software, John DiFucci, sits down with Yahoo Finance's Julie Hyman to discuss Cloudflare's (NET) newest AI deal.",
-      "pub_date": "2026-12-15T14:10:33Z",
-      "source": "Yahoo Finance Video",
-      "url": "https://finance.yahoo.com/video/why-cloudflares-86b-ai-deal-will-be-good-for-them-141033939.html"
-    },
-    {
-      "title": "NET Stock Jumps on Cloudflare's $8.6B AI Deal: Can Growth Justify 43x Sales?",
-      "summary": "Cloudflare (NET) stock jumped 4.36% in after-hours trading to $325.11 after Reuters reported on Monday, December 14, that the company signed a seven-year agreement worth more than $8.6 billion with an unnamed U.S. AI company and raised its full-year revenue outlook. The extended-hours surge offers a partial rebound after the stock fell nearly 19% over the prior week from its December 4 closing peak of $384.01 to a regular-session close of $311.54.",
-      "pub_date": "2026-12-15T11:07:06Z",
-      "source": "Trefis",
-      "url": "https://finance.yahoo.com/technology/ai/articles/net-stock-jumps-cloudflares-8-110706879.html"
     }
   ]
 }

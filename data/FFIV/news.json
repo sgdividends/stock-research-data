@@ -1,7 +1,14 @@
 {
   "ticker": "FFIV",
-  "generated_at": "2026-12-16T09:04:18.955095+00:00",
+  "generated_at": "2026-12-16T20:41:21.263127+00:00",
   "items": [
+    {
+      "title": "5 stocks poised to gain from data center post-quantum cryptography upgrades",
+      "summary": "Investing.com -- William Blair told clients in a note Wednesday that it sees five stocks as the most significant potential beneficiaries of the shift to post-quantum cryptography in data centers.",
+      "pub_date": "2026-12-16T12:26:19Z",
+      "source": "Investing.com",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-poised-gain-data-122619343.html"
+    },
     {
       "title": "F5 Sees Quantum Security Driving Faster Upgrades as AI Demand Grows",
       "summary": "F5 (NASDAQ:FFIV) expects the shift to post-quantum cryptography to accelerate customer upgrades and capacity purchases, while artificial intelligence is driving demand for application delivery and security products, executives said during a discussion with Barclays analyst Tim Long. CEO, Chairman a",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-05T12:10:33Z",
       "source": "Simply Wall St.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/f5-ffiv-stock-could-19-121033688.html"
-    },
-    {
-      "title": "F5 (FFIV) Buys Zenity For $700 Million And Deepens Its AI Security Push",
-      "summary": "F5 (NasdaqGS: FFIV) agreed to acquire AI agent security provider Zenity for about US$700 million. The Zenity deal is intended to fold intent based AI agent security into F5's existing application and API platform. F5 also entered an AI security partnership with SCX.ai to support sovereign AI inference in Australia and New Zealand. Zenity's AI agent security acquisition and the SCX.ai alliance only capture part of what matters for F5's investment case. Ask Charlie what the 1 warning sign...",
-      "pub_date": "2026-12-05T11:15:40Z",
-      "source": "Simply Wall St.",
-      "url": "https://finance.yahoo.com/technology/ai/articles/f5-ffiv-buys-zenity-700-111540850.html"
     }
   ]
 }

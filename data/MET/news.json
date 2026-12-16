@@ -1,13 +1,27 @@
 {
   "ticker": "MET",
-  "generated_at": "2026-12-16T09:04:41.296615+00:00",
+  "generated_at": "2026-12-16T20:41:38.133344+00:00",
   "items": [
     {
       "title": "Allstate Discloses AI-Driven Cyberattacks. Corporate America Has a Problem.",
       "summary": "The company says in a regulatory filing that it had taken several applications offline and restricted access to certain systems, temporarily disrupting customer service, insurance agent support, and sales of new policies.",
-      "pub_date": "2026-12-16T08:07:00Z",
+      "pub_date": "2026-12-16T17:44:00Z",
       "source": "Barrons.com",
       "url": "https://www.barrons.com/articles/allstate-ai-cyberattack-corporate-risk-93628fcf?siteid=yhoof2&yptr=yahoo"
+    },
+    {
+      "title": "Allstate, MetLife, Athene all impacted by wave of attacks targeting insurance sector",
+      "summary": "Threat actors used AI-enabled tools to accelerate attacks targeting various financial services companies in recent weeks.",
+      "pub_date": "2026-12-16T16:37:06Z",
+      "source": "Cybersecurity Dive",
+      "url": "https://finance.yahoo.com/technology/ai/articles/allstate-metlife-athene-impacted-wave-163706934.html"
+    },
+    {
+      "title": "MetLife's Asset Management Growth Supports Earnings Diversification",
+      "summary": "MET's PineBridge acquisition expands MIM's capabilities as AUM and other revenues grow.",
+      "pub_date": "2026-12-16T15:44:00Z",
+      "source": "Zacks",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/metlifes-asset-management-growth-supports-154400628.html"
     },
     {
       "title": "\u2018Fertile Ground for Bad Actors,\u2019 Says Analyst as MetLife Joins Growing List of Insurers Hit by Cyberattacks",
@@ -43,20 +57,6 @@
       "pub_date": "2026-12-14T12:07:41Z",
       "source": "Simply Wall St.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/metlife-met-still-bargain-equity-120741893.html"
-    },
-    {
-      "title": "MetLife (MET) Pulls Back Despite Long Term Gains, Is It Still 20% Undervalued?",
-      "summary": "MetLife (MET) is back in focus after fresh performance figures put some concrete numbers around this long-running insurer. The stock closed at $88.72, with return patterns that appear mixed over different holding periods. Recent moves have been choppy. The share price has fallen 3.1% over the last day and is down 13.6% across the past month. Yet MetLife still carries a 10.5% year to date share price gain alongside a 48.3% three year total shareholder return, which suggests long term holders...",
-      "pub_date": "2026-12-14T11:09:36Z",
-      "source": "Simply Wall St.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/metlife-met-pulls-back-despite-110936584.html"
-    },
-    {
-      "title": "3 Life Insurance Dividend Stocks That Could Benefit From Higher Interest Rates",
-      "summary": "One insurer survived a crisis dividend cut to 1 cent, and another just raised its payout while disability claims climb. Three insurers turn bond income into shareholder checks, but only one has a record that should make retirees pause.",
-      "pub_date": "2026-12-12T16:07:25Z",
-      "source": "24/7 Wall St.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/3-life-insurance-dividend-stocks-160725656.html"
     }
   ]
 }

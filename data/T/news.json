@@ -1,7 +1,14 @@
 {
   "ticker": "T",
-  "generated_at": "2026-12-16T09:05:03.577598+00:00",
+  "generated_at": "2026-12-16T20:41:51.551361+00:00",
   "items": [
+    {
+      "title": "Better High-Yield Dividend Stock: AT&T vs. Amdocs",
+      "summary": "Key TakeawaysAmdocs fell about 30% on Nov. 4 after guiding fiscal 2027 revenue down 14% to 18% on a dispute with T-Mobile, which lifted its yield to 5.",
+      "pub_date": "2026-12-16T17:52:02Z",
+      "source": "TIKR",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/better-high-yield-dividend-stock-175202042.html"
+    },
     {
       "title": "AT&T (T) Reaches Seamless Satellite To Phone Handoff Milestone On Regular Smartphones",
       "summary": "AT&T (NYSE:T) and AST SpaceMobile reported successful voice and data handoffs between ground and satellite networks using standard smartphones. The test showed calls and data sessions moving between terrestrial cell sites and satellites without dropping on unmodified consumer devices. Both companies framed the trial as a step toward offering space-based cellular broadband service in areas without conventional coverage. This seamless terrestrial to satellite handoff on regular phones is one...",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-15T13:14:43Z",
       "source": "Trefis",
       "url": "https://finance.yahoo.com/markets/stocks/articles/t-owes-160-billion-dividend-131443201.html"
-    },
-    {
-      "title": "AST SpaceMobile vs. Rocket Lab: Which Space Stock Is a Better Buy for 2027?",
-      "summary": "Two space giants, two very different bets: one aims to beat cellular dead zones from orbit, the other already launches rockets for government and commercial customers.",
-      "pub_date": "2026-12-14T21:05:01Z",
-      "source": "Motley Fool",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/ast-spacemobile-vs-rocket-lab-210501373.html"
     }
   ]
 }

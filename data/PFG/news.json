@@ -1,7 +1,35 @@
 {
   "ticker": "PFG",
-  "generated_at": "2026-12-16T09:04:51.032416+00:00",
+  "generated_at": "2026-12-16T20:41:41.773589+00:00",
   "items": [
+    {
+      "title": "December outages: From Principal Financial to Meta, a running list as AI hacking fears grow",
+      "summary": "There have been a handful of high-profile outages and cybersecurity incidents in the first half of December.",
+      "pub_date": "2026-12-14T19:31:24Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/article/december-outages-from-principal-financial-to-meta-a-running-list-as-ai-hacking-fears-grow-193124048.html"
+    },
+    {
+      "title": "Will the Market Bottom by Christmas\u2014or Is Another Wave of Selling Ahead?",
+      "summary": "Marc Chaikin sees a market bottom taking shape before Christmas, citing a 2018-style Fed setup, nosebleed Costco and Walmart multiples and cybersecurity demand.",
+      "pub_date": "2026-12-16T18:00:00Z",
+      "source": "MarketBeat",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/market-bottom-christmas-another-wave-180000785.html"
+    },
+    {
+      "title": "MetLife's Asset Management Growth Supports Earnings Diversification",
+      "summary": "MET's PineBridge acquisition expands MIM's capabilities as AUM and other revenues grow.",
+      "pub_date": "2026-12-16T15:44:00Z",
+      "source": "Zacks",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/metlifes-asset-management-growth-supports-154400628.html"
+    },
+    {
+      "title": "Retirement plan outage tests trust",
+      "summary": "For nearly two weeks, retirement savers around the country couldn't get into their 401(k) accounts because of an outage at Principal Financial Group.",
+      "pub_date": "2026-12-16T12:20:04Z",
+      "source": "Axios",
+      "url": "https://finance.yahoo.com/markets/options/articles/retirement-plan-outage-tests-trust-122004563.html"
+    },
     {
       "title": "\u2018Fertile Ground for Bad Actors,\u2019 Says Analyst as MetLife Joins Growing List of Insurers Hit by Cyberattacks",
       "summary": "On Tuesday, MetLife Inc. (NYSE:MET) disclosed a data breach affecting its U.S. group benefits portals, adding to a series of cyber incidents targeting insurance and retirement companies. MetLife Data Breach Exposes Information In an SEC filing, the New York-based insurer said the incident occurred last month and exposed some information in its U.S. group benefits portals. After detecting suspicious activity, MetLife temporarily took certain systems offline for less than a day and introduced addi",
@@ -29,34 +57,6 @@
       "pub_date": "2026-12-15T17:18:00Z",
       "source": "Barrons.com",
       "url": "https://www.barrons.com/advisor/articles/principal-financial-401k-outage-investor-lawsuits-36549512?siteid=yhoof2&yptr=yahoo"
-    },
-    {
-      "title": "Principal Financial customers can access their 401(k)s again after 12-day outage",
-      "summary": "Principal's 12-day outage has ended. Here's what retirement savers should know now that access is restored.",
-      "pub_date": "2026-12-08T19:59:42Z",
-      "source": "Yahoo Personal Finance",
-      "url": "https://finance.yahoo.com/personal-finance/investing/article/principal-financial-customers-can-access-their-401ks-again-after-12-day-outage-170658973.html"
-    },
-    {
-      "title": "Is AI Threatening Your Retirement? Michael Burry\u2019s Latest Big Short Says Yes.",
-      "summary": "A famous short seller bet against a retirement insurer, and a 401(k) provider locked customers out for 11 days. Your retirement may be exposed to both risks twice, and most savers have never checked how.",
-      "pub_date": "2026-12-15T16:44:51Z",
-      "source": "24/7 Wall St.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/ai-threatening-retirement-michael-burry-164451718.html"
-    },
-    {
-      "title": "Cloudflare\u2019s New AI Customer Shows Thirst for Cybersecurity",
-      "summary": "The company\u2019s co-founder and CEO says companies are banging their door down.",
-      "pub_date": "2026-12-15T15:25:00Z",
-      "source": "Barrons.com",
-      "url": "https://www.barrons.com/articles/cloudflare-stock-cybersecurity-demand-ai-customer-012de115?siteid=yhoof2&yptr=yahoo"
-    },
-    {
-      "title": "Principal Financial Back Online After 12-Day Outage",
-      "summary": "Principal Financial said its systems are back online, after a nearly two-week outage that left many customers locked out of their retirement savings accounts.",
-      "pub_date": "2026-12-15T15:23:38Z",
-      "source": "The Wall Street Journal",
-      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-15-2026/card/principal-financial-back-online-after-12-day-outage-INShZnTkr5rETralx04s?siteid=yhoof2&yptr=yahoo"
     }
   ]
 }

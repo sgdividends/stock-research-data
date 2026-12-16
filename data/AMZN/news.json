@@ -1,7 +1,21 @@
 {
   "ticker": "AMZN",
-  "generated_at": "2026-12-16T09:03:51.674356+00:00",
+  "generated_at": "2026-12-16T20:41:01.794787+00:00",
   "items": [
+    {
+      "title": "NYC Delivery Protection Act poised to license, regulate Amazon delivery drivers",
+      "summary": "\u201cThe 8:30\u201d hosts, Julie Hyman, Pras Subramanian, and Jake Conley, discuss New York City's potential enactment of the Delivery Protection Act, which would license and regulate delivery drivers and companies like Amazon (AMZN) that use third-party services, and whether the rule is as burdensome as Amazon warns or as necessary as the city states.",
+      "pub_date": "2026-12-16T14:45:50Z",
+      "source": "Yahoo Finance Video",
+      "url": "https://finance.yahoo.com/video/nyc-delivery-protection-act-poised-to-license-regulate-amazon-delivery-drivers-144550756.html"
+    },
+    {
+      "title": "Beyond GPUs: Amazon's multibillion-dollar bet on laser chips",
+      "summary": "The next big opportunity in AI chips may have less to do with processing information than with moving it.\n\nAmazon (AMZN) is spending billions of dollars on specialized laser chips from European semiconductor maker STMicroelectronics (STM), under a multiyear agreement announced Wednesday. The deal underscores a growing area of AI infrastructure spending beyond the graphics processing units, or GPUs, that have made Nvidia (NVDA) the world's most valuable chip designer.",
+      "pub_date": "2026-12-16T12:59:33Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/article/beyond-gpus-amazons-multibillion-dollar-bet-on-laser-chips-125933561.html"
+    },
     {
       "title": "Amazon doubles down on threat to move delivery operations out of NYC if Mamdani-backed bill passes",
       "summary": "Amazon said Tuesday it would serve New York City from outside the five boroughs if the City Council passes a delivery worker bill backed by Mayor Zohran Mamdani. The company predicted 5,000 workers would lose their jobs and said customers would likely pay a fee of up to $5 per order.",
@@ -10,53 +24,39 @@
       "url": "https://finance.yahoo.com/technology/article/amazon-doubles-down-on-threat-to-move-delivery-operations-out-of-nyc-if-mamdani-backed-bill-passes-221757328.html"
     },
     {
-      "title": "Zacks Investment Ideas feature highlights: Anthropic, Google, Meta, Microsoft, Amazon and Oracle",
-      "summary": "Despite record-low AI sentiment, surging hyperscaler spending, resilient GPU demand and improving cash flow prospects signal long-term growth potential.",
-      "pub_date": "2026-12-16T07:50:00Z",
-      "source": "Zacks",
-      "url": "https://finance.yahoo.com/technology/ai/articles/zacks-investment-ideas-feature-highlights-075000502.html"
+      "title": "Oracle Is Rising After Earnings. Is the Worst Over for a Stock Down 46% This Year?",
+      "summary": "Oracle is outgrowing every major hyperscaler, yet it trades cheaper than two of them while burning billions in cash. Whether the market fears the financing more than it values the growth could decide where this battered stock goes next.",
+      "pub_date": "2026-12-16T19:47:39Z",
+      "source": "24/7 Wall St.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-rising-earnings-worst-over-194739728.html"
     },
     {
-      "title": "The Zacks Analyst Blog Highlights Amazon, Morgan Stanley, Applied Materials and Alpha Pro Tech",
-      "summary": "AMZN, MS, AMAT and APT offer growth opportunities backed by AI demand, expanding wealth management operations and improving profitability.",
-      "pub_date": "2026-12-16T07:39:00Z",
-      "source": "Zacks",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-amazon-073900961.html"
+      "title": "Amazon Stocks Fall 1.31% as AWS Locks In AI Laser Supply With STMicroelectronics Warrants",
+      "summary": "The second multibillion-dollar agreement gives AWS rights to 13.6 million more ST shares, vesting as it buys.",
+      "pub_date": "2026-12-16T19:37:48Z",
+      "source": "GuruFocus.com",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-stocks-fall-1-31-193748921.html"
     },
     {
-      "title": "AWS, STMicroelectronics Expand Multibillion-Dollar Supply Deal for AI Data Centers",
-      "summary": "The European chip maker entered into a second multiyear, multibillion-dollar agreement with AWS to supply lasers for data centers as both companies seek to capitalize on AI infrastructure demand.",
-      "pub_date": "2026-12-16T07:17:00Z",
-      "source": "The Wall Street Journal",
-      "url": "https://www.wsj.com/tech/aws-stmicroelectronics-expand-multibillion-dollar-supply-deal-for-ai-data-centers-737879fd?siteid=yhoof2&yptr=yahoo"
+      "title": "56% of Fund Managers Now Expect Big Tech to Cut AI Spending",
+      "summary": "Fund managers are piling into stocks while betting the biggest AI spenders will blink. For anyone holding QQQ, that contradiction raises one question about the next earnings call, and a single price level could settle it.",
+      "pub_date": "2026-12-16T19:20:24Z",
+      "source": "24/7 Wall St.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/56-fund-managers-now-expect-192024836.html"
     },
     {
-      "title": "Amazon & Meta shares could rise before their free cash flow rebounds",
-      "summary": "Evercore\u2019s Mark Mahaney sees a potential turning point for internet stocks if investors gain confidence that heavy AI spending will eventually pay off.",
-      "pub_date": "2026-12-16T02:56:41Z",
-      "source": "TheStreet",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-meta-shares-could-rise-025641149.html"
+      "title": "What Does Amazon.com (AMZN) Gain From Its Laser AI Chip Deal?",
+      "summary": "Amazon.com (NasdaqGS:AMZN) has agreed a multibillion dollar, multiyear deal to buy laser based AI chips from STMicroelectronics. The arrangement includes warrants that could give Amazon a significant equity stake in STMicroelectronics if exercised. This chip supply pact moves Amazon beyond its traditional focus on GPU based hardware for training and running AI models. The multibillion dollar laser AI chip agreement with STMicroelectronics only captures part of what could reshape Amazon's AI...",
+      "pub_date": "2026-12-16T19:12:19Z",
+      "source": "Simply Wall St.",
+      "url": "https://finance.yahoo.com/technology/ai/articles/does-amazon-com-amzn-gain-191219003.html"
     },
     {
-      "title": "Nvidia Reportedly Sweetens Payment, Financing Terms For Major US Cloud Buyers Amid Chip Export Shifts",
-      "summary": "Nvidia is offering generous financing and extended payment windows to U.S. tech giants like Oracle and Amazon to bolster demand as shifting export rules threaten overseas sales, Semafor reported.",
-      "pub_date": "2026-12-15T23:48:10Z",
-      "source": "Stocktwits",
-      "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-reportedly-sweetens-payment-financing-234810939.html"
-    },
-    {
-      "title": "Amazon\u2019s 30-Minute Delivery Service Spreads to 300+ US Cities",
-      "summary": "Amazon Now uses small neighborhood facilities to host and ship essentials, betting speed will make Prime members shop more often.",
-      "pub_date": "2026-12-15T23:07:05Z",
-      "source": "Sourcing Journal",
-      "url": "https://finance.yahoo.com/small-business/articles/amazon-30-minute-delivery-spreads-230705195.html"
-    },
-    {
-      "title": "Amazon, Meta and Netflix Are Mark Mahaney\u2019s \u201cTop Three Picks in Large Cap.\u201d Time to Buy?",
-      "summary": "Key TakeawaysEvercore ISI\u2019s Mark Mahaney named Amazon, Meta and Netflix his top three large-cap picks for 2027, calling the setup the most attractive he\u2019s seen since 2023. Alphabet didn\u2019t make his list, even though the stock trades at 19x forward earnings.",
-      "pub_date": "2026-12-15T22:50:56Z",
-      "source": "TIKR",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-meta-netflix-mark-mahaney-225056659.html"
+      "title": "Tesla Applies For California Robotaxi Permit. The EV Giant Will Have To Do This.",
+      "summary": "Tesla took a big step to expand its robotaxi service beyond Texas and Florida. But the California robotaxi permit requires key disclosures.",
+      "pub_date": "2026-12-16T19:00:59Z",
+      "source": "Investor's Business Daily",
+      "url": "https://www.investors.com/news/tesla-robotaxi-california-robotaxi-cybercab-electric-vehicles-self-driving-cars/?src=A00220&yptr=yahoo"
     }
   ]
 }

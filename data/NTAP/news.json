@@ -1,7 +1,14 @@
 {
   "ticker": "NTAP",
-  "generated_at": "2026-12-16T09:04:47.163704+00:00",
+  "generated_at": "2026-12-16T20:41:40.634819+00:00",
   "items": [
+    {
+      "title": "Sandisk Up 4%, SK Hynix Up 5% as Memory Stocks Rebound Ahead of Micron Earnings",
+      "summary": "Key TakeawaysSandisk shares rose 7% this morning as memory stocks, SK hynix among them, rebounded ahead of Micron\u2019s results on Thursday. Micron\u2019s NAND price change is the number that matters for Sandisk, which sells only flash.",
+      "pub_date": "2026-12-16T14:38:58Z",
+      "source": "TIKR",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/sandisk-4-sk-hynix-5-143858952.html"
+    },
     {
       "title": "How Is NetApp\u2019s Stock Performance Compared to Other Tech Software Stocks",
       "summary": "NetApp has outperformed the broader market over the past year, supported by strong cash flows and AI demand, while analysts remain moderately bullish.",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-13T11:12:09Z",
       "source": "MarketBeat",
       "url": "https://finance.yahoo.com/technology/ai/articles/netapp-sees-ai-demand-driving-111209563.html"
-    },
-    {
-      "title": "NetApp Sees AI Storage Demand Climb as Novus Revenue Nears and Cloud Growth Holds Steady",
-      "summary": "NetApp (NASDAQ:NTAP) is seeing stronger demand for data infrastructure as customers modernize systems and invest in artificial intelligence, Chief Financial Officer Wissam Jabre said during a discussion hosted by Barclays analyst Tim Long. Jabre said NetApp\u2019s second-quarter revenue rose 35%, with a",
-      "pub_date": "2026-12-13T00:12:02Z",
-      "source": "MarketBeat",
-      "url": "https://finance.yahoo.com/technology/ai/articles/netapp-sees-ai-storage-demand-001202129.html"
     }
   ]
 }

@@ -1,62 +1,62 @@
 {
   "ticker": "JPM",
-  "generated_at": "2026-12-16T09:04:33.636832+00:00",
+  "generated_at": "2026-12-16T20:41:33.877863+00:00",
   "items": [
+    {
+      "title": "The \u201cSafe\u201d VYM Dividend Fund Retirees Love Has 6% of Its Money in One Chip Stock That\u2019s Already Fallen 27%",
+      "summary": "Retirees often treat VYM as the calm corner of their portfolio, but its biggest holding isn't a bank or a utility. Before you trust the dividend label, check what one volatile position could quietly do to your income and your S&P 500 fund.",
+      "pub_date": "2026-12-16T19:58:41Z",
+      "source": "24/7 Wall St.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/safe-vym-dividend-fund-retirees-195841917.html"
+    },
+    {
+      "title": "SK hynix Keeps Sliding: Why J.P. Morgan Sees 37% Upside Even If Memory Prices Fall in 2028",
+      "summary": "Key TakeawaysSK hynix is 36% below its September closing high, and J. P.",
+      "pub_date": "2026-12-16T19:38:55Z",
+      "source": "TIKR",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-keeps-sliding-why-193855417.html"
+    },
+    {
+      "title": "Billionaire Tom James\u2019s Raymond James Has $378 Billion Invested. These Are Its 3 Biggest Stocks",
+      "summary": "A $378 billion filing carries a famous billionaire's name, yet it says almost nothing about his own picks. Here is what a brokerage 13F really reveals, and why Apple, Microsoft and Nvidia look so different today.",
+      "pub_date": "2026-12-16T18:31:13Z",
+      "source": "24/7 Wall St.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/billionaire-tom-james-raymond-james-183113475.html"
+    },
+    {
+      "title": "Anthropic Could Become a $1 Trillion Revenue Machine. JPMorgan Sees 5 Years of AI Growth Ahead",
+      "summary": "Quick Read JPMorgan started covering Anthropic (NASDAQ:ANT) with an Overweight rating and a $175 price target for December 2027. It expects revenue to grow 81% a year and pass $1 trillion by 2031. The bank expects growth in coding, workflow...",
+      "pub_date": "2026-12-16T18:30:11Z",
+      "source": "Benzinga",
+      "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-could-become-1-trillion-183011102.html"
+    },
+    {
+      "title": "Amex's Exclusive $5,000 Black Card to Get Enhanced Perks in 2027",
+      "summary": "American Express cardholders can expect even more perks linked to the elite card when the company refreshes that portfolio and its benefits next year. Bloomberg's Ben Elliott breaks down 2027 consumer credit outlook.",
+      "pub_date": "2026-12-16T17:46:43Z",
+      "source": "Bloomberg",
+      "url": "https://finance.yahoo.com/video/amexs-exclusive-5-000-black-174643421.html"
+    },
     {
       "title": "Allstate Discloses AI-Driven Cyberattacks. Corporate America Has a Problem.",
       "summary": "The company says in a regulatory filing that it had taken several applications offline and restricted access to certain systems, temporarily disrupting customer service, insurance agent support, and sales of new policies.",
-      "pub_date": "2026-12-16T08:07:00Z",
+      "pub_date": "2026-12-16T17:44:00Z",
       "source": "Barrons.com",
       "url": "https://www.barrons.com/articles/allstate-ai-cyberattack-corporate-risk-93628fcf?siteid=yhoof2&yptr=yahoo"
     },
     {
-      "title": "53% Upside for Coherent? JPMorgan Thinks So, and Here\u2019s How",
-      "summary": "Key TakeawaysJPMorgan added Coherent to its Analyst Focus List on Dec. 14 with a $385 target, 53% above the Dec.",
-      "pub_date": "2026-12-16T01:19:07Z",
-      "source": "TIKR",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/53-upside-coherent-jpmorgan-thinks-011907904.html"
-    },
-    {
-      "title": "24% Microsoft Stock Crash Sparks a 2027 Bull Case as JPMorgan Sees AI Fears Overdone",
-      "summary": "JPMorgan added Microsoft stock to its focus list after a 24% drop, saying OpenAI fears hitting Azure are overdone.",
-      "pub_date": "2026-12-15T22:30:00Z",
-      "source": "BeInCrypto",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/24-microsoft-stock-crash-sparks-223000477.html"
-    },
-    {
-      "title": "Dow Dives 786 Points as American Express, Visa Slide: Stock Market Today",
-      "summary": "Financial stocks kept pressure on the broader market today, while Oracle gave the tech sector something to cheer about.",
-      "pub_date": "2026-12-15T21:13:57Z",
-      "source": "Kiplinger",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/dow-dives-786-points-american-211357949.html"
-    },
-    {
-      "title": "Higher Rates Favor Bigger Players: How to Play These Hard-Hit Small Bank Stocks",
-      "summary": "Six small- and micro-cap banks saw sharp price declines on Monday as higher rates spooked investors. Profitability, growth, and valuation across peers like 1st Source and First United highlight Community Bancorp\u2019s standout five-year run despite the rich valuation.",
-      "pub_date": "2026-12-15T20:16:45Z",
-      "source": "Barchart",
-      "url": "https://finance.yahoo.com/small-business/articles/higher-rates-favor-bigger-players-201645858.html"
-    },
-    {
-      "title": "Ex-JPMorgan Advisor Claims Firm Retaliated After Harassment Complaint",
-      "summary": "Olga Sulla filed a lawsuit in federal court in New York against her former firm, alleging she was suspended and then fired after flagging gender bias.",
-      "pub_date": "2026-12-15T20:08:21Z",
-      "source": "Wealth Management",
-      "url": "https://finance.yahoo.com/small-business/articles/ex-jpmorgan-advisor-claims-firm-200821741.html"
-    },
-    {
-      "title": "JPMorgan Sets Wall Street\u2019s Lowest 2027 S&P 500 Target, Adds Microsoft To Top Stock List",
-      "summary": "JPMorgan lowered its 2027 earnings-per-share estimate for S&P 500 companies from $430 to $415 a share, according to a Bloomberg report.",
-      "pub_date": "2026-12-15T19:13:29Z",
-      "source": "Stocktwits",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-sets-wall-street-lowest-191329871.html"
-    },
-    {
-      "title": "AI Fear Peaks as CAPEX Continues to Surge",
-      "summary": "While stock prices plummet and doom and gloom soars, the underlying AI fundamentals tell a different story.",
-      "pub_date": "2026-12-15T18:31:00Z",
+      "title": "Goldman Sachs Eyes Fewer Junior Bankers: Can AI Fill the Gap?",
+      "summary": "GS may cut junior banker hiring by at least 10% as AI takes on routine work, while productivity gains could support efficiency.",
+      "pub_date": "2026-12-16T16:29:00Z",
       "source": "Zacks",
-      "url": "https://finance.yahoo.com/technology/ai/articles/ai-fear-peaks-capex-continues-183100545.html"
+      "url": "https://finance.yahoo.com/technology/ai/articles/goldman-sachs-eyes-fewer-junior-162900391.html"
+    },
+    {
+      "title": "SoFi Stock Is Down 63% From Its Record. Time to Buy?",
+      "summary": "SoFi just raised its guidance and unveiled a bold 2027 outlook, yet the stock keeps sinking while Wall Street sees a huge upside. One hidden accounting quirk in its loan book may explain why investors refuse to believe the gap.",
+      "pub_date": "2026-12-16T15:38:11Z",
+      "source": "24/7 Wall St.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/sofi-stock-down-63-record-153811871.html"
     }
   ]
 }

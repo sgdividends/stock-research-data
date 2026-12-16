@@ -1,7 +1,21 @@
 {
   "ticker": "FANG",
-  "generated_at": "2026-12-16T09:04:16.981659+00:00",
+  "generated_at": "2026-12-16T20:41:19.286305+00:00",
   "items": [
+    {
+      "title": "Analysts' Top S&P 500 Stocks to Buy Now",
+      "summary": "SharkNinja, Monolithic Power Systems and Take-Two Interactive make Wall Street's list of top-rated stocks this month. Some of the other names might surprise you.",
+      "pub_date": "2026-12-16T13:31:10Z",
+      "source": "Kiplinger",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/analysts-top-p-500-stocks-205759132.html"
+    },
+    {
+      "title": "3 High-Yield Energy Stocks That Collect Oil Royalties Without Drilling Wells",
+      "summary": "Three royalty owners collect checks from other companies' wells and never pay a drilling bill. But with oil swinging hard, only one of them offers a payout floor, and the other two ask investors to accept bigger risks for double-digit yields.",
+      "pub_date": "2026-12-16T12:17:49Z",
+      "source": "24/7 Wall St.",
+      "url": "https://finance.yahoo.com/energy/articles/3-high-yield-energy-stocks-121749552.html"
+    },
     {
       "title": "Why AI Data Centers Are Building Their Own Power Plants Next to the Gas Wells",
       "summary": "Nobody seems to like AI data centers right now because they use so much electricity, but the energy sector has a solution.",
@@ -43,20 +57,6 @@
       "pub_date": "2026-12-11T11:31:50Z",
       "source": "Barchart",
       "url": "https://finance.yahoo.com/markets/stocks/articles/diamondback-energy-stock-fang-underperforming-113150744.html"
-    },
-    {
-      "title": "Five Oil Stocks to Watch as the 2027 Glut Forecasts Pile Up",
-      "summary": "Exxon, Chevron, Diamondback, Valero and International Seaways are the oil stocks to watch as forecasters warn of a 2027 supply glut.",
-      "pub_date": "2026-12-10T23:00:00Z",
-      "source": "Oilprice.com",
-      "url": "https://finance.yahoo.com/energy/articles/five-oil-stocks-watch-2027-230000872.html"
-    },
-    {
-      "title": "Zacks Industry Outlook Highlights Diamondback, APA, Permian and Chord",
-      "summary": "Diamondback, APA, Permian and Chord have been highlighted in this Industry Outlook article.",
-      "pub_date": "2026-12-09T05:27:00Z",
-      "source": "Zacks",
-      "url": "https://finance.yahoo.com/energy/articles/zacks-industry-outlook-highlights-diamondback-052700608.html"
     }
   ]
 }
