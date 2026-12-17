@@ -1,11 +1,18 @@
 {
   "ticker": "CRM",
-  "generated_at": "2026-12-16T20:41:10.269561+00:00",
+  "generated_at": "2026-12-17T04:16:42.490995+00:00",
   "items": [
     {
-      "title": "Stock Market Today: Nasdaq Climbs As Micron Pops; Bitcoin Slide Weighs On Crypto Names (Live Coverage)",
+      "title": "Meta Reportedly Plans To Set Monthly AI Limits To Curb Compute Costs",
+      "summary": "Meta plans to enforce role-based monthly AI token allowances for full-time workers starting in January to control internal spending after surging usage, The Information reported.",
+      "pub_date": "2026-12-17T00:03:00Z",
+      "source": "Stocktwits",
+      "url": "https://finance.yahoo.com/technology/ai/articles/meta-reportedly-plans-set-monthly-000300407.html"
+    },
+    {
+      "title": "Stock Market Today: Dow Snaps Five-Day Slide; Crypto And Homebuilder Plays Stumble",
       "summary": "The Dow Jones index rises after an inflation and AI-driven sell-off a day earlier. Crypto stocks are on the move.",
-      "pub_date": "2026-12-16T20:22:07Z",
+      "pub_date": "2026-12-16T21:50:03Z",
       "source": "Investor's Business Daily",
       "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-retail-sales-anthropic-nvidia/?src=A00220&yptr=yahoo"
     },
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-16T14:25:02Z",
       "source": "Motley Fool",
       "url": "https://finance.yahoo.com/markets/stocks/articles/docusign-vs-snowflake-tech-stock-142502218.html"
-    },
-    {
-      "title": "\u2018The SaaS Apocalypse Was Real\u2019: Joseph Carlson Dumps Salesforce, Intuit, Buys $186,000 Worth Of Meta",
-      "summary": "YouTube investor Joseph Carlson said Tuesday he took the two biggest losses of his investing career selling Salesforce (NYSE:CRM) and Intuit (NASDAQ:INTU). He said the proceeds helped him buy $186,000 of Meta Platforms (NASDAQ:META) shares, his biggest stock purchase ever....",
-      "pub_date": "2026-12-16T13:48:29Z",
-      "source": "Benzinga Prediction Markets",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/saas-apocalypse-real-joseph-carlson-134829254.html"
     }
   ]
 }

@@ -1,7 +1,14 @@
 {
   "ticker": "BLK",
-  "generated_at": "2026-12-16T20:41:06.294476+00:00",
+  "generated_at": "2026-12-17T04:16:33.952823+00:00",
   "items": [
+    {
+      "title": "BlackRock (BLK) Outpaces Stock Market Gains: What You Should Know",
+      "summary": "BlackRock (BLK) closed at $1 in the latest trading session, marking a +2.02% move from the prior day.",
+      "pub_date": "2026-12-16T22:15:02Z",
+      "source": "Zacks",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/blackrock-blk-outpaces-stock-market-221502267.html"
+    },
     {
       "title": "What Does BlackRock (BLK) Gain From 11 Tokenized ETF Listings?",
       "summary": "Coinbase has added 11 tokenized BlackRock (NYSE:BLK) iShares ETFs to its onchain lineup on the Base Ethereum layer 2 network. The new tokens give international users on Coinbase Base access to exposures tied to BlackRock iShares funds through blockchain rails. The move extends BlackRock\u2019s presence in blockchain powered finance through tokenized versions of regulated exchange traded products. The Coinbase listing of tokenized BlackRock iShares ETFs matters, but it should sit alongside other...",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-16T14:10:30Z",
       "source": "Investing.com",
       "url": "https://finance.yahoo.com/technology/ai/articles/databricks-raises-4-billion-236-141030693.html"
-    },
-    {
-      "title": "From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
-      "summary": "The exchange is adding Coinbase-issued tokens tied to 11 iShares funds\u2014spanning Treasuries, gold and international equities\u2014letting eligible non-U.S. investors trade diversified exposure permissionlessly.",
-      "pub_date": "2026-12-16T13:01:02Z",
-      "source": "decrypt",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/apple-shares-treasuries-coinbase-adds-130102424.html"
     }
   ]
 }

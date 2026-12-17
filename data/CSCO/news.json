@@ -1,6 +1,6 @@
 {
   "ticker": "CSCO",
-  "generated_at": "2026-12-16T20:41:10.326979+00:00",
+  "generated_at": "2026-12-17T04:16:42.740286+00:00",
   "items": [
     {
       "title": "Half of all AI companies could fail in the next 5 years, former Cisco CEO warns",
@@ -8,6 +8,20 @@
       "pub_date": "2026-12-16T17:41:37Z",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/technology/article/half-of-all-ai-companies-could-fail-in-the-next-5-years-former-cisco-ceo-warns-174137394.html"
+    },
+    {
+      "title": "AI and cybersecurity are on a collision course, Anthropic investor talks cyber risks",
+      "summary": "Host Deirdre Bosa asks the question top of mind for Wall Street: Who will drive the next wave of AI spending? Bosa makes the case that the answer is hiding in plain sight \u2014 cybersecurity \u2014 as companies race to \"patch and protect\" their systems against increasingly sophisticated AI-powered cyberattacks.\n\nCyberstarts founder Gili Raanan joins the show to discuss surging demand for AI-powered cybersecurity solutions and why he believes the growing threat of AI-driven cyberattacks will ultimately drive the convergence of AI and cybersecurity companies.\n\n'Deirdre Bosa Live' airs every day at 4 p.m. Tune in daily to hear how the latest developments in AI and technology are reshaping companies, industries, and the global economy.",
+      "pub_date": "2026-12-16T22:13:08Z",
+      "source": "Yahoo Finance Video",
+      "url": "https://finance.yahoo.com/video/ai-and-cybersecurity-are-on-a-collision-course-anthropic-investor-talks-cyber-risks-221308193.html"
+    },
+    {
+      "title": "AI's next gold rush could be in cybersecurity",
+      "summary": "Deirdre Bosa kicks off her show by tackling a question top of mind for Wall Street: Who will drive the next wave of AI spending?\n\nBosa makes the case that the answer is hiding in plain sight \u2014 cybersecurity \u2014 as companies race to \"patch and protect\" their systems against increasingly sophisticated AI-powered cyberattacks.",
+      "pub_date": "2026-12-16T21:24:19Z",
+      "source": "Yahoo Finance Video",
+      "url": "https://finance.yahoo.com/video/ais-next-gold-rush-could-be-in-cybersecurity-212419641.html"
     },
     {
       "title": "Cisco Stock Is Making a Comeback Few Expected",
@@ -43,20 +57,6 @@
       "pub_date": "2026-12-16T10:23:52Z",
       "source": "Barchart",
       "url": "https://finance.yahoo.com/markets/stocks/articles/cisco-vs-dell-9-billion-102352389.html"
-    },
-    {
-      "title": "Retirees Never Bought Palantir. Their Tech ETF Did, After Its 2,600% Run",
-      "summary": "You never placed a Palantir trade, yet your tech fund did, and it arrived late to the party. Here is how sector ETFs quietly steer retirement money toward last year's winners, and why the timing could cost you most when withdrawals begin.",
-      "pub_date": "2026-12-16T10:09:53Z",
-      "source": "24/7 Wall St.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/retirees-never-bought-palantir-tech-100953171.html"
-    },
-    {
-      "title": "What Is Cisco Systems (CSCO) Signaling With Its $9 Million Agentic AI Push?",
-      "summary": "Cisco Systems (NasdaqGS:CSCO) launched a US$9m Agentic AI research consortium led by Turing Award winner Dr. Richard Sutton. Dr. Sutton has been appointed Cisco's Chief AI Advisor, formalising his role in guiding the group's long term AI research agenda. Cisco highlighted an expanded role in the Open Secure AI Alliance, working on cross industry standards for secure AI development. The Agentic AI consortium and Cisco's role in the Open Secure AI Alliance sit alongside other long running...",
-      "pub_date": "2026-12-15T21:09:56Z",
-      "source": "Simply Wall St.",
-      "url": "https://finance.yahoo.com/technology/ai/articles/cisco-systems-csco-signaling-9-210956428.html"
     }
   ]
 }

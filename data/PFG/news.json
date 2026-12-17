@@ -1,6 +1,6 @@
 {
   "ticker": "PFG",
-  "generated_at": "2026-12-16T20:41:41.773589+00:00",
+  "generated_at": "2026-12-17T04:17:19.669675+00:00",
   "items": [
     {
       "title": "December outages: From Principal Financial to Meta, a running list as AI hacking fears grow",
@@ -8,6 +8,20 @@
       "pub_date": "2026-12-14T19:31:24Z",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/markets/article/december-outages-from-principal-financial-to-meta-a-running-list-as-ai-hacking-fears-grow-193124048.html"
+    },
+    {
+      "title": "Amex\u2019s Resy Restaurant-Reservation Platform Faces Service Outage",
+      "summary": "Resy, the popular restaurant-reservation platform owned by American Express Co., is facing a service disruption during the busy holiday season caused by \u201csuspicious activity.\u201d",
+      "pub_date": "2026-12-16T19:34:25Z",
+      "source": "Bloomberg",
+      "url": "https://finance.yahoo.com/media-advertising/articles/amex-resy-restaurant-reservation-platform-193425639.html"
+    },
+    {
+      "title": "Unusual Call Option Volume with Synchrony Financial - Is SYF Stock Too Cheap?",
+      "summary": "Heavy call option volume in Synchrony Financial today may mean investors think SYF stock is too cheap - down more than 26% in 4 months. Moreover, it's trading below its historical forward P/E.",
+      "pub_date": "2026-12-16T18:30:03Z",
+      "source": "Barchart",
+      "url": "https://finance.yahoo.com/markets/options/articles/unusual-call-option-volume-synchrony-183003932.html"
     },
     {
       "title": "Will the Market Bottom by Christmas\u2014or Is Another Wave of Selling Ahead?",
@@ -43,20 +57,6 @@
       "pub_date": "2026-12-15T22:51:34Z",
       "source": "Barchart",
       "url": "https://finance.yahoo.com/markets/options/articles/401-k-outage-over-know-225134782.html"
-    },
-    {
-      "title": "Principal Financial 401(k) Accounts Are Back Online \u2014 3 Steps Savers Should Take Today",
-      "summary": "After a 12-day shutdown over \"suspicious activity,\" Principal restored access, but retirees facing the Dec. 31 RMD deadline should act fast.",
-      "pub_date": "2026-12-15T17:34:49Z",
-      "source": "Kiplinger",
-      "url": "https://finance.yahoo.com/markets/options/articles/locked-principal-401-k-3-193024857.html"
-    },
-    {
-      "title": "Principal Financial Update: Core Functions Return After Outage, but Expect \u2018Some Service Delays\u2019",
-      "summary": "Retirement savers were locked out of their 401(k) and other accounts for more than a week after Principal Financial took customer-facing systems offline after detecting \u201csuspicious activity.\u201d",
-      "pub_date": "2026-12-15T17:18:00Z",
-      "source": "Barrons.com",
-      "url": "https://www.barrons.com/advisor/articles/principal-financial-401k-outage-investor-lawsuits-36549512?siteid=yhoof2&yptr=yahoo"
     }
   ]
 }

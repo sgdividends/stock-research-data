@@ -1,7 +1,14 @@
 {
   "ticker": "SMCI",
-  "generated_at": "2026-12-16T20:41:48.145774+00:00",
+  "generated_at": "2026-12-17T04:17:23.313570+00:00",
   "items": [
+    {
+      "title": "U.S. Stocks Rise After Tech Deals Ease AI Fears",
+      "summary": "Stocks settled higher, regaining some losses from earlier this week after positive moves in the technology industry eased broader concerns about artificial intelligence.",
+      "pub_date": "2026-12-16T21:41:00Z",
+      "source": "The Wall Street Journal",
+      "url": "https://www.wsj.com/finance/stocks/u-s-stocks-rise-after-tech-deals-ease-ai-fears-4cc5aee2?siteid=yhoof2&yptr=yahoo"
+    },
     {
       "title": "Forget Nvidia: Super Micro Has More to Lose From Bloomberg\u2019s Report on an Alibaba Executive\u2019s Firm",
       "summary": "Key TakeawaysBloomberg reported that a Shanghai firm half-owned by an Alibaba executive rented 188 Super Micro servers with Nvidia H200 chips in 2025, when those chips were restricted from China. Nvidia\u2019s guidance already assumes no China data center compute revenue, but Super Micro runs on thin margins and depends on Nvidia\u2019s supply.",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-15T13:16:49Z",
       "source": "Trefis",
       "url": "https://finance.yahoo.com/markets/stocks/articles/biggest-threat-super-micro-stock-131649536.html"
-    },
-    {
-      "title": "Super Micro Computer, Inc. (SMCI) is Attracting Investor Attention: Here is What You Should Know",
-      "summary": "Super Micro (SMCI) has been one of the stocks most watched by Zacks.com users lately. So, it is worth exploring what lies ahead for the stock.",
-      "pub_date": "2026-12-15T13:00:07Z",
-      "source": "Zacks",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/super-micro-computer-inc-smci-130007610.html"
     }
   ]
 }
