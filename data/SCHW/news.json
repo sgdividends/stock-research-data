@@ -1,13 +1,20 @@
 {
   "ticker": "SCHW",
-  "generated_at": "2026-12-17T14:49:24.488218+00:00",
+  "generated_at": "2026-12-17T20:14:59.203126+00:00",
   "items": [
     {
-      "title": "Thinkorswim Trading Platform Suffers First Major Outage",
-      "summary": "Thinkorswim is experiencing technical difficulties for the second day in a row as Charles Schwab's trading platform faces outage.",
-      "pub_date": "2026-12-17T13:53:13Z",
+      "title": "Thinkorswim Trading Outage Linked To Suspicious Activity, Schwab Says",
+      "summary": "Charles Schwab said it took Thinkorswim offline after discovering suspicious activity during security review, outage rolls into day two.",
+      "pub_date": "2026-12-17T15:57:54Z",
       "source": "Investor's Business Daily",
       "url": "https://www.investors.com/news/thinkorswim-outage-charles-schwab-trading-platform-schw-stock/?src=A00220&yptr=yahoo"
+    },
+    {
+      "title": "Schwab Expects to Restore Desktop Platform as Early as Thursday",
+      "summary": "Charles Schwab Corp. expects to restore service on thinkorswim, its desktop trading platform, as early as Thursday after it was disrupted for more than 24 hours.",
+      "pub_date": "2026-12-17T15:38:04Z",
+      "source": "Bloomberg",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/schwab-expects-restore-desktop-platform-153804391.html"
     },
     {
       "title": "\u2018We were basically flying blind\u2019 \u2014 Schwab customers bristle as popular Thinkorswim desktop platform hit with outage",
@@ -15,6 +22,13 @@
       "pub_date": "2026-12-17T12:17:00Z",
       "source": "MarketWatch",
       "url": "https://finance.yahoo.com/markets/options/articles/were-basically-flying-blind-schwab-121700599.html"
+    },
+    {
+      "title": "Wall Street Wants the Player, but It\u2019ll Have to Play the Game First",
+      "summary": "Photo by Ryan Quintal via Unsplash Concerned about an AI bubble. Sign up for The Daily Upside for smart and actionable market news, built for investors.",
+      "pub_date": "2026-12-17T05:02:00Z",
+      "source": "The Daily Upside",
+      "url": "https://finance.yahoo.com/media-advertising/articles/wall-street-wants-player-ll-050200719.html"
     },
     {
       "title": "Charles Schwab\u2019s Thinkorswim Platform Faces Outage \u2013 Company Says Other Trading Platforms Available, Retail Flags Hacking Concerns",
@@ -43,20 +57,6 @@
       "pub_date": "2026-12-14T19:04:31Z",
       "source": "24/7 Wall St.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/vanguard-refused-join-wall-street-190431453.html"
-    },
-    {
-      "title": "Charles Schwab Posts Record New Assets for November. The Stock Is Up.",
-      "summary": "The brokerage firm\u2019s record haul for November accelerates what has been a trend of robust growth this year.",
-      "pub_date": "2026-12-14T16:09:00Z",
-      "source": "Barrons.com",
-      "url": "https://www.barrons.com/advisor/articles/charles-schwab-assets-stock-price-212081fd?siteid=yhoof2&yptr=yahoo"
-    },
-    {
-      "title": "Schwab: 80% of S&P 500\u2019s P/E Decline Was \u201cDriven by the Tech Sector.\u201d Tech Isn\u2019t the Expensive Part Anymore",
-      "summary": "Key TakeawaysAccording to Charles Schwab, technology accounted for about 80% of the S&P 500\u2019s forward P/E decline and trades at approximately 16x forward earnings, compared with 17x for the broader index. Nvidia (NVDA) and Microsoft (MSFT) trade roughly 74% and 24% below their respective five-year average forward P/E ratios.",
-      "pub_date": "2026-12-13T20:57:13Z",
-      "source": "TIKR",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/schwab-80-p-500-p-205713150.html"
     }
   ]
 }

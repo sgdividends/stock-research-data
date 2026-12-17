@@ -1,7 +1,21 @@
 {
   "ticker": "JPM",
-  "generated_at": "2026-12-17T14:49:03.671796+00:00",
+  "generated_at": "2026-12-17T20:14:25.129959+00:00",
   "items": [
+    {
+      "title": "Why Anthropic Wants $17 Billion in Debt When It Has a $250 Billion Cash Stockpile",
+      "summary": "The company is reportedly in talks to raise $17 billion through the debt market to buy Nvidia chips.",
+      "pub_date": "2026-12-17T19:55:00Z",
+      "source": "Barrons.com",
+      "url": "https://www.barrons.com/articles/anthropic-ai-chips-nvidia-3e5439bb?siteid=yhoof2&yptr=yahoo"
+    },
+    {
+      "title": "DOJ blasts JPMorgan, other banks in debanking report",
+      "summary": "JPMorgan chose to close accounts connected to Donald Trump one day after he left office, the report found. But D.C.\u2019s U.S. attorney said the bank didn\u2019t break any laws.",
+      "pub_date": "2026-12-17T17:21:36Z",
+      "source": "Banking Dive",
+      "url": "https://finance.yahoo.com/economy/policy/articles/doj-blasts-jpmorgan-other-banks-172136947.html"
+    },
     {
       "title": "The Morning Risk Report: Lutnick in the Hot Seat Over Lax Oversight",
       "summary": "Plus, Trump officials signal end to debanking probes into JPMorgan, other big banks; House Democrats target AI.",
@@ -43,20 +57,6 @@
       "pub_date": "2026-12-17T04:23:58Z",
       "source": "Simply Wall St.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/tronox-trox-stock-sees-fair-042358666.html"
-    },
-    {
-      "title": "Why Wall Street Is Turning Bullish on Coherent Stock",
-      "summary": "Three major brokerages just piled into the same optical networking stock, even as AI spending growth cools. One segment of the business holds nearly all the promised upside, and a hefty cash burn is the catch.",
-      "pub_date": "2026-12-17T04:10:19Z",
-      "source": "24/7 Wall St.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/why-wall-street-turning-bullish-041019230.html"
-    },
-    {
-      "title": "Jim Cramer: Regional Banks \u201cMay Not Have the Horses\u201d to Fend Off Hackers. That\u2019s Good News for JPMorgan",
-      "summary": "Key TakeawaysCyberattacks at Huntington Bancshares and other lenders are adding to a bank-stock bear market. Jim Cramer warned that regional banks may lack the resources to fend off hackers.",
-      "pub_date": "2026-12-17T02:43:09Z",
-      "source": "TIKR",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-regional-banks-may-024309392.html"
     }
   ]
 }
