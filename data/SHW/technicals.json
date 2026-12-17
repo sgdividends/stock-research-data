@@ -1,10 +1,10 @@
 {
   "ticker": "SHW",
   "as_of": "2026-12-16",
-  "generated_at": "2026-12-16T16:29:44.561400+00:00",
+  "generated_at": "2026-12-17T12:05:12.513931+00:00",
   "close": 334.95,
   "rsi_14": 40.37,
-  "rsi_14_pctile_1y": 20.2,
+  "rsi_14_pctile_1y": 20.3,
   "sma_20": 351.69,
   "sma_20_pct_from_price": -4.76,
   "sma_50": 343.54,
@@ -20,8 +20,8 @@
   "bb_lower": 333.46,
   "bb_pctb": 0.041,
   "bb_pctb_pctile_1y": 8.2,
-  "atr_14": 9.78,
-  "atr_pct": 2.92,
+  "atr_14": 9.99,
+  "atr_pct": 2.98,
   "week52_high": 377.77,
   "week52_low": 289.86,
   "note": "Support/resistance still needs a manual read of price action -- not automated here. Percentile ranks are vs this ticker's own trailing 1yr distribution, not cross-sectional vs the rest of the universe (see data/_screener.json for that)."
