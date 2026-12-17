@@ -1,7 +1,21 @@
 {
   "ticker": "HPE",
-  "generated_at": "2026-12-17T04:16:58.942768+00:00",
+  "generated_at": "2026-12-17T14:48:57.934360+00:00",
   "items": [
+    {
+      "title": "NetApp Lifts FY27 Revenue View by $950M: Can Growth Accelerate?",
+      "summary": "NTAP raises its fiscal 2027 revenue outlook as AI-led storage modernization and surging all-flash demand drive growth.",
+      "pub_date": "2026-12-17T12:45:00Z",
+      "source": "Zacks",
+      "url": "https://finance.yahoo.com/technology/articles/netapp-lifts-fy27-revenue-view-124500214.html"
+    },
+    {
+      "title": "Prediction: SMCI Could Be a Major Beneficiary of the Next AI Spending Wave",
+      "summary": "Supermicro just posted nearly $20 billion in quarterly sales, yet investors keep selling and the shares hover near their yearly low. Our model sees a disconnect, but a DOJ indictment, customer concentration and cash burn complicate the story.",
+      "pub_date": "2026-12-17T12:17:08Z",
+      "source": "24/7 Wall St.",
+      "url": "https://finance.yahoo.com/technology/ai/articles/prediction-smci-could-major-beneficiary-121708624.html"
+    },
     {
       "title": "Super Micro Soars 7%, Dell Up 5% as Jabil Sees AI Revenue \u201cUp an Impressive 92%\u201d",
       "summary": "Key TakeawaysSuper Micro rose 7% after Jabil raised its outlook and guided to about $27. 6 billion of AI-related revenue, up 92%.",
@@ -43,20 +57,6 @@
       "pub_date": "2026-12-15T14:33:00Z",
       "source": "Zacks",
       "url": "https://finance.yahoo.com/technology/articles/sk-hynixs-hbm-dram-nand-143300702.html"
-    },
-    {
-      "title": "Servers Cost \u201cThree Times More\u201d to Run On-Prem Than Ever, Says AWS\u2019s CEO. Memory Prices Are Amazon\u2019s Sales Pitch",
-      "summary": "Key TakeawaysAWS CEO Matt Garman says running servers on-prem is 3x more expensive than ever because commodity prices have risen. Pricier servers make AWS an easier sell, and Stifel expects AWS growth to speed up to 42% in 2027 from 37% in 2026.",
-      "pub_date": "2026-12-15T13:52:04Z",
-      "source": "TIKR",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/servers-cost-three-times-more-135204682.html"
-    },
-    {
-      "title": "IQM Quantum Computers Secures \u00a314 Million UK Quantum Computing Contract and Plans Edinburgh R&D Hub",
-      "summary": "IQM Quantum Computers (NASDAQ:IQMX) has been selected to lead a consortium awarded a \u00a314 million Phase 1 contract under the UK government\u2019s ProQure programme, an initiative aimed at accelerating the development of domestic quantum computing technologies. The company also announced plans to establish a research and development hub in Edinburgh in 2027, focused on quantum error correction.",
-      "pub_date": "2026-12-15T13:34:15Z",
-      "source": "InvestorsHub",
-      "url": "https://finance.yahoo.com/technology/ai/articles/iqm-quantum-computers-secures-14-133415677.html"
     }
   ]
 }

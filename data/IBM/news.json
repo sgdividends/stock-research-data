@@ -1,7 +1,28 @@
 {
   "ticker": "IBM",
-  "generated_at": "2026-12-17T04:17:00.753630+00:00",
+  "generated_at": "2026-12-17T14:48:59.629116+00:00",
   "items": [
+    {
+      "title": "Quantum's Revenues Jump 43% in Q2: Can the Momentum Continue?",
+      "summary": "QMCO's revenues surge as hyperscale tape demand grows and backlog hits a record, but supply constraints could limit near-term upside.",
+      "pub_date": "2026-12-17T12:26:00Z",
+      "source": "Zacks",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/quantums-revenues-jump-43-q2-122600643.html"
+    },
+    {
+      "title": "Companies are cutting chief design officers. The exception? Big Tech",
+      "summary": "As OpenAI, Meta, and Microsoft poach top talent, adviser Ben Sheppard warns that cutting design leadership in the AI era is a costly blind spot.",
+      "pub_date": "2026-12-17T11:00:00Z",
+      "source": "Fortune",
+      "url": "https://finance.yahoo.com/technology/ai/articles/companies-cutting-chief-design-officers-110000654.html"
+    },
+    {
+      "title": "Warren Buffett, Alan Greenspan, and 4 Other Notables We Lost This Year",
+      "summary": "Ted Turner, Barney Frank, Victor Niederhoffer, and Ray Lane\u2014legends all\u2014round out our list.",
+      "pub_date": "2026-12-17T11:00:00Z",
+      "source": "Barrons.com",
+      "url": "https://www.barrons.com/articles/warren-buffett-alan-greenspan-died-this-year-78878fc2?siteid=yhoof2&yptr=yahoo"
+    },
     {
       "title": "How Investors Are Reacting To IBM (IBM) AWS Cloud And AI Expansion",
       "summary": "IBM and Amazon Web Services recently launched the IBM AWS Transformation Group, combining IBM Consulting, quantum safe cryptography and certified AI agents to redesign core enterprise processes on AWS infrastructure. The new group pairs IBM's post quantum security and AI expertise with the scale of AWS cloud services, directly targeting regulated industries that rely on complex, long-lived core systems. We will now look at what this expanded IBM AWS Transformation Group could mean for IBM's...",
@@ -36,27 +57,6 @@
       "pub_date": "2026-12-16T11:13:00Z",
       "source": "The Wall Street Journal",
       "url": "https://www.wsj.com/finance/stocks/trillion-dollar-companies-will-be-mediocre-investments-a6925abd?siteid=yhoof2&yptr=yahoo"
-    },
-    {
-      "title": "Rigetti Computing Is Down 53% This Year Despite Today\u2019s 5% Gain. What Will It Take to Get RGTI Stock Back to $22?",
-      "summary": "Rigetti started the year at a price it now can only dream about, and one good afternoon barely dents the damage. Technology milestones, shaky revenue, and a fragile market mood all have to line up before the shares climb back.",
-      "pub_date": "2026-12-15T19:50:47Z",
-      "source": "24/7 Wall St.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/rigetti-computing-down-53-despite-195047847.html"
-    },
-    {
-      "title": "Inside Quantinuum\u2019s $40 Million Bet to Mass-Produce Quantum Computers",
-      "summary": "Quantinuum is investing $40 million in photonics start-up Monarch Quantum to shrink fragile, room-sized laser setups onto mass-producible microchips.",
-      "pub_date": "2026-12-15T19:19:00Z",
-      "source": "Barrons.com",
-      "url": "https://www.barrons.com/articles/quantinuum-stock-quantum-computers-monarch-2a37cba2?siteid=yhoof2&yptr=yahoo"
-    },
-    {
-      "title": "IBM Stocks Fall 2.9% as U.S. Quantum Export Controls Take Effect",
-      "summary": "A Commerce Department rule now requires licenses worldwide for four quantum and chip technologies, days after IBM's quantum targets.",
-      "pub_date": "2026-12-15T18:33:57Z",
-      "source": "GuruFocus.com",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/ibm-stocks-fall-2-9-183357588.html"
     }
   ]
 }

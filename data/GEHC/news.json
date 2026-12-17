@@ -1,7 +1,21 @@
 {
   "ticker": "GEHC",
-  "generated_at": "2026-12-17T04:16:55.496588+00:00",
+  "generated_at": "2026-12-17T14:48:52.544620+00:00",
   "items": [
+    {
+      "title": "Is Myriad Genetics Stock Worth Keeping in Your Portfolio Now?",
+      "summary": "Is MYGN's expanding oncology pipeline enough to offset earnings and margin concerns?",
+      "pub_date": "2026-12-17T13:12:00Z",
+      "source": "Zacks",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/myriad-genetics-stock-worth-keeping-131200002.html"
+    },
+    {
+      "title": "3 Medical Device Stocks for 2027 as AI Moves Into More Clinical Uses",
+      "summary": "Three medical device stocks pair clinical AI adoption with recurring revenue and reimbursement prospects for 2027.",
+      "pub_date": "2026-12-17T13:10:00Z",
+      "source": "Zacks",
+      "url": "https://finance.yahoo.com/healthcare/articles/3-medical-device-stocks-2027-131000497.html"
+    },
     {
       "title": "Is Teleflex Stock Worth Keeping in Your Portfolio Now?",
       "summary": "TFX's vascular and surgical growth supports holding shares, while foreign exchange exposure and valuation may temper the outlook.",
@@ -43,20 +57,6 @@
       "pub_date": "2026-12-11T13:22:00Z",
       "source": "Zacks",
       "url": "https://finance.yahoo.com/markets/stocks/articles/henry-schein-stock-worth-keeping-132200249.html"
-    },
-    {
-      "title": "Is GE HealthCare Stock Underperforming the Dow?",
-      "summary": "GE HealthCare has underperformed the broader Dow Jones Industrial over the past year, but analysts are fairly upbeat on its future potential.",
-      "pub_date": "2026-12-11T11:37:49Z",
-      "source": "Barchart",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/ge-healthcare-stock-underperforming-dow-113749978.html"
-    },
-    {
-      "title": "What Does GE HealthCare Technologies (GEHC) AI Imaging Push Mean For Its Stock?",
-      "summary": "GE HealthCare Technologies (NasdaqGS: GEHC) reported new FDA clearances for deep learning MRI tools Sonic DL for 2D and AIR Recon DL expansions. The business outlined pending FDA submission for advanced brain MRI analysis features developed with icometrix for neurological assessments. Management agreed to integrate CardioWise myocardial strain analysis software directly into GE HealthCare's CardIQ Suite, alongside an expanded AI partnership with DeepHealth. The new FDA cleared MRI tech and...",
-      "pub_date": "2026-12-11T11:15:00Z",
-      "source": "Simply Wall St.",
-      "url": "https://finance.yahoo.com/healthcare/articles/does-ge-healthcare-technologies-gehc-111500168.html"
     }
   ]
 }
