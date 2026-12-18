@@ -1,7 +1,21 @@
 {
   "ticker": "ORCL",
-  "generated_at": "2026-12-17T20:14:47.638673+00:00",
+  "generated_at": "2026-12-18T03:38:19.607460+00:00",
   "items": [
+    {
+      "title": "Tech Stocks Gain Footing, Micron Earnings, Howard Lutnick's Senate Hearing",
+      "summary": "Deirdre Bosa breaks down why tech stocks are moving higher as Wall Street's AI funding debate enters a new phase.  With Nvidia (NVDA) up 11% and Anthropic (ANT) at fresh highs, Deirdre Bosa argues the AI trade's real problem was never demand but financing, and Wall Street may finally be solving it.\n\nCreative Strategies CEO and Principal Analyst Ben Bajarin joins Deirdre Bosa Live to break down Micron's (MU) latest earnings, what the results signal about the strength of AI-driven memory demand, and the broader implications for the semiconductor industry.\n\n'Deirdre Bosa Live' airs every day at 4 p.m. Tune in daily to hear how the latest developments in AI and technology are reshaping companies, industries, and the global economy.",
+      "pub_date": "2026-12-17T22:09:24Z",
+      "source": "Yahoo Finance Video",
+      "url": "https://finance.yahoo.com/video/tech-stocks-gain-footing-micron-earnings-howard-lutnicks-senate-hearing-220924631.html"
+    },
+    {
+      "title": "The AI trade is back as funding fears ease",
+      "summary": "Deirdre Bosa opens her show, Deirdre Bosa Live, breaking down why tech stocks are moving higher as Wall Street's AI funding debate enters a new phase.\n\nRather than questioning whether the massive AI infrastructure buildout can be financed, investors are beginning to identify viable ways to pay for it, helping restore confidence.",
+      "pub_date": "2026-12-17T21:26:40Z",
+      "source": "Yahoo Finance Video",
+      "url": "https://finance.yahoo.com/video/the-ai-trade-is-back-as-funding-fears-ease-212640520.html"
+    },
     {
       "title": "Oracle stock rises on OpenAI data center gas pipeline approval",
       "summary": "Oracle shares rose Thursday amid a broader tech rally as federal regulators approved a natural gas pipeline to help power Project Jupiter, a sprawling data center campus in southern New Mexico that will supply computing power to OpenAI as part of its Stargate build-out.",
@@ -10,53 +24,39 @@
       "url": "https://finance.yahoo.com/technology/article/oracle-stock-rises-on-openai-data-center-gas-pipeline-approval-173437038.html"
     },
     {
-      "title": "Nvidia stock jumps 11% on cloud business model report as investors weigh Lutnick testimony, Micron earnings loom",
-      "summary": "Chip stocks rallied on Thursday, with Nvidia leading the sector higher.",
-      "pub_date": "2026-12-17T13:36:46Z",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/article/nvidia-stock-jumps-as-investors-eye-lutnick-hearing-micron-earnings-145240840.html"
-    },
-    {
-      "title": "Is The AI Boom Over?",
-      "summary": "Cracks are continuing to emerge in the AI trade; most recently thanks. to the growing opposition to data centers.  24/7 Wall St. Analysts Lee Jackson and Doug McIntyre examine some of the questions that are being raised, as well as whether market momentum resembles the late 1990s dot-com era. During the discussion, the duo point to funding hurdles and circular-financing questions around Nvidia-backed Nscale as a key warning sign that capital for massive AI infrastructure projects is facing tighter scrutiny. The conversation also touches on memory and storage stocks - including Micron, SanDisk, and Western Digital - alongside strong numbers from Oracle while weighing whether the pace of the AI rally is starting to slow.",
-      "pub_date": "2026-12-17T19:34:53Z",
+      "title": "Oracle\u2019s AI Expansion Could Be a Big Win for Credo",
+      "summary": "A single flaky optical link can stall a cluster full of expensive processors, and Oracle has quietly teamed up with a chip supplier to fix it. Why that partnership matters more than any capital spending headline.",
+      "pub_date": "2026-12-18T01:21:46Z",
       "source": "24/7 Wall St.",
-      "url": "https://finance.yahoo.com/video/ai-boom-over-193453158.html"
+      "url": "https://finance.yahoo.com/technology/ai/articles/oracle-ai-expansion-could-big-012146071.html"
     },
     {
-      "title": "\u2018Has Got Room to Go,\u2019 Says Citizens Analyst Pat Walravens of Oracle Stock. Shares Just Climbed 7% but Are Still Down 37% This Year",
-      "summary": "Oracle beat estimates and its backlog topped $600 billion, yet the stock still sits far below where the year began. Bulls and bears are fighting over whether the AI spending bill will swallow the rebound.",
-      "pub_date": "2026-12-17T19:04:08Z",
-      "source": "24/7 Wall St.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/got-room-says-citizens-analyst-190408370.html"
+      "title": "One Mistaken Assumption Could Signal an Opportunity in Oracle Stock",
+      "summary": "The OpenAI deal is a significant part of Oracle's cloud AI strategy, but how important is it really?",
+      "pub_date": "2026-12-18T00:39:38Z",
+      "source": "Motley Fool",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/one-mistaken-assumption-could-signal-003938061.html"
     },
     {
-      "title": "Cathie Wood Sells $1.4M in Nvidia Stock; Trims Meta, Palantir, and Amazon",
-      "summary": "On Wednesday, Cathie Wood\u2019s ARK Invest sold shares of Nvidia (NVDA), Meta Platforms (META), Palantir Technologies (PLTR) and Amazon.com (AMZN). The largest transaction of the day was on the buying side. According to ARK\u2019s daily-trade disclosure, the fund bought 1,121,299 shares of biotech company Absci (ABSI), worth approximately $7.69 million. The shares were added through the ARK Innovation ETF (ARKK) and ARK Genomic Revolution ETF (ARKG). Wood Keeps Selling Nvidia Stock On December 16, ARK In",
-      "pub_date": "2026-12-17T19:00:00Z",
-      "source": "TipRanks",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-sells-1-4m-190000698.html"
+      "title": "Prediction: Even After Rally, Oracle Stock Has the Potential to Double by the End of 2027",
+      "summary": "Oracle stock still has big upside potential ahead.",
+      "pub_date": "2026-12-18T00:05:02Z",
+      "source": "Motley Fool",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/prediction-even-rally-oracle-stock-000502510.html"
     },
     {
-      "title": "How Anthropic Just Kickstarted Another AI Rally",
-      "summary": "The AI lab is planning to raise about $17 billion in debt to buy chips from Nvidia, according to a report.",
-      "pub_date": "2026-12-17T18:24:00Z",
-      "source": "Barrons.com",
-      "url": "https://www.barrons.com/articles/anthropic-stock-sandisk-marvell-ai-rally-2db54935?siteid=yhoof2&yptr=yahoo"
+      "title": "OpenAI \u201cOwes About $750 Billion\u201d in Computing Contracts, per Kara Swisher. Oracle Holders Are First in Line",
+      "summary": "Key TakeawaysOpenAI missed nearly all of its November revenue targets, and Kara Swisher said it owes about $750 billion in computing contracts. Oracle\u2019s reported $300 billion OpenAI deal is a little under half of its $638 billion backlog.",
+      "pub_date": "2026-12-17T23:22:47Z",
+      "source": "TIKR",
+      "url": "https://finance.yahoo.com/technology/ai/articles/openai-owes-750-billion-computing-232247475.html"
     },
     {
-      "title": "Oracle Promises \u201c$30 Billion Plus\u201d in Free Cash Flow by 2029. Can It Get There?",
-      "summary": "Oracle's cloud business is exploding, yet its cash burn, rising debt and heavy OpenAI exposure have spooked investors. Three conditions must hold for the stock to climb back, and one customer misstep could break them all.",
-      "pub_date": "2026-12-17T18:17:24Z",
-      "source": "24/7 Wall St.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-promises-30-billion-plus-181724720.html"
-    },
-    {
-      "title": "Oracle Stocks Rise 5.6% as Chip Export Relief Revives the AI Cloud Trade",
-      "summary": "Record cloud contracts and a $638 billion backlog give the AI rally a foothold, but negative free cash flow keeps the risk high.",
-      "pub_date": "2026-12-17T17:55:41Z",
-      "source": "GuruFocus.com",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-stocks-rise-5-6-175541932.html"
+      "title": "Cerebras Systems (CBRS) Stock Fair Value Edges Lower As AI Multiple Resets Hit Targets",
+      "summary": "The Fair Value estimate for Cerebras Systems has shifted from US$210.18 to US$200.92, signaling a modest reset in how analysts are framing upside for the stock. Recent research blends confidence in Q3 delivery, new contracts and capacity plans with caution about sector wide multiple compression in AI, which is feeding into these revised targets. As you read on, you will see how this evolving narrative around Cerebras Systems is taking shape and what to watch to stay on top of it. Analyst...",
+      "pub_date": "2026-12-17T23:17:25Z",
+      "source": "Simply Wall St.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/cerebras-systems-cbrs-stock-fair-231725926.html"
     }
   ]
 }

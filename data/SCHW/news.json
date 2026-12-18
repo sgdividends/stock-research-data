@@ -1,13 +1,27 @@
 {
   "ticker": "SCHW",
-  "generated_at": "2026-12-17T20:14:59.203126+00:00",
+  "generated_at": "2026-12-18T03:38:28.409530+00:00",
   "items": [
+    {
+      "title": "Charles Schwab Investigates Suspicious Activity As Thinkorswim Desktop Outage Enters Second Day: Retail Traders Report Mixed Results",
+      "summary": "Charles Schwab said on Thursday that it had found activity on its Thinkorswim desktop platform that required review, without confirming a cyberattack.",
+      "pub_date": "2026-12-18T01:37:39Z",
+      "source": "Stocktwits",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/charles-schwab-investigates-suspicious-activity-013739629.html"
+    },
     {
       "title": "Thinkorswim Trading Outage Linked To Suspicious Activity, Schwab Says",
       "summary": "Charles Schwab said it took Thinkorswim offline after discovering suspicious activity during security review, outage rolls into day two.",
-      "pub_date": "2026-12-17T15:57:54Z",
+      "pub_date": "2026-12-17T21:58:49Z",
       "source": "Investor's Business Daily",
       "url": "https://www.investors.com/news/thinkorswim-outage-charles-schwab-trading-platform-schw-stock/?src=A00220&yptr=yahoo"
+    },
+    {
+      "title": "Charles Schwab Customers Report Troubles with Trading Platform",
+      "summary": "Customers are still having trouble with Charles Schwab\u2019s desktop trading platform Thinkorswim today, after the brokerage said it made the \u201cdeliberate decision\u201d to take it offline yesterday.",
+      "pub_date": "2026-12-17T19:50:22Z",
+      "source": "The Wall Street Journal",
+      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-17-2026/card/charles-schwab-customers-report-troubles-with-trading-platform-I5nu15hFLbHhJwwJgXak?siteid=yhoof2&yptr=yahoo"
     },
     {
       "title": "Schwab Expects to Restore Desktop Platform as Early as Thursday",
@@ -43,20 +57,6 @@
       "pub_date": "2026-12-15T14:12:00Z",
       "source": "Zacks",
       "url": "https://finance.yahoo.com/markets/stocks/articles/ibkr-vs-schw-brokerage-stock-141200693.html"
-    },
-    {
-      "title": "RIAs Get Serious About Next-Gen Talent",
-      "summary": "With so many veteran advisors retiring and the RIA industry facing a major talent shortage, firms are replenishing their ranks, Schwab found.",
-      "pub_date": "2026-12-15T05:01:00Z",
-      "source": "The Daily Upside",
-      "url": "https://finance.yahoo.com/small-business/articles/rias-serious-next-gen-talent-050100686.html"
-    },
-    {
-      "title": "Vanguard Refused to Join Wall Street\u2019s New 23-Hour Stock Trading, and Schwab Fenced It Off. Retirement Savers Should Thank Them.",
-      "summary": "Wall Street now trades stocks nearly around the clock, and two giants of retirement investing declined to rush in. Active traders call it outdated. Your IRA might call it protection from a very expensive midnight click.",
-      "pub_date": "2026-12-14T19:04:31Z",
-      "source": "24/7 Wall St.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/vanguard-refused-join-wall-street-190431453.html"
     }
   ]
 }

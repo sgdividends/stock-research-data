@@ -1,11 +1,18 @@
 {
   "ticker": "CAT",
-  "generated_at": "2026-12-17T20:13:42.833026+00:00",
+  "generated_at": "2026-12-18T03:37:34.928266+00:00",
   "items": [
     {
-      "title": "Stock Market Today: Dow Index Soars 1,000 Points; Micron, Western Digital Rallies Strengthen (Live Coverage)",
-      "summary": "The Dow Jones index gains Thursday as Howard Lutnick testifies in front of Congress. Micron earnings are due late.",
-      "pub_date": "2026-12-17T18:08:31Z",
+      "title": "Growth Stocks? Value Stocks? Why Long-Term Investors Shouldn\u2019t Care.",
+      "summary": "Comparing growth versus value over short periods and trying to game it isn\u2019t an investment strategy so much as a game of whack-a-mole.",
+      "pub_date": "2026-12-17T22:16:00Z",
+      "source": "Barrons.com",
+      "url": "https://www.barrons.com/advisor/articles/growth-stocks-value-stocks-investing-60c61def?siteid=yhoof2&yptr=yahoo"
+    },
+    {
+      "title": "Stock Market Today: Dow Rips 1,057 Points Higher; Anthropic Thrusts To New Highs (Live Coverage)",
+      "summary": "The Dow Jones Industrial Average and other major stock indexes surged Thursday, paced by rebounding technology names.",
+      "pub_date": "2026-12-17T21:48:09Z",
       "source": "Investor's Business Daily",
       "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-howard-lutnick-micron-stock-mu-earnings/?src=A00220&yptr=yahoo"
     },
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-16T20:36:34Z",
       "source": "Insider Monkey",
       "url": "https://finance.yahoo.com/markets/stocks/articles/sector-rotation-alert-5-reliable-203634342.html"
-    },
-    {
-      "title": "Caterpillar Stocks Climb 4.4% After Barclays Upgrade Despite Target Cut to $625",
-      "summary": "Barclays moves to Overweight from Equal Weight, arguing mining and construction now matter more than the AI power trade.",
-      "pub_date": "2026-12-16T17:58:23Z",
-      "source": "GuruFocus.com",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/caterpillar-stocks-climb-4-4-175823157.html"
     }
   ]
 }

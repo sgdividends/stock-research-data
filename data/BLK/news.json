@@ -1,7 +1,28 @@
 {
   "ticker": "BLK",
-  "generated_at": "2026-12-17T20:13:40.008797+00:00",
+  "generated_at": "2026-12-18T03:37:32.634126+00:00",
   "items": [
+    {
+      "title": "How Tokenized ETF Launches At BlackRock (BLK) Have Changed Its Investment Story",
+      "summary": "Coinbase recently expanded its onchain stock lineup by issuing 11 tokenized products tied to BlackRock iShares ETFs on the Base blockchain, giving eligible non U.S. investors 24/7 access to fund exposures backed one for one by ETF shares held with regulated custodians. The move embeds BlackRock products directly into decentralized finance workflows, which underscores how the asset manager is treating tokenization and digital infrastructure as an operational extension of its ETF and...",
+      "pub_date": "2026-12-18T01:23:52Z",
+      "source": "Simply Wall St.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tokenized-etf-launches-blackrock-blk-012352480.html"
+    },
+    {
+      "title": "Circle may have to pull $31 billion from BlackRock fund",
+      "summary": "Circle holds 83.6% of USDC\u2019s backing in a single BlackRock fund.",
+      "pub_date": "2026-12-17T23:27:45Z",
+      "source": "TheStreet",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/circle-may-pull-31-billion-232745190.html"
+    },
+    {
+      "title": "BlackRock's $1B Asia Private Credit Fund Goes Nearly a Year Without Closing a Deal",
+      "summary": "BlackRock\u2019s $1.8 billion Asia-Pacific private credit fund failed to close any new investments during an extended investment period that ended in November. The BlackRock Asia Pacific Private Credit Opportunities Fund II (APCO II) reached the end of its extended investment...",
+      "pub_date": "2026-12-17T21:51:54Z",
+      "source": "Benzinga Private Markets",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/blackrocks-1b-asia-private-credit-215154636.html"
+    },
     {
       "title": "Exchanges move coins off exposed keys, \nEthereum's Drake warns of a worse attack",
       "summary": "The anti-crypto army is back: Sherrod Brown, the senator the industry spent $63 million trying to defeat, will now chair the committee overseeing crypto exchanges, prediction markets, and derivatives. Host Scott Melker breaks down what that means alongside Elizabeth Warren and Maxine Waters' return, plus 919,000 bitcoin fleeing quantum-exposed addresses, an urgent Tornado Cash warning, Howard Lutnick's fiery Senate testimony, Coinbase (COIN) tokenizing BlackRock (BLK) ETFs, and Robinhood's (HOOD) bid for a national trust bank charter.\n\nDisclosure: Yahoo Finance has a partnership with Coinbase.\n\n\n\n",
@@ -36,27 +57,6 @@
       "pub_date": "2026-12-17T11:25:16Z",
       "source": "Electronic Payments",
       "url": "https://finance.yahoo.com/news/ramp-raises-3bn-expand-financial-112516984.html"
-    },
-    {
-      "title": "Databricks secures $4bn funding at $236bn valuation",
-      "summary": "The TPG-led funding will support development of Genie and Unity Ontology, which Databricks plans to open-source.",
-      "pub_date": "2026-12-17T10:21:32Z",
-      "source": "Verdict",
-      "url": "https://finance.yahoo.com/news/databricks-secures-4bn-funding-236bn-102132870.html"
-    },
-    {
-      "title": "Should iShares MSCI USA Small-Cap Min Vol Factor ETF (SMMV) Be on Your Investing Radar?",
-      "summary": "Style Box ETF report for SMMV",
-      "pub_date": "2026-12-17T10:20:02Z",
-      "source": "Zacks",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/ishares-msci-usa-small-cap-102002875.html"
-    },
-    {
-      "title": "Coinbase Puts S&P 500, Gold and Bitcoin ETF Exposure on Base With Tokens Tied to 11 iShares ETFs",
-      "summary": "Eligible buyers can trade the tokens on decentralized apps on Base at any hour, and Coinbase says it backs each one with an ETF share held in trust.",
-      "pub_date": "2026-12-17T10:11:13Z",
-      "source": "Unchained",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-puts-p-500-gold-101113740.html"
     }
   ]
 }
