@@ -1,7 +1,14 @@
 {
   "ticker": "AKAM",
-  "generated_at": "2026-12-18T10:15:04.924909+00:00",
+  "generated_at": "2026-12-18T17:15:16.334067+00:00",
   "items": [
+    {
+      "title": "What Did Cloudflare Tell You Before Its Stock Ran?",
+      "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
+      "pub_date": "2026-12-18T12:23:40Z",
+      "source": "Trefis",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/did-cloudflare-tell-stock-ran-122340948.html"
+    },
     {
       "title": "Morgan Stanley spots rare entry point in AI cloud stock",
       "summary": "Here\u2019s what could happen to AKAM shares next.",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-15T21:15:01Z",
       "source": "Investor's Business Daily",
       "url": "https://www.investors.com/news/technology/cloudflare-stock/?src=A00220&yptr=yahoo"
-    },
-    {
-      "title": "Cloudflare has an edge over Akamai on AI infrastructure costs, Jefferies says",
-      "summary": "Cloudflare\u2019s (NYSE:NET) seven-year AI deal worth more than $8.6 billion requires less capital per dollar of contracted computing revenue than Akamai\u2019s agreement, according to Jefferies. The US AI customer committed $7.9 billion to CPU infrastructure and increased its software and services...",
-      "pub_date": "2026-12-15T18:57:00Z",
-      "source": "Proactive",
-      "url": "https://finance.yahoo.com/technology/ai/articles/2-cloudflare-edge-over-akamai-185700593.html"
     }
   ]
 }

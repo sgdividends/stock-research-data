@@ -1,11 +1,25 @@
 {
   "ticker": "ANET",
-  "generated_at": "2026-12-18T10:15:07.672927+00:00",
+  "generated_at": "2026-12-18T17:15:16.771470+00:00",
   "items": [
     {
-      "title": "Dow Jones Futures Fall, Micron Tumbles After Nvidia Leads Nasdaq Surge",
+      "title": "Lattice Semiconductor Is Up 68% in a Month. Is the Post-Quantum Encryption Push Really That Good?",
+      "summary": "Key TakeawaysLattice Semiconductor stock is up 68% in the past month, most of it after the NSA urged a faster move to post-quantum encryption on Dec. 2.",
+      "pub_date": "2026-12-18T15:10:26Z",
+      "source": "TIKR",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/lattice-semiconductor-68-month-post-151026985.html"
+    },
+    {
+      "title": "Is Arista Stock Paying You Enough For The Swings?",
+      "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
+      "pub_date": "2026-12-18T15:03:14Z",
+      "source": "Trefis",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/arista-stock-paying-enough-swings-150314302.html"
+    },
+    {
+      "title": "Dow Jones Futures: Techs Fall On Micron Earnings After Nvidia-Led Rally; Palantir Among Five AI Buys",
       "summary": "Nvidia led a huge Nasdaq rally Thursday, with Palantir leading new buys. Micron earnings beat views, but shares fell late.",
-      "pub_date": "2026-12-18T04:05:05Z",
+      "pub_date": "2026-12-18T13:04:25Z",
       "source": "Investor's Business Daily",
       "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nasdaq-nvidia-palantir-micron-earnings/?src=A00220&yptr=yahoo"
     },
@@ -43,20 +57,6 @@
       "pub_date": "2026-12-17T13:08:26Z",
       "source": "Trefis",
       "url": "https://finance.yahoo.com/markets/stocks/articles/why-did-arista-stock-jump-130826824.html"
-    },
-    {
-      "title": "Cathie Wood Just Sold $8 Million of Meta. I\u2019d Hold, but Its Spending Plan Is the Risk",
-      "summary": "Key TakeawaysCathie Wood\u2019s ARK Invest sold 11,984 Meta shares from the ARK Innovation ETF on Dec. 15.",
-      "pub_date": "2026-12-16T23:20:29Z",
-      "source": "TIKR",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-just-sold-8-232029564.html"
-    },
-    {
-      "title": "Meta Met Its 2026 Data Center Capacity Target Early and Is Already Building for 2027. That\u2019s Great News for Nvidia",
-      "summary": "Key TakeawaysMeta said today that it met its 2026 data center capacity target ahead of year-end and is already building capacity for 2027. Meta\u2019s early start on 2027 cuts against the view that AI spending peaks next year, which is great news for Nvidia and Arista Networks.",
-      "pub_date": "2026-12-16T22:21:24Z",
-      "source": "TIKR",
-      "url": "https://finance.yahoo.com/technology/articles/meta-met-2026-data-center-222124792.html"
     }
   ]
 }
