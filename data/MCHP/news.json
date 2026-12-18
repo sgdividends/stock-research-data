@@ -1,7 +1,14 @@
 {
   "ticker": "MCHP",
-  "generated_at": "2026-12-18T17:15:42.569749+00:00",
+  "generated_at": "2026-12-18T23:17:52.875770+00:00",
   "items": [
+    {
+      "title": "What To Expect From The New Stocks Joining The S&P 500 And Nasdaq-100",
+      "summary": "The Nasdaq-100 and S&P 500 will undergo a quarterly rebalancing on Friday. Here's the outlook for the new entrants.",
+      "pub_date": "2026-12-18T21:56:20Z",
+      "source": "Investor's Business Daily",
+      "url": "https://www.investors.com/news/anthropic-nasdaq-hilton-gm-general-motors-sp-500-cheniere-kimberly-clark/?src=A00220&yptr=yahoo"
+    },
     {
       "title": "For Friday: Triple Witching Volume, Anthropic Moves Onto Nasdaq-100",
       "summary": "The S&P 500 and the Nasdaq 100 will rebalance after the close on Friday.",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-13T23:12:13Z",
       "source": "MarketBeat",
       "url": "https://finance.yahoo.com/markets/stocks/articles/astera-labs-sees-steady-demand-231213111.html"
-    },
-    {
-      "title": "Microchip Technology (MCHP) Accelerates Post Quantum Cryptography Adoption",
-      "summary": "Microchip Technology (NasdaqGS:MCHP) announced new efforts to accelerate customer adoption of post-quantum cryptography across embedded systems. The rollout focuses on mission-critical sectors including aerospace, defense and federal infrastructure that rely on secure microcontrollers and FPGAs. The initiative aligns with recent national security directives that encourage migration to quantum resistant cryptographic standards. Microchip's push into post-quantum cryptography is important...",
-      "pub_date": "2026-12-13T15:10:28Z",
-      "source": "Simply Wall St.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/microchip-technology-mchp-accelerates-post-151028906.html"
     }
   ]
 }

@@ -1,7 +1,14 @@
 {
   "ticker": "BKR",
-  "generated_at": "2026-12-18T17:15:17.824457+00:00",
+  "generated_at": "2026-12-18T23:17:16.846964+00:00",
   "items": [
+    {
+      "title": "U.S. Oil Drilling Continues to Increase",
+      "summary": "The total number of active drilling rigs for oil and gas in the United States rose in the latest reporting period, according to new data that Baker Hughes published Friday",
+      "pub_date": "2026-12-18T19:00:00Z",
+      "source": "Oilprice.com",
+      "url": "https://finance.yahoo.com/energy/articles/u-oil-drilling-continues-increase-190000289.html"
+    },
     {
       "title": "SLB, Halliburton and Baker Hughes Face the Same Oil Cycle but Have Different Dividend Risks",
       "summary": "Oil has dropped 25% since October, and three oilfield giants have all cut dividends before. One has the best cash coverage, one the thinnest cushion, and one a growing debt pile. Which payout would you trust through the next downturn?",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-14T19:07:33Z",
       "source": "Rigzone.com",
       "url": "https://finance.yahoo.com/energy/articles/baker-hughes-sell-subsea-business-190733589.html"
-    },
-    {
-      "title": "Sector Update: Energy Stocks Softer Monday Afternoon",
-      "summary": "Energy stocks were lower Monday afternoon, with the NYSE Energy Sector Index slightly down and the S",
-      "pub_date": "2026-12-14T18:57:12Z",
-      "source": "MT Newswires",
-      "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-softer-monday-185712423.html"
     }
   ]
 }
