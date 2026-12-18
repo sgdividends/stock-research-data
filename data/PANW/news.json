@@ -1,7 +1,14 @@
 {
   "ticker": "PANW",
-  "generated_at": "2026-12-18T03:38:20.398422+00:00",
+  "generated_at": "2026-12-18T10:16:00.966605+00:00",
   "items": [
+    {
+      "title": "Palo Alto Networks announces plans to buy Clutch Security",
+      "summary": "Clutch Security's identity mapping technology will join Prisma AIRS to help enterprises discover and govern AI agent identities.",
+      "pub_date": "2026-12-18T08:52:01Z",
+      "source": "Verdict",
+      "url": "https://finance.yahoo.com/news/palo-alto-networks-announces-plans-085201868.html"
+    },
     {
       "title": "Ex-Cisco CEO John Chambers Sees Up to 40% Odds of a 2027 Recession",
       "summary": "A famous AI optimist just made a recession call for the first time, then named three favorite stocks that look pricey if he is right. Can the picks that beat a falling Nasdaq survive the very downturn he fears?",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-17T11:07:18Z",
       "source": "Benzinga",
       "url": "https://finance.yahoo.com/markets/stocks/articles/congressman-sells-nvidia-stock-november-110718030.html"
-    },
-    {
-      "title": "Palo Alto Networks vs. Zscaler: One Cybersecurity Stock Is the Better Buy for 2027",
-      "summary": "Palo Alto's broad platform meets Zscaler's zero-trust specialization.",
-      "pub_date": "2026-12-16T21:03:00Z",
-      "source": "Motley Fool",
-      "url": "https://finance.yahoo.com/technology/articles/palo-alto-networks-vs-zscaler-210300586.html"
     }
   ]
 }

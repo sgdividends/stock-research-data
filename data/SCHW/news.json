@@ -1,6 +1,6 @@
 {
   "ticker": "SCHW",
-  "generated_at": "2026-12-18T03:38:28.409530+00:00",
+  "generated_at": "2026-12-18T10:16:10.270769+00:00",
   "items": [
     {
       "title": "Charles Schwab Investigates Suspicious Activity As Thinkorswim Desktop Outage Enters Second Day: Retail Traders Report Mixed Results",
@@ -8,6 +8,13 @@
       "pub_date": "2026-12-18T01:37:39Z",
       "source": "Stocktwits",
       "url": "https://finance.yahoo.com/markets/stocks/articles/charles-schwab-investigates-suspicious-activity-013739629.html"
+    },
+    {
+      "title": "What You Need to Know About the Thinkorswim Outage That Took the Trading App Offline",
+      "summary": "Charles Schwab temporarily shut down its thinkorswim desktop platform following suspicious activity, disrupting active traders while leaving alternative trading channels operational.",
+      "pub_date": "2026-12-17T22:19:20Z",
+      "source": "Barchart",
+      "url": "https://finance.yahoo.com/markets/options/articles/know-thinkorswim-outage-took-trading-221920748.html"
     },
     {
       "title": "Thinkorswim Trading Outage Linked To Suspicious Activity, Schwab Says",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-17T04:14:25Z",
       "source": "Stocktwits",
       "url": "https://finance.yahoo.com/markets/stocks/articles/charles-schwab-thinkorswim-platform-faces-041425120.html"
-    },
-    {
-      "title": "IBKR vs. SCHW: Which Brokerage Stock Looks Better Going Into 2027?",
-      "summary": "Interactive Brokers' faster growth and Schwab's lower valuation frame a 2027 comparison, with earnings, trading and client assets setting them apart.",
-      "pub_date": "2026-12-15T14:12:00Z",
-      "source": "Zacks",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/ibkr-vs-schw-brokerage-stock-141200693.html"
     }
   ]
 }

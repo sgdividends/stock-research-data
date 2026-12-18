@@ -1,20 +1,27 @@
 {
   "ticker": "AMD",
-  "generated_at": "2026-12-18T03:37:28.062623+00:00",
+  "generated_at": "2026-12-18T10:15:06.445995+00:00",
   "items": [
     {
-      "title": "Could Nvidia be 'dead money' for a while?",
-      "summary": "Host Kenny Polcari, SlateStone Wealth Chief Market Strategist, and his panel of experts weigh in on Nvidia's (NVDA) valuation against Micron (MU), Broadcom (AVGO), and AMD (AMD), which benefit from a second source of AI chip demand.\n\nToday's Market Hang panel consists of Cleo Capital managing director Sarah Kunst, FAS Wealth Partners Chief Investment Strategist Mike Rode, and Futurum chief market strategist Shay Boloor.",
-      "pub_date": "2026-12-17T18:12:34Z",
-      "source": "Yahoo Finance Video",
-      "url": "https://finance.yahoo.com/video/could-nvidia-be-dead-money-for-a-while-181234305.html"
+      "title": "Asian Stocks Lose Steam as Micron Guidance Puts Damper on Tech Optimism",
+      "summary": "Investor cheer stemming from a tech-led rally in the U.S. fizzled out on Micron\u2019s lackluster guidance.",
+      "pub_date": "2026-12-18T07:48:00Z",
+      "source": "The Wall Street Journal",
+      "url": "https://www.wsj.com/finance/stocks/asian-stocks-rise-on-renewed-tech-optimism-ac9a4e2d?siteid=yhoof2&yptr=yahoo"
     },
     {
-      "title": "Lutnick: Nvidia and AMD can't be let 'off the hook' over chip exports",
-      "summary": "Commerce Secretary Howard Lutnick agreed with Sen. Bernie Moreno (R-Ohio) during his testimony before the Senate Banking Committee that chip makers Nvidia (NVDA) and AMD (AMD) should face tough penalties over chip smuggling into China.",
-      "pub_date": "2026-12-17T17:27:29Z",
-      "source": "Yahoo Finance Video",
-      "url": "https://finance.yahoo.com/video/lutnick-nvidia-and-amd-cant-be-let-off-the-hook-over-chip-exports-172729963.html"
+      "title": "Chip Stocks Enter Bull Market \u2013 CRDO, LSCC, COHR, MRVL Lead Year-End Rebound",
+      "summary": "The PHLX Semiconductor Index (SOX) is up 21% from its recent low.",
+      "pub_date": "2026-12-18T05:54:50Z",
+      "source": "Stocktwits",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/chip-stocks-enter-bull-market-055450731.html"
+    },
+    {
+      "title": "Advanced Micro Devices (AMD) Gets 20% Faster AI Math On Existing GPUs",
+      "summary": "Pathway reported a new software method that speeds up core AI math operations by over 20% on existing Advanced Micro Devices (NasdaqGS:AMD) GPUs. The approach targets AI training and inference workloads in data centers using current AMD GPU deployments without requiring new hardware. Pathway indicated that the gains can be realized through software and potentially firmware updates, aimed at improving efficiency and resource usage. Pathway's 20% plus math acceleration on AMD GPUs only tells...",
+      "pub_date": "2026-12-18T03:20:16Z",
+      "source": "Simply Wall St.",
+      "url": "https://finance.yahoo.com/technology/ai/articles/advanced-micro-devices-amd-gets-032016301.html"
     },
     {
       "title": "Micron \u2018Needed A Much Bigger Number, Buyback\u2019, Jim Cramer Says As MU Stock Slides After Q1 Report And Drags NVDA, SNDK, DELL",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-17T23:22:47Z",
       "source": "TIKR",
       "url": "https://finance.yahoo.com/technology/ai/articles/openai-owes-750-billion-computing-232247475.html"
-    },
-    {
-      "title": "Opinion: Nvidia Has \u201cthe Best Chip in the World\u201d at 9.6x Forward Earnings, per David Katz. Time to Buy?",
-      "summary": "Key TakeawaysNvidia closed at its lowest level since May 2025 on Dec. 14, erasing the rally after Jensen Huang\u2019s return as CEO.",
-      "pub_date": "2026-12-17T23:08:06Z",
-      "source": "TIKR",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/opinion-nvidia-best-chip-world-230806729.html"
     }
   ]
 }

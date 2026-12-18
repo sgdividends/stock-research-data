@@ -1,11 +1,18 @@
 {
   "ticker": "SNDK",
-  "generated_at": "2026-12-18T03:38:29.256771+00:00",
+  "generated_at": "2026-12-18T10:16:11.515850+00:00",
   "items": [
+    {
+      "title": "Wells Fargo Slashes SanDisk Stock Price Target by 39% to $100",
+      "summary": "The investment bank takes a cautious approach toward memory stocks amid uncertainty surrounding semiconductor demand beyond 2027.",
+      "pub_date": "2026-12-18T09:40:23Z",
+      "source": "GuruFocus.com",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/wells-fargo-slashes-sandisk-stock-094023442.html"
+    },
     {
       "title": "Dow Jones Futures Fall, Micron Tumbles After Nvidia Leads Nasdaq Surge",
       "summary": "Nvidia led a huge Nasdaq rally Thursday, with Palantir leading new buys. Micron earnings beat views, but shares fell late.",
-      "pub_date": "2026-12-18T03:34:36Z",
+      "pub_date": "2026-12-18T04:05:05Z",
       "source": "Investor's Business Daily",
       "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nasdaq-nvidia-palantir-micron-earnings/?src=A00220&yptr=yahoo"
     },
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-17T22:04:00Z",
       "source": "TIKR",
       "url": "https://finance.yahoo.com/markets/stocks/articles/nebius-soars-10-anthropic-17-220400731.html"
-    },
-    {
-      "title": "Nvidia stock jumps nearly 12% on cloud business model report as AI trade rally reignites",
-      "summary": "Chip stocks rallied on Thursday, with Nvidia leading the sector higher.",
-      "pub_date": "2026-12-17T13:36:46Z",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/article/nvidia-stock-jumps-as-investors-eye-lutnick-hearing-micron-earnings-145240840.html"
     }
   ]
 }

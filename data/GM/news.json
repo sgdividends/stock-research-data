@@ -1,14 +1,7 @@
 {
   "ticker": "GM",
-  "generated_at": "2026-12-18T03:37:57.993451+00:00",
+  "generated_at": "2026-12-18T10:15:37.663394+00:00",
   "items": [
-    {
-      "title": "House follows Senate in passing China car ban bill, with Trump's signature the last hurdle",
-      "summary": "US lawmakers have crossed the finish line its push to codify a ban on Chinese cars into law. The question is whether President Trump will sign it.",
-      "pub_date": "2026-12-17T16:45:28Z",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/article/house-follows-senate-in-passing-china-car-ban-bill-with-trumps-signature-the-last-hurdle-164528356.html"
-    },
     {
       "title": "For Friday: Triple Witching Volume, Anthropic Joins Nasdaq-100",
       "summary": "The S&P 500 and the Nasdaq 100 will rebalance after the close on Friday.",
@@ -57,6 +50,13 @@
       "pub_date": "2026-12-17T16:57:03Z",
       "source": "Barchart",
       "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-not-ford-gm-biggest-165703803.html"
+    },
+    {
+      "title": "House follows Senate in passing China car ban bill, with Trump's signature the last hurdle",
+      "summary": "US lawmakers have crossed the finish line its push to codify a ban on Chinese cars into law. The question is whether President Trump will sign it.",
+      "pub_date": "2026-12-17T16:45:28Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/article/house-follows-senate-in-passing-china-car-ban-bill-with-trumps-signature-the-last-hurdle-164528356.html"
     }
   ]
 }

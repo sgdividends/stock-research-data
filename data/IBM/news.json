@@ -1,6 +1,6 @@
 {
   "ticker": "IBM",
-  "generated_at": "2026-12-18T03:38:03.098005+00:00",
+  "generated_at": "2026-12-18T10:15:42.245525+00:00",
   "items": [
     {
       "title": "IBM, Cloudflare want new digital locks. XDC is testing 5 designs",
@@ -15,6 +15,13 @@
       "pub_date": "2026-12-17T21:45:03Z",
       "source": "Zacks",
       "url": "https://finance.yahoo.com/markets/stocks/articles/ibm-ibm-advances-underperforms-market-214503712.html"
+    },
+    {
+      "title": "IBM Layoffs Alert: What to Know as IBM Slashes Hundreds of Jobs",
+      "summary": "IBM has reportedly laid off about 230 employees in Costa Rica. How will that impact IBM's stock?",
+      "pub_date": "2026-12-17T21:32:36Z",
+      "source": "Barchart",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/ibm-layoffs-alert-know-ibm-213236201.html"
     },
     {
       "title": "Meta Reportedly Plans To Float Enterprise Version Of Muse AI In First Half Of 2027",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-17T12:26:00Z",
       "source": "Zacks",
       "url": "https://finance.yahoo.com/markets/stocks/articles/quantums-revenues-jump-43-q2-122600643.html"
-    },
-    {
-      "title": "Companies are cutting chief design officers. The exception? Big Tech",
-      "summary": "As OpenAI, Meta, and Microsoft poach top talent, advisor Ben Sheppard warns that cutting design leadership in the AI era is a costly blind spot.",
-      "pub_date": "2026-12-17T11:00:00Z",
-      "source": "Fortune",
-      "url": "https://finance.yahoo.com/technology/ai/articles/companies-cutting-chief-design-officers-110000654.html"
     }
   ]
 }

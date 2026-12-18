@@ -1,13 +1,20 @@
 {
   "ticker": "SPGI",
-  "generated_at": "2026-12-18T03:38:30.238564+00:00",
+  "generated_at": "2026-12-18T10:16:12.267264+00:00",
   "items": [
     {
-      "title": "Are US stocks just waiting for inspiration for their next big rally?",
-      "summary": "As US stock futures (ES=F, NQ=F, YM=F) are grooving in the green in Thursday's pre-market trading, The 8:30 Hosts Julie Hyman, Jake Conley, and Pras Subramanian discuss what events or data could spark the next big market rally.",
-      "pub_date": "2026-12-17T14:11:50Z",
-      "source": "Yahoo Finance Video",
-      "url": "https://finance.yahoo.com/video/are-us-stocks-just-waiting-for-inspiration-for-their-next-big-rally-141150997.html"
+      "title": "Moody\u2019s issues negative outlook for districts, charters in 2027",
+      "summary": "The company predicts 2027 will be the third consecutive year that revenues will lag behind expenses for districts.",
+      "pub_date": "2026-12-18T10:00:00Z",
+      "source": "K-12 Dive",
+      "url": "https://finance.yahoo.com/economy/policy/articles/moody-issues-negative-outlook-districts-100000941.html"
+    },
+    {
+      "title": "AMC Could Ride Out Box Office Slump Without Fresh Share Sales, S&P Says \u2014 CEO Sees A \u2018BIG\u2019 Dunesday Weekend",
+      "summary": "S&P upgraded AMC to B from B- on improving cash flow and debt restructuring ahead of \u201cDunesday\u201d weekend.",
+      "pub_date": "2026-12-18T09:01:14Z",
+      "source": "Stocktwits",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/amc-could-ride-box-office-090114257.html"
     },
     {
       "title": "S&P Rates Ethereum Safest Network for DeFi Lending, Base Ranks Last",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-17T14:59:30Z",
       "source": "Trefis",
       "url": "https://finance.yahoo.com/markets/options/articles/cboe-vs-p-global-stock-145930872.html"
-    },
-    {
-      "title": "FDS vs SPGI: Valuation versus moat in financial data",
-      "summary": "Investing.com -- For a fundamental comparison, FactSet Research Systems Inc (FDS) offers the better valuation. S&P Global Inc (SPGI) offers the stronger business economics and broader moat.",
-      "pub_date": "2026-12-17T13:39:08Z",
-      "source": "Investing.com",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/fds-vs-spgi-valuation-versus-133908931.html"
     }
   ]
 }

@@ -1,7 +1,14 @@
 {
   "ticker": "DRI",
-  "generated_at": "2026-12-18T03:37:47.308565+00:00",
+  "generated_at": "2026-12-18T10:15:26.699250+00:00",
   "items": [
+    {
+      "title": "Stock market today: Dow, S&P 500, Nasdaq futures fall after Micron earnings",
+      "summary": "Stocks pulled back on Friday after a blistering rally as investors likely took some profits.",
+      "pub_date": "2026-12-18T09:15:24Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-091524896.html"
+    },
     {
       "title": "Micron downgraded, Dollar General upgraded: Wall Street's top analyst calls",
       "summary": "Micron downgraded, Dollar General upgraded: Wall Street's top analyst calls",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-14T21:55:02Z",
       "source": "Zacks",
       "url": "https://finance.yahoo.com/markets/stocks/articles/dave-busters-play-reports-q3-215502338.html"
-    },
-    {
-      "title": "Principal Financial cyberattack aftermath drags into second week",
-      "summary": "Employees at major companies including American Express and Fidelity National Financial can\u2019t access their 401(k) accounts.",
-      "pub_date": "2026-12-14T15:13:15Z",
-      "source": "Cybersecurity Dive",
-      "url": "https://finance.yahoo.com/technology/ai/articles/principal-financial-cyberattack-aftermath-drags-151315628.html"
     }
   ]
 }
