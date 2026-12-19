@@ -1,7 +1,14 @@
 {
   "ticker": "ICE",
-  "generated_at": "2026-12-19T09:49:53.520338+00:00",
+  "generated_at": "2026-12-19T16:24:54.974270+00:00",
   "items": [
+    {
+      "title": "Intercontinental Exchange (ICE) Completes $5.9 Billion Acquisition",
+      "summary": "Intercontinental Exchange (NYSE: ICE) has completed its acquisition of MarketAxess in a transaction valued at about US$5.9b. The deal combines MarketAxess' electronic fixed income trading platform with ICE's existing fixed income data and services operations. Completion of the transaction materially expands ICE's presence in global institutional fixed income trading through an integrated marketplace. Management has indicated the MarketAxess acquisition is expected to be accretive to...",
+      "pub_date": "2026-12-19T11:10:03Z",
+      "source": "Simply Wall St.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/intercontinental-exchange-ice-completes-5-111003887.html"
+    },
     {
       "title": "What Intercontinental Exchange's AI Mortgage Connectors Mean For Shareholders",
       "summary": "Intercontinental Exchange recently introduced Model Context Protocol connectors for its Encompass and MSP mortgage platforms and launched Micro NYSE Index futures tied to AI, semiconductor and global tech benchmarks. The twin releases deepen Intercontinental Exchange\u2019s role in mortgage workflow data and themed tech derivatives, tying AI driven tools directly to fee based platforms. We will now look at how these AI ready mortgage connectors might reshape Intercontinental Exchange\u2019s broader...",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-16T15:04:00Z",
       "source": "Zacks",
       "url": "https://finance.yahoo.com/markets/stocks/articles/cboes-data-vantage-business-sustain-150400929.html"
-    },
-    {
-      "title": "Intercontinental Exchange (ICE) Launches Micro NYSE Index Futures For AI And Tech",
-      "summary": "Intercontinental Exchange (NYSE: ICE) has launched Micro NYSE Index futures focused on technology, AI, and semiconductor themes. The new futures reference ICE's proprietary NYSE indices that track major U.S. and Asian technology related stocks. Contract sizes are designed to be smaller than standard index futures, aiming to give both institutional and retail traders more precise exposure. The launch of Micro NYSE Index futures linked to global tech and AI themes comes alongside wider trends...",
-      "pub_date": "2026-12-16T10:06:43Z",
-      "source": "Simply Wall St.",
-      "url": "https://finance.yahoo.com/markets/options/articles/intercontinental-exchange-ice-launches-micro-100643895.html"
     }
   ]
 }

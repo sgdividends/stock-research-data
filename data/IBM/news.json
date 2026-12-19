@@ -1,7 +1,14 @@
 {
   "ticker": "IBM",
-  "generated_at": "2026-12-19T09:49:53.196392+00:00",
+  "generated_at": "2026-12-19T16:24:54.823270+00:00",
   "items": [
+    {
+      "title": "Opinion: \u201cThe Quantum Computing Emperor Has No Clothes.\u201d So Where Does That Leave IonQ and Rigetti?",
+      "summary": "Key TakeawaysOn the Moonshots podcast, Alexander Wissner-Gross said \u201cthe quantum computing emperor has no clothes,\u201d as pure-play quantum stocks trade on sales still to come. Rigetti\u2019s revenue fell to $7.",
+      "pub_date": "2026-12-19T07:19:42Z",
+      "source": "TIKR",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/opinion-quantum-computing-emperor-no-071942320.html"
+    },
     {
       "title": "Stock Market Today: Dow Jumps 600, Nasdaq Extends Rally; BlackBerry, Carnival Surge",
       "summary": "The Dow Jones index rises Friday after the release of a key inflation survey. Micron stock dives on earnings just after the market open.",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-17T23:17:00Z",
       "source": "TheStreet",
       "url": "https://finance.yahoo.com/technology/ai/articles/ibm-cloudflare-want-digital-locks-231700135.html"
-    },
-    {
-      "title": "IBM (IBM) Advances But Underperforms Market: Key Facts",
-      "summary": "IBM (IBM) concluded the recent trading session at $270.82, signifying a +1.14% move from its prior day's close.",
-      "pub_date": "2026-12-17T21:45:03Z",
-      "source": "Zacks",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/ibm-ibm-advances-underperforms-market-214503712.html"
     }
   ]
 }
