@@ -1,7 +1,14 @@
 {
   "ticker": "SCHW",
-  "generated_at": "2026-12-19T03:32:33.675942+00:00",
+  "generated_at": "2026-12-19T09:50:21.889891+00:00",
   "items": [
+    {
+      "title": "What Is Charles Schwab (SCHW) Saying About Its Thinkorswim Desktop Outage?",
+      "summary": "Charles Schwab (NYSE:SCHW) reported an outage of its Thinkorswim desktop trading platform after detecting suspicious activity on December 17, 2026. The brokerage restricted access to the desktop version while it conducted a security review, keeping web and mobile trading available. Schwab told clients that account holdings and cash remained secure and started a phased restoration of Thinkorswim Desktop access. The Thinkorswim Desktop outage and security review shows only part of what is...",
+      "pub_date": "2026-12-19T07:15:06Z",
+      "source": "Simply Wall St.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/charles-schwab-schw-saying-thinkorswim-071506773.html"
+    },
     {
       "title": "Week\u2019s Best: Markets Recently Corrected. What Now?",
       "summary": "Here\u2019s our weekly roundup of the most-read articles at Barron\u2019s Advisor.",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-17T19:50:22Z",
       "source": "The Wall Street Journal",
       "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-17-2026/card/charles-schwab-customers-report-troubles-with-trading-platform-I5nu15hFLbHhJwwJgXak?siteid=yhoof2&yptr=yahoo"
-    },
-    {
-      "title": "Schwab Expects to Restore Desktop Platform as Early as Thursday",
-      "summary": "Charles Schwab Corp. expects to restore service on thinkorswim, its desktop trading platform, as early as Thursday after it was disrupted for more than 24 hours.",
-      "pub_date": "2026-12-17T15:38:04Z",
-      "source": "Bloomberg",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/schwab-expects-restore-desktop-platform-153804391.html"
     }
   ]
 }

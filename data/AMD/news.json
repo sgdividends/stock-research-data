@@ -1,7 +1,14 @@
 {
   "ticker": "AMD",
-  "generated_at": "2026-12-19T03:31:43.422503+00:00",
+  "generated_at": "2026-12-19T09:49:10.347254+00:00",
   "items": [
+    {
+      "title": "Wells Fargo rethinks AMD, Micron stocks ahead of 2027",
+      "summary": "One sharp reset just split two chip giants.",
+      "pub_date": "2026-12-19T04:33:00Z",
+      "source": "TheStreet",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/wells-fargo-rethinks-amd-micron-043300672.html"
+    },
     {
       "title": "Nvidia\u2019s Pricing Power Is \u201cShrinking Before Our Eyes,\u201d Investors Expect. AMD and Broadcom Get the Opening",
       "summary": "Key TakeawaysNvidia expects its gross margin to fall to 71% to 72% in the quarter ending in January, down from 74. 8% in its latest quarter.",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-18T18:15:40Z",
       "source": "GuruFocus.com",
       "url": "https://finance.yahoo.com/markets/stocks/articles/intel-stocks-fall-4-31-181540734.html"
-    },
-    {
-      "title": "Arm Holdings Stocks Slip 2.29% as the AI Chip Rally Cools",
-      "summary": "Arm is easing with the broader chip group after Thursday's rebound ran into Micron's cautious NAND outlook.",
-      "pub_date": "2026-12-18T18:11:49Z",
-      "source": "GuruFocus.com",
-      "url": "https://finance.yahoo.com/technology/ai/articles/arm-holdings-stocks-slip-2-181149596.html"
     }
   ]
 }

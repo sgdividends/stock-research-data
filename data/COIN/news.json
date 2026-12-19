@@ -1,7 +1,14 @@
 {
   "ticker": "COIN",
-  "generated_at": "2026-12-19T03:31:56.429971+00:00",
+  "generated_at": "2026-12-19T09:49:27.041179+00:00",
   "items": [
+    {
+      "title": "Bitcoin trades above $47k as custody risks reshape crypto market",
+      "summary": "Investing.com -- Bitcoin traded slightly above $47,000 on Saturday as renewed activity among dormant wallets, tightening exchange restrictions, and corporate treasury pressures highlighted changing risks across cryptocurrency markets.",
+      "pub_date": "2026-12-19T06:26:06Z",
+      "source": "Investing.com",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-trades-above-47k-custody-062606052.html"
+    },
     {
       "title": "Why the Faster Ethereum Timeline Applies to One Elliptic Curve, Not Every Asset",
       "summary": "Wei Dai, partner at 1kx, says Justin Drake\u2019s faster Ethereum migration timeline is specific to the pairing-based BN254 curve used by Tornado Cash, not every asset on Ethereum. From Unchained, the no-hype resource for all things crypto.",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-18T17:09:00Z",
       "source": "Barrons.com",
       "url": "https://www.barrons.com/articles/strategy-stock-price-bitcoin-ea276d2f?siteid=yhoof2&yptr=yahoo"
-    },
-    {
-      "title": "Coinbase says third-party vendor breach exposed some customer data",
-      "summary": "Investing.com -- Coinbase (NASDAQ: COIN) said a security incident at third-party identity verification provider Au10tix exposed some customer data, although the company\u2019s systems and customer funds remain secure.",
-      "pub_date": "2026-12-18T17:05:41Z",
-      "source": "Investing.com",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-says-third-party-vendor-170541459.html"
     }
   ]
 }

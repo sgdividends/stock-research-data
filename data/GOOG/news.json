@@ -1,14 +1,7 @@
 {
   "ticker": "GOOG",
-  "generated_at": "2026-12-19T03:32:08.671959+00:00",
+  "generated_at": "2026-12-19T09:49:47.554529+00:00",
   "items": [
-    {
-      "title": "Google rolls out a faster, cheaper Gemini model as the AI race shifts to price",
-      "summary": "Google on Friday launched Helium, a new AI model in the Gemini family that the company said can handle coding tasks faster and cheaper than its predecessor.",
-      "pub_date": "2026-12-18T16:00:00Z",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/article/google-rolls-out-a-faster-cheaper-gemini-model-as-the-ai-race-shifts-to-price-160000046.html"
-    },
     {
       "title": "Alphabet (GOOGL) Is Being Sued By Four States Over Advanced AI Development",
       "summary": "Alphabet (NasdaqGS:GOOGL) is facing lawsuits from four U.S. states seeking to pause advanced AI model development pending safety reviews. The complaints target Alphabet and several large AI developers over alleged safety oversights and limited transparency around powerful AI systems. State attorneys general are asking courts to require independent assessments before companies roll out next generation AI products to the public. These new state lawsuits to halt advanced AI work at Alphabet...",
@@ -57,6 +50,13 @@
       "pub_date": "2026-12-18T21:35:00Z",
       "source": "Barrons.com",
       "url": "https://www.barrons.com/articles/tesla-stock-price-cybercab-crash-2a544026?siteid=yhoof2&yptr=yahoo"
+    },
+    {
+      "title": "Anthropic is helping pay a Bitcoin miner's interest bill",
+      "summary": "The AI company has agreed to cover part of the interest on a $5.25 billion bond tied to the data center campus it rents.",
+      "pub_date": "2026-12-18T21:30:00Z",
+      "source": "TheStreet",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/anthropic-helping-pay-bitcoin-miners-213000217.html"
     }
   ]
 }
