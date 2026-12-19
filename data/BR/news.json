@@ -1,7 +1,14 @@
 {
   "ticker": "BR",
-  "generated_at": "2026-12-19T16:24:30.551574+00:00",
+  "generated_at": "2026-12-19T22:42:57.419715+00:00",
   "items": [
+    {
+      "title": "Better Dividend Stock for Retirees: Broadridge Financial Solutions vs. Avnet",
+      "summary": "Key TakeawaysBroadridge Financial Solutions yields 2. 3% and Avnet 1.",
+      "pub_date": "2026-12-19T17:38:16Z",
+      "source": "TIKR",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/better-dividend-stock-retirees-broadridge-173816206.html"
+    },
     {
       "title": "SpaceX Is Buying Only Nvidia Chips for Its Data Centers. Here's What That Means for Nvidia Stock.",
       "summary": "Space Exploration Technologies has big plans for Nvidia's processors both on Earth and in orbit.",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-11T09:57:50Z",
       "source": "The Paypers",
       "url": "https://finance.yahoo.com/markets/crypto/articles/broadridge-lseg-partner-advance-onchain-095750287.html"
-    },
-    {
-      "title": "DTCC and Broadridge plan on-chain proxy voting for tokenised stocks",
-      "summary": "DTCC and Broadridge have partnered to enable on-chain asset servicing for tokenised securities, starting with proxy voting for DTC-tokenised equities.",
-      "pub_date": "2026-12-10T17:31:55Z",
-      "source": "The Paypers",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/dtcc-broadridge-plan-chain-proxy-173155021.html"
     }
   ]
 }

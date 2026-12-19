@@ -1,6 +1,6 @@
 {
   "ticker": "FISV",
-  "generated_at": "2026-12-19T16:24:45.742269+00:00",
+  "generated_at": "2026-12-19T22:43:19.639943+00:00",
   "items": [
     {
       "title": "US Fintech Weekly: Fiserv Expands Amex Pact and Quantum Defense as Inflation Pressures Lenders",
@@ -8,6 +8,13 @@
       "pub_date": "2026-12-18T23:51:36Z",
       "source": "Stocktwits",
       "url": "https://finance.yahoo.com/markets/crypto/articles/us-fintech-weekly-fiserv-expands-235136970.html"
+    },
+    {
+      "title": "\u201cThe big drawdown is coming\u201d \u2014 Gareth Soloway on what to do now",
+      "summary": "How should retail investors position their portfolios before a projected 5-year bear market takes hold in 2027? Gareth Soloway of Verified Investing breaks down why Wall Street could still deliver a \u201crip your face off\u201d Santa Claus rally first\u2014and the exact S&amp;P 500 levels every investor needs to watch, from a short-term bounce toward 7,500 to a potential drop to 5,600 or lower. He also explains why he is trading JPMorgan, Bank of America, and Oracle for a quick pop before rotating to cash, plus the three recession-resistant buys on his long-term survival list: Nvidia under $120, Fiserv, and gold miners.",
+      "pub_date": "2026-12-18T19:13:28Z",
+      "source": " TheStreet",
+      "url": "https://finance.yahoo.com/video/big-drawdown-coming-gareth-soloway-191328792.html"
     },
     {
       "title": "Amex, Fiserv expand ties",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-17T01:15:38Z",
       "source": "Simply Wall St.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/american-express-axp-stock-looks-011538669.html"
-    },
-    {
-      "title": "Visa, Fiserv react to cyberthreats",
-      "summary": "The card network and processor are each investing in AI threat-resistant and quantum-safe technology to fend off mushrooming cyberattacks.",
-      "pub_date": "2026-12-14T16:01:00Z",
-      "source": "Payments Dive",
-      "url": "https://finance.yahoo.com/technology/articles/visa-fiserv-react-cyberthreats-160100289.html"
     }
   ]
 }
