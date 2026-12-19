@@ -1,7 +1,21 @@
 {
   "ticker": "NOW",
-  "generated_at": "2026-12-18T23:17:57.735036+00:00",
+  "generated_at": "2026-12-19T03:32:24.214873+00:00",
   "items": [
+    {
+      "title": "Morgan Stanley just picked a side in software's budget war",
+      "summary": "Security bills are eating into money companies would otherwise spend on apps. One cyber name wins, and two big software stocks feel it.",
+      "pub_date": "2026-12-19T01:37:00Z",
+      "source": "TheStreet",
+      "url": "https://finance.yahoo.com/technology/articles/morgan-stanley-just-picked-side-013700487.html"
+    },
+    {
+      "title": "ServiceNow (NOW) Deepens Its UK Cloud And AI Partner Ecosystem",
+      "summary": "ServiceNow (NYSE:NOW) partner Naitiv acquired MavenNext and secured new funding to build an AI focused ServiceNow consultancy. Naitiv plans to use MavenNext to pursue ServiceNow Elite partner status and expand AI workflow services for global clients. BT launched what it describes as the UK's first sovereign ServiceNow cloud offering, aimed at customers needing local data control. The Naitiv MavenNext push toward Elite status and BT's sovereign ServiceNow cloud only capture part of today's...",
+      "pub_date": "2026-12-18T23:15:12Z",
+      "source": "Simply Wall St.",
+      "url": "https://finance.yahoo.com/technology/ai/articles/servicenow-now-deepens-uk-cloud-231512761.html"
+    },
     {
       "title": "Adobe\u2019s Zero-Growth Guide Is \u201cYour Last Flashing Red Warning Sign.\u201d The SaaSpocalypse is Here.",
       "summary": "Key TakeawaysAdobe guided fiscal 2027 revenue to $27. 9 billion to $28.",
@@ -43,20 +57,6 @@
       "pub_date": "2026-12-18T15:20:44Z",
       "source": "TIKR",
       "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-slack-salesforce-anthropic-152044538.html"
-    },
-    {
-      "title": "Sundar Pichai Unveils Gemini Titanium, a \u201cFrontier Cybersecurity Model.\u201d Palo Alto Has a New Kind of Rival",
-      "summary": "Key TakeawaysAlphabet (GOOG) unveiled Gemini Titanium, a cybersecurity model that CEO Sundar Pichai says leads the ExploitBench PLUS test at 63. 5%.",
-      "pub_date": "2026-12-18T14:20:33Z",
-      "source": "TIKR",
-      "url": "https://finance.yahoo.com/technology/ai/articles/sundar-pichai-unveils-gemini-titanium-142033371.html"
-    },
-    {
-      "title": "Wells Fargo Cut Its ServiceNow Target to $150. It Still Sees 90% Upside",
-      "summary": "Key TakeawaysWells Fargo cut its ServiceNow price target to $150 from $175 and kept its Overweight rating, so its target is still 90% above the stock\u2019s price. ServiceNow has fallen 50% since late October.",
-      "pub_date": "2026-12-18T13:34:34Z",
-      "source": "TIKR",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/wells-fargo-cut-servicenow-target-133434448.html"
     }
   ]
 }

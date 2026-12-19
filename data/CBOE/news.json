@@ -1,7 +1,14 @@
 {
   "ticker": "CBOE",
-  "generated_at": "2026-12-18T23:17:18.785449+00:00",
+  "generated_at": "2026-12-19T03:31:52.805474+00:00",
   "items": [
+    {
+      "title": "SEC scraps decades-old stock trading rule in major market overhaul",
+      "summary": "Investing.com -- The U.S. Securities and Exchange Commission (SEC) finalized a measure on Friday to eliminate a decades-old stock trading rule designed to protect investors from inferior execution prices.",
+      "pub_date": "2026-12-19T00:28:22Z",
+      "source": "Investing.com",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/sec-scraps-decades-old-stock-002822377.html"
+    },
     {
       "title": "Can Nasdaq's Index Business Sustain Its Strong Growth Momentum?",
       "summary": "NDAQ's index revenues surge 39% as ETP assets hit a record $1.16 trillion. Can new products and global expansion keep the momentum going?",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-16T15:09:00Z",
       "source": "Zacks",
       "url": "https://finance.yahoo.com/markets/stocks/articles/cmes-market-data-business-maintain-150900247.html"
-    },
-    {
-      "title": "Will CBOE's Data Vantage Business Sustain Strong Revenue Growth?",
-      "summary": "Cboe Global's Data Vantage hits record revenues as connectivity demand and overseas subscriptions grow. Can new products sustain the momentum?",
-      "pub_date": "2026-12-16T15:04:00Z",
-      "source": "Zacks",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/cboes-data-vantage-business-sustain-150400929.html"
     }
   ]
 }

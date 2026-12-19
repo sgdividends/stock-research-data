@@ -1,7 +1,14 @@
 {
   "ticker": "GS",
-  "generated_at": "2026-12-18T23:17:41.336605+00:00",
+  "generated_at": "2026-12-19T03:32:09.013294+00:00",
   "items": [
+    {
+      "title": "Goldman Sachs warns 2027 oil prices face stubborn $7 gap",
+      "summary": "One hidden shipping cost rattles the crude forecast.",
+      "pub_date": "2026-12-19T00:17:00Z",
+      "source": "TheStreet",
+      "url": "https://finance.yahoo.com/energy/articles/goldman-sachs-warns-2027-oil-001700793.html"
+    },
     {
       "title": "How Is Goldman Sachs Group (GS) Using GPU Backed Loans To Fund AI Growth?",
       "summary": "Goldman Sachs Group (NYSE:GS) is working with Apollo on a new financing structure that uses Nvidia GPUs as collateral for AI borrowers. Nvidia is involved in the risk tranching of these GPU backed loans, sharing exposure across different layers of the capital structure. The arrangement is linked to Anthropic's plan to raise sizable debt funding to support large scale Nvidia chip purchases for AI workloads. The Goldman Sachs and Apollo GPU collateral deal is important, but investors need to...",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-18T14:27:15Z",
       "source": "Bloomberg",
       "url": "https://finance.yahoo.com/video/goldmans-kaplan-fed-policy-us-142715944.html"
-    },
-    {
-      "title": "Howard Lutnick drops blunt verdict on Samsung stock claim",
-      "summary": "Washington and Seoul rushed to shut down the rumor, yet bigger tests await chip investors.",
-      "pub_date": "2026-12-18T13:54:27Z",
-      "source": "GuruFocus.com",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/howard-lutnick-drops-blunt-verdict-135427439.html"
     }
   ]
 }

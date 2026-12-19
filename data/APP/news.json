@@ -1,7 +1,14 @@
 {
   "ticker": "APP",
-  "generated_at": "2026-12-18T23:17:13.325765+00:00",
+  "generated_at": "2026-12-19T03:31:45.037373+00:00",
   "items": [
+    {
+      "title": "Review & Preview: Santa\u2019s Coming!",
+      "summary": "The market was in a festive mood on Friday.",
+      "pub_date": "2026-12-19T00:55:00Z",
+      "source": "Barrons.com",
+      "url": "https://www.barrons.com/articles/stocks-today-santa-rally-beginning-ea8d9076?siteid=yhoof2&yptr=yahoo"
+    },
     {
       "title": "US Equity Markets End Higher in Broad Rally",
       "summary": "US equity indexes ended higher Friday as all 11 S&P 500 sectors advanced. * The University of Mic",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-18T11:36:49Z",
       "source": "Trefis",
       "url": "https://finance.yahoo.com/markets/stocks/articles/market-missed-applovin-stocks-drop-113649091.html"
-    },
-    {
-      "title": "AppLovin could accelerate access to big brands with $1.5 billion Criteo deal",
-      "summary": "AppLovin Corp (NASDAQ:APP)'s proposed $1.5 billion purchase of Criteo S.A. (NASDAQ:CRTO) would bring large consumer brands to its advertising business years sooner than AppLovin would reach them on its own, according to Jefferies. CRTO serves more than 17,000 e-commerce customers, including...",
-      "pub_date": "2026-12-17T20:00:00Z",
-      "source": "Proactive",
-      "url": "https://finance.yahoo.com/media-advertising/articles/applovin-could-accelerate-access-big-200000136.html"
     }
   ]
 }
