@@ -1,7 +1,14 @@
 {
   "ticker": "COIN",
-  "generated_at": "2026-12-20T16:39:47.136023+00:00",
+  "generated_at": "2026-12-20T23:00:18.215227+00:00",
   "items": [
+    {
+      "title": "BitGo Beats Coinbase, Keeper of BlackRock's Bitcoin, by 0.8 Points",
+      "summary": "BitGo leads Coinbase, which holds BlackRock's Bitcoin, by 0.8 points among 21 crypto custodians on the BeInCrypto Live Index.",
+      "pub_date": "2026-12-20T18:26:00Z",
+      "source": "BeInCrypto",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/bitgo-beats-coinbase-keeper-blackrocks-182600707.html"
+    },
     {
       "title": "Armstrong recasts Coinbase as an \u2018agentic finance company\u2019 built for AI agents",
       "summary": "Coinbase is no longer just a crypto company, chief executive Brian Armstrong said on Thursday, setting out a new strategy: to be the trusted financial account for an economy in which AI agents act for people and institutions. \u201cToday, I\u2019m announcing our next update to the system. Coinbase is an ...",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-19T14:20:55Z",
       "source": "TIKR",
       "url": "https://finance.yahoo.com/markets/crypto/articles/bold-claim-bitcoin-hits-200k-142055936.html"
-    },
-    {
-      "title": "Coinbase Global (COIN) Unveils Tokenized Stocks, Equity Perpetual Futures And AI Agents",
-      "summary": "Coinbase Global (NasdaqGS:COIN) launched tokenized stock products tied to BlackRock exchange traded funds for crypto investors. The platform introduced stock perpetual futures on US equities, opening access for both domestic and international traders. Coinbase disclosed that AI agents now handle key security, trading, and operational workflows across the business. The tokenized BlackRock ETFs and new stock perpetual futures arrive as Coinbase pursues broader opportunities our research has...",
-      "pub_date": "2026-12-19T14:08:46Z",
-      "source": "Simply Wall St.",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-global-coin-unveils-tokenized-140846573.html"
     }
   ]
 }

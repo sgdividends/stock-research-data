@@ -1,7 +1,21 @@
 {
   "ticker": "AMD",
-  "generated_at": "2026-12-20T16:39:38.201704+00:00",
+  "generated_at": "2026-12-20T23:00:05.659422+00:00",
   "items": [
+    {
+      "title": "Chip Stocks Are the Cheapest vs. the Market in 30 Years",
+      "summary": "A Nomura strategist says the selloff has gone too far and sees a buying opportunity, while Bank of America warns of more pain. The fund data tells a messier story, and one catch could matter more than the bounce.",
+      "pub_date": "2026-12-20T17:13:13Z",
+      "source": "24/7 Wall St.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/chip-stocks-cheapest-vs-market-171313116.html"
+    },
+    {
+      "title": "HBM in Data Centers Is \u201cSo Constrained\u201d AI Designers Are Working Around It. Micron\u2019s Scarcity Cuts Both Ways",
+      "summary": "Key TakeawaysMicron says its HBM is sold out for calendar 2027, with pricing and volumes already finalized. Link Ventures\u2019 Dave Blundin says HBM is so scarce that AI labs now loop a model\u2019s layers to squeeze more out of each Nvidia rack.",
+      "pub_date": "2026-12-20T16:51:04Z",
+      "source": "TIKR",
+      "url": "https://finance.yahoo.com/technology/ai/articles/hbm-data-centers-constrained-ai-165104842.html"
+    },
     {
       "title": "Prediction: A $10,000 Investment in AMD Made Now Will Be Worth This Much by the End of 2027",
       "summary": "AMD's stock is still expensive despite the AI sell-off.",
@@ -43,20 +57,6 @@
       "pub_date": "2026-12-19T11:29:33Z",
       "source": "Investing.com",
       "url": "https://finance.yahoo.com/technology/ai/articles/taiwan-investigate-u-blacklisted-firms-112933298.html"
-    },
-    {
-      "title": "Opinion: \u201cThe Entire Market Right Now Is the AI Trade.\u201d Index Fund Holders Own Nvidia\u2019s Risk Either Way",
-      "summary": "Key TakeawaysPublic COO Stephen Sikes said \u201cthe entire market right now is the AI trade,\u201d and information technology made up 35. 65% of the SPDR S&P 500 ETF as of Dec.",
-      "pub_date": "2026-12-19T11:06:59Z",
-      "source": "TIKR",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/opinion-entire-market-now-ai-110659234.html"
-    },
-    {
-      "title": "OpenAI\u2019s IPO Plans Are Good News for AMD. Here\u2019s the Number That Matters",
-      "summary": "Key TakeawaysAdvanced Micro Devices (AMD) could benefit from OpenAI\u2019s potential spring 2027 IPO, which could help fund its agreement to deploy up to 6 gigawatts of AMD GPUs. Microsoft (MSFT), Oracle (ORCL), and CoreWeave (CRWV) could also benefit from OpenAI\u2019s improved access to capital.",
-      "pub_date": "2026-12-19T09:59:35Z",
-      "source": "TIKR",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/openai-ipo-plans-good-news-095935663.html"
     }
   ]
 }
