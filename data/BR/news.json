@@ -1,7 +1,14 @@
 {
   "ticker": "BR",
-  "generated_at": "2026-12-20T03:14:10.801462+00:00",
+  "generated_at": "2026-12-20T09:52:09.370343+00:00",
   "items": [
+    {
+      "title": "Broadridge Financial Solutions (BR) Expands Onchain Proxy Voting And 24 7 Settlement",
+      "summary": "Broadridge Financial Solutions (NYSE:BR) announced new collaborations with Superstate, Inc. and London Stock Exchange Group to support on-chain proxy voting and settlement. The tie-up with Superstate, Inc. aims to give public companies issuing tokenized shares direct access to Broadridge's proxy voting tools onchain. The London Stock Exchange Group partnership is designed to offer 24/7 digital settlement and explore infrastructure for digital government bonds. These new digital and on-chain...",
+      "pub_date": "2026-12-20T04:12:11Z",
+      "source": "Simply Wall St.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/broadridge-financial-solutions-br-expands-041211398.html"
+    },
     {
       "title": "Better Dividend Stock for Retirees: Broadridge Financial Solutions vs. Avnet",
       "summary": "Key TakeawaysBroadridge Financial Solutions yields 2. 3% and Avnet 1.",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-11T15:11:00Z",
       "source": "Zacks",
       "url": "https://finance.yahoo.com/markets/stocks/articles/hold-fold-broadridge-36-6-151100595.html"
-    },
-    {
-      "title": "Broadridge and LSEG partner to advance onchain repo settlement",
-      "summary": "Broadridge and LSEG have partnered to integrate DiSH into the DLR repo platform and connect DLX to LSEG's Digital Securities Depository.",
-      "pub_date": "2026-12-11T09:57:50Z",
-      "source": "The Paypers",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/broadridge-lseg-partner-advance-onchain-095750287.html"
     }
   ]
 }
