@@ -1,7 +1,14 @@
 {
   "ticker": "CRM",
-  "generated_at": "2026-12-20T09:52:21.979702+00:00",
+  "generated_at": "2026-12-20T16:39:47.977750+00:00",
   "items": [
+    {
+      "title": "Opinion: AI Will Be \u201c30, 40% of IT Budgets,\u201d per Dan Ives. Microsoft Collects; Salesforce Has to Fight",
+      "summary": "Key TakeawaysDan Ives said AI will make up 30% to 40% of IT budgets, a shift that favors AI platforms like Microsoft and Snowflake. Microsoft\u2019s revenue rose 19% in its quarter to September, with Azure up 48%, and analysts expect about 20% growth a year through fiscal 2028.",
+      "pub_date": "2026-12-20T08:09:25Z",
+      "source": "TIKR",
+      "url": "https://finance.yahoo.com/technology/ai/articles/opinion-ai-30-40-budgets-080925996.html"
+    },
     {
       "title": "1 Analyst Sees a Tough 2027 Ahead for Salesforce, Downgrades CRM Stock to Sell",
       "summary": "KeyBanc's downgrade highlights growing concerns that AI could disrupt Salesforce's traditional software business and slow its growth in 2027.",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-18T20:06:33Z",
       "source": "TIKR",
       "url": "https://finance.yahoo.com/technology/articles/opinion-software-going-designed-agents-200633808.html"
-    },
-    {
-      "title": "We Asked AI to Run the \u2018Buffett Rule.\u2019 10 Stocks That Made the Cut.",
-      "summary": "Warren Buffett\u2019s stock-picking exercise favors companies with reasonable valuations and durable earnings growth. Here\u2019s what happened when we put AI to the test.",
-      "pub_date": "2026-12-18T16:46:00Z",
-      "source": "Barrons.com",
-      "url": "https://www.barrons.com/articles/warren-buffett-investing-rule-stock-picks-94d44d04?siteid=yhoof2&yptr=yahoo"
     }
   ]
 }

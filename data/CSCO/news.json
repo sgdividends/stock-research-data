@@ -1,7 +1,21 @@
 {
   "ticker": "CSCO",
-  "generated_at": "2026-12-20T09:52:22.359773+00:00",
+  "generated_at": "2026-12-20T16:39:48.090298+00:00",
   "items": [
+    {
+      "title": "A 160-year-old paradox behind the AI boom may be breaking: Chart of the Day",
+      "summary": "The AI build-out rivals the railroads in the 1800s, but cheaper AI no longer brings the flood of new demand it used to.",
+      "pub_date": "2026-12-20T14:00:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/article/a-160-year-old-paradox-behind-the-ai-boom-may-be-breaking-chart-of-the-day-140000184.html"
+    },
+    {
+      "title": "Cisco Went \u201cFrom Zero to $9.3 Billion\u201d in AI Orders in Two Years. GPUs Are \u201cUseless\u201d Without the Network",
+      "summary": "Key TakeawaysCisco took $9. 3 billion of AI infrastructure orders from hyperscalers in fiscal 2026, and it now expects about $9 billion of AI infrastructure revenue in fiscal 2027.",
+      "pub_date": "2026-12-20T03:50:25Z",
+      "source": "TIKR",
+      "url": "https://finance.yahoo.com/technology/ai/articles/cisco-went-zero-9-3-035025873.html"
+    },
     {
       "title": "Cisco Systems (CSCO) Warns Of Active Exploitation Of A CVSS 10 Firewall Flaw",
       "summary": "Cisco Systems (NasdaqGS: CSCO) disclosed a maximum severity CVSS 10.0 flaw in Secure Firewall ASA and FTD software now under active attack. The vulnerability enables remote code execution without authentication on devices running IKEv2 remote access VPN client or SSL VPN features. Cisco reported no workaround for affected appliances and instructed customers to apply immediate software upgrades to limit exposure. This active exploitation of Cisco Secure Firewall software runs alongside...",
@@ -43,20 +57,6 @@
       "pub_date": "2026-12-18T15:20:31Z",
       "source": "Investor's Business Daily",
       "url": "https://www.investors.com/how-to-invest/investors-corner/stock-market-bottom-networking-stocks-cisco-systems-arista-networks/?src=A00220&yptr=yahoo"
-    },
-    {
-      "title": "Lattice Semiconductor Is Up 68% in a Month. Is the Post-Quantum Encryption Push Really That Good?",
-      "summary": "Key TakeawaysLattice Semiconductor stock is up 68% in the past month, most of it after the NSA urged a faster move to post-quantum encryption on Dec. 2.",
-      "pub_date": "2026-12-18T15:10:26Z",
-      "source": "TIKR",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/lattice-semiconductor-68-month-post-151026985.html"
-    },
-    {
-      "title": "Is Arista Stock Paying You Enough For The Swings?",
-      "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
-      "pub_date": "2026-12-18T15:03:14Z",
-      "source": "Trefis",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/arista-stock-paying-enough-swings-150314302.html"
     }
   ]
 }
