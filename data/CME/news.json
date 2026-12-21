@@ -1,7 +1,21 @@
 {
   "ticker": "CME",
-  "generated_at": "2026-12-21T11:27:03.875265+00:00",
+  "generated_at": "2026-12-21T20:41:45.315601+00:00",
   "items": [
+    {
+      "title": "PCE Inflation Report: Prices May Have Stopped Rising in November. The Fed Might Hike Anyway",
+      "summary": "Cheaper gasoline could make November's inflation report look almost painless, yet the Fed has already voted unanimously to tighten once and markets see another move coming. One number inside the report could decide whether stock investors keep their nerve.",
+      "pub_date": "2026-12-21T17:43:11Z",
+      "source": "24/7 Wall St.",
+      "url": "https://finance.yahoo.com/economy/policy/articles/pce-inflation-report-prices-may-174311320.html"
+    },
+    {
+      "title": "BC-Lumber Futures",
+      "summary": "NEW YORK (AP) \u2014 Prices as of 2:30:00 PM Monday, December 21.Contract Open High Low Last Change Today's Volume Friday's Volume  Jan 27 523.",
+      "pub_date": "2026-12-21T15:30:13Z",
+      "source": "Associated Press",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/bc-lumber-futures-153013766.html"
+    },
     {
       "title": "Bitcoin Faces Two Major Options Expiries Over Christmas. Could Volatility Return?",
       "summary": "Inflation data lands hours before roughly $10 billion in Bitcoin options expire, and a 16-hour gap leaves some hedges exposed on a thinly traded holiday. Traders sound calm, but one number could prove them wrong.",
@@ -43,20 +57,6 @@
       "pub_date": "2026-12-18T15:30:14Z",
       "source": "Associated Press",
       "url": "https://finance.yahoo.com/markets/commodities/articles/bc-lumber-futures-153014258.html"
-    },
-    {
-      "title": "Bitcoin Open Interest Hits Record High Near 800,000 BTC as Derivatives Market Expands",
-      "summary": "Bitcoin open interest reached a record high near 800,000 BTC across 35 derivatives exchanges. Binance leads the market with a 20.69% share, followed by CME\u2026",
-      "pub_date": "2026-12-18T15:17:16Z",
-      "source": "CCN",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-open-interest-hits-record-151716392.html"
-    },
-    {
-      "title": "Gold's Recovery Fades as Rate-Hike Odds Hit 85%",
-      "summary": "A familiar safe haven faces an unfamiliar market dynamic.",
-      "pub_date": "2026-12-18T13:32:11Z",
-      "source": "GuruFocus.com",
-      "url": "https://finance.yahoo.com/markets/commodities/articles/golds-recovery-fades-rate-hike-133211162.html"
     }
   ]
 }

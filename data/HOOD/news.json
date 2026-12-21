@@ -1,7 +1,21 @@
 {
   "ticker": "HOOD",
-  "generated_at": "2026-12-21T11:27:25.449159+00:00",
+  "generated_at": "2026-12-21T20:42:11.773186+00:00",
   "items": [
+    {
+      "title": "Robinhood's AI Trading Expansion: Growth Driver or Regulatory Risk?",
+      "summary": "HOOD's AI trading expansion could boost customer engagement and transaction revenues, but regulatory and execution risks may complicate growth.",
+      "pub_date": "2026-12-21T16:23:00Z",
+      "source": "Zacks",
+      "url": "https://finance.yahoo.com/technology/ai/articles/robinhoods-ai-trading-expansion-growth-162300816.html"
+    },
+    {
+      "title": "Coinbase Trades Near 52-Week Low: Should You Buy the Stock?",
+      "summary": "COIN trades near its 52-week low as crypto weakness weighs on earnings. Can its expanding \"everything exchange\" strategy offset valuation concerns?",
+      "pub_date": "2026-12-21T16:12:00Z",
+      "source": "Zacks",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-trades-near-52-week-161200743.html"
+    },
     {
       "title": "Kalshi Faces a Supreme Court Test. Robinhood\u2019s $173 Million Event-Contract Line Has a Big Problem",
       "summary": "Key TakeawaysThe Supreme Court is expected to consider on Jan. 8 whether to hear New Jersey\u2019s appeal against Kalshi over sports contracts, and a ruling would likely apply nationwide.",
@@ -43,20 +57,6 @@
       "pub_date": "2026-12-18T23:51:36Z",
       "source": "Stocktwits",
       "url": "https://finance.yahoo.com/markets/crypto/articles/us-fintech-weekly-fiserv-expands-235136970.html"
-    },
-    {
-      "title": "Robinhood Markets vs. Interactive Brokers Group: Which Stock Is a Better Buy for 2027?",
-      "summary": "Robinhood is buying its way into crypto while Interactive Brokers has a global footprint across 200 countries. Which one is a better pick for your portfolio?",
-      "pub_date": "2026-12-18T20:05:02Z",
-      "source": "Motley Fool",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/robinhood-markets-vs-interactive-brokers-200502837.html"
-    },
-    {
-      "title": "The privacy toggle for onchain finance",
-      "summary": "Robinhood\u2019s Johann Kerbrat on what onchain privacy could look like for regulated institutions: a toggle that lets you choose which transactions are private, with compliance and regulator access still in place.\n\nFrom Privacy in Motion, presented by Provable and ShieldFi.",
-      "pub_date": "2026-12-18T18:43:06Z",
-      "source": "CoinDesk",
-      "url": "https://finance.yahoo.com/video/privacy-toggle-onchain-finance-184306783.html"
     }
   ]
 }
