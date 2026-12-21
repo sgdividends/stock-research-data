@@ -1,27 +1,13 @@
 {
   "ticker": "FTNT",
-  "generated_at": "2026-12-20T23:00:28.145592+00:00",
+  "generated_at": "2026-12-21T03:36:57.936285+00:00",
   "items": [
-    {
-      "title": "Dow Jones Futures Due After Big Market Rally; CrowdStrike, Tesla, SpaceX Among 17 Buys",
-      "summary": "The market has had a powerful three-day advance. CrowdStrike, Tesla and SpaceX lead 17 stocks in buy zones.",
-      "pub_date": "2026-12-20T22:46:43Z",
-      "source": "Investor's Business Daily",
-      "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-crowdstrike-tesla-spacex-stock-17-buys/?src=A00220&yptr=yahoo"
-    },
     {
       "title": "Cisco Stock Is Up 70% in 2026 and Just Passed Its Average Price Target",
       "summary": "Cisco just hit a record close and blew past Wall Street's consensus target, but the rally came with no announcement behind it. One upcoming report will decide whether this peak finally differs from the dot-com one.",
       "pub_date": "2026-12-20T17:43:31Z",
       "source": "24/7 Wall St.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/cisco-stock-70-2026-just-174331439.html"
-    },
-    {
-      "title": "Palantir, Fortinet Lead Five Stocks Triggering Buy Points With These Bullish Traits",
-      "summary": "Palantir and Fortinet lead five growth stocks that triggered buy points this past week, with strong relative strength.",
-      "pub_date": "2026-12-19T13:00:09Z",
-      "source": "Investor's Business Daily",
-      "url": "https://www.investors.com/news/palantir-stock-fortinet-everpure-hinge-buy-points/?src=A00220&yptr=yahoo"
     },
     {
       "title": "Fortinet (FTNT) Stock Could Be Fully Priced After Firewall Breach News",
@@ -45,18 +31,32 @@
       "url": "https://finance.yahoo.com/markets/options/articles/barchart-options-data-says-could-195904539.html"
     },
     {
-      "title": "Microsoft, Palo Alto, and More Stocks That Can Survive the Next Wave of AI Selling",
-      "summary": "Some artificial-intelligence stocks are under pressure. A handful of tech stocks are thriving.",
-      "pub_date": "2026-12-18T18:46:00Z",
-      "source": "Barrons.com",
-      "url": "https://www.barrons.com/articles/microsoft-stock-palo-alto-crowdstrike-ai-selling-7b9b92f7?siteid=yhoof2&yptr=yahoo"
-    },
-    {
       "title": "Palo Alto Networks Stocks Jump 7.41% to a Record as Wells Fargo Lifts Target",
       "summary": "Wells Fargo named cybersecurity a top software bet for 2027 and raised its Palo Alto target to $540, leading a sector-wide rally.",
       "pub_date": "2026-12-18T17:58:03Z",
       "source": "GuruFocus.com",
       "url": "https://finance.yahoo.com/markets/stocks/articles/palo-alto-networks-stocks-jump-175803766.html"
+    },
+    {
+      "title": "Fortinet Stocks Jump 8.76% as Cybersecurity Rally Broadens",
+      "summary": "Fortinet led the security group higher after Wells Fargo raised targets across the sector in its 2027 software outlook.",
+      "pub_date": "2026-12-18T17:57:06Z",
+      "source": "GuruFocus.com",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/fortinet-stocks-jump-8-76-175706648.html"
+    },
+    {
+      "title": "Palo Alto Soars 5%, Zscaler Up 7% as Wells Fargo Tips Cybersecurity as a 2027 Winner",
+      "summary": "Key TakeawaysPalo Alto Networks rose 5% after Wells Fargo named cybersecurity a 2027 winner. IT executives named Palo Alto and CrowdStrike top share gainers, and Zscaler, Cloudflare and Fortinet rose too.",
+      "pub_date": "2026-12-18T17:19:45Z",
+      "source": "TIKR",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/palo-alto-soars-5-zscaler-171945031.html"
+    },
+    {
+      "title": "AI Spending to Accelerate Cybersecurity Market Growth in 2027, BofA Securities Says",
+      "summary": "Palo Alto Networks (PANW), CrowdStrike (CRWD), Fortinet (FTNT) and Cloudflare (NET) are positioned t",
+      "pub_date": "2026-12-18T17:09:18Z",
+      "source": "MT Newswires",
+      "url": "https://finance.yahoo.com/technology/ai/articles/ai-spending-accelerate-cybersecurity-market-170918022.html"
     }
   ]
 }
