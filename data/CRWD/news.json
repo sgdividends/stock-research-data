@@ -1,7 +1,14 @@
 {
   "ticker": "CRWD",
-  "generated_at": "2026-12-21T03:36:45.824717+00:00",
+  "generated_at": "2026-12-21T11:27:07.130861+00:00",
   "items": [
+    {
+      "title": "Stock Market News for Dec 21, 2026",
+      "summary": "U.S. stock markets closed sharply higher on Friday following strong performance by cybersecurity stocks.",
+      "pub_date": "2026-12-21T08:32:00Z",
+      "source": "Zacks",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-21-083200828.html"
+    },
     {
       "title": "CrowdStrike leads a stock rally few saw coming",
       "summary": "Two big banks made bullish calls on CrowdStrike.",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-19T09:50:16Z",
       "source": "TIKR",
       "url": "https://finance.yahoo.com/markets/stocks/articles/wells-fargo-raises-zscaler-target-095016191.html"
-    },
-    {
-      "title": "Morgan Stanley just picked a side in software's budget war",
-      "summary": "Security bills are eating into money companies would otherwise spend on apps. One cyber name wins, and two big software stocks feel it.",
-      "pub_date": "2026-12-19T01:37:00Z",
-      "source": "TheStreet",
-      "url": "https://finance.yahoo.com/technology/articles/morgan-stanley-just-picked-side-013700487.html"
     }
   ]
 }

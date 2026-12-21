@@ -1,7 +1,14 @@
 {
   "ticker": "FTNT",
-  "generated_at": "2026-12-21T03:36:57.936285+00:00",
+  "generated_at": "2026-12-21T11:27:20.257052+00:00",
   "items": [
+    {
+      "title": "Stock Market News for Dec 21, 2026",
+      "summary": "U.S. stock markets closed sharply higher on Friday following strong performance by cybersecurity stocks.",
+      "pub_date": "2026-12-21T08:32:00Z",
+      "source": "Zacks",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-21-083200828.html"
+    },
     {
       "title": "Cisco Stock Is Up 70% in 2026 and Just Passed Its Average Price Target",
       "summary": "Cisco just hit a record close and blew past Wall Street's consensus target, but the rally came with no announcement behind it. One upcoming report will decide whether this peak finally differs from the dot-com one.",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-18T17:19:45Z",
       "source": "TIKR",
       "url": "https://finance.yahoo.com/markets/stocks/articles/palo-alto-soars-5-zscaler-171945031.html"
-    },
-    {
-      "title": "AI Spending to Accelerate Cybersecurity Market Growth in 2027, BofA Securities Says",
-      "summary": "Palo Alto Networks (PANW), CrowdStrike (CRWD), Fortinet (FTNT) and Cloudflare (NET) are positioned t",
-      "pub_date": "2026-12-18T17:09:18Z",
-      "source": "MT Newswires",
-      "url": "https://finance.yahoo.com/technology/ai/articles/ai-spending-accelerate-cybersecurity-market-170918022.html"
     }
   ]
 }

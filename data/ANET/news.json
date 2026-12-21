@@ -1,7 +1,14 @@
 {
   "ticker": "ANET",
-  "generated_at": "2026-12-21T03:36:34.530791+00:00",
+  "generated_at": "2026-12-21T11:26:54.966534+00:00",
   "items": [
+    {
+      "title": "The Zacks Analyst Blog Highlights Vertiv, Arista Networks and KLA",
+      "summary": "VRT, ANET and KLAC offer exposure to booming AI infrastructure spending, with strong earnings growth prospects heading into 2027.",
+      "pub_date": "2026-12-21T09:29:00Z",
+      "source": "Zacks",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-vertiv-092900459.html"
+    },
     {
       "title": "Cisco Went \u201cFrom Zero to $9.3 Billion\u201d in AI Orders in Two Years. GPUs Are \u201cUseless\u201d Without the Network",
       "summary": "Key TakeawaysCisco took $9. 3 billion of AI infrastructure orders from hyperscalers in fiscal 2026, and it now expects about $9 billion of AI infrastructure revenue in fiscal 2027.",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-18T21:36:46Z",
       "source": "TIKR",
       "url": "https://finance.yahoo.com/technology/ai/articles/jim-cramer-ai-suppliers-chips-213646645.html"
-    },
-    {
-      "title": "AppLovin Soars 9%, Trade Desk Up 6% as Zacks Sees AI Stocks Showing \u201cEncouraging Signs of Life\u201d",
-      "summary": "Key TakeawaysAppLovin jumped 9% today with no company news, as The Trade Desk, Unity Software and Arista Networks rose with a rebound in AI and ad-tech stocks. AppLovin has the best numbers behind its bounce, with third-quarter revenue up 55% and net income up 72%.",
-      "pub_date": "2026-12-18T20:53:17Z",
-      "source": "TIKR",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/applovin-soars-9-trade-desk-205317127.html"
     }
   ]
 }

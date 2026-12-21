@@ -1,7 +1,14 @@
 {
   "ticker": "PANW",
-  "generated_at": "2026-12-21T03:37:17.566394+00:00",
+  "generated_at": "2026-12-21T11:27:45.051943+00:00",
   "items": [
+    {
+      "title": "Stock Market News for Dec 21, 2026",
+      "summary": "U.S. stock markets closed sharply higher on Friday following strong performance by cybersecurity stocks.",
+      "pub_date": "2026-12-21T08:32:00Z",
+      "source": "Zacks",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-21-083200828.html"
+    },
     {
       "title": "A Congressman\u2019s Family Bought Akamai Stock Weeks Before the Cyber Rally",
       "summary": "A congressman's family partnership quietly bought Akamai weeks before cybersecurity stocks surged, but the disclosure form is the least interesting part. The real story is a $145 Wall Street target, a business reinventing itself, and a debt load that could derail it.",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-19T01:02:35Z",
       "source": "Stocktwits",
       "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-indices-end-week-010235220.html"
-    },
-    {
-      "title": "Palo Alto Networks Stocks Jump 7.41% to a Record as Wells Fargo Lifts Target",
-      "summary": "Wells Fargo named cybersecurity a top software bet for 2027 and raised its Palo Alto target to $540, leading a sector-wide rally.",
-      "pub_date": "2026-12-18T17:58:03Z",
-      "source": "GuruFocus.com",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/palo-alto-networks-stocks-jump-175803766.html"
     }
   ]
 }
