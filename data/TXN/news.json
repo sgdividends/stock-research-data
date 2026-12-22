@@ -1,7 +1,14 @@
 {
   "ticker": "TXN",
-  "generated_at": "2026-12-21T20:42:57.998738+00:00",
+  "generated_at": "2026-12-22T05:10:50.483184+00:00",
   "items": [
+    {
+      "title": "Best Stocks to Buy Now",
+      "summary": "When compiling our list of the best stocks to buy now, we look for high-quality companies that are poised to benefit over the next 12 months.",
+      "pub_date": "2026-12-21T19:43:53Z",
+      "source": "Kiplinger",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/best-stocks-buy-now-181322412.html"
+    },
     {
       "title": "JPMorgan Names Top 7 Semiconductor Stocks for 2027",
       "summary": "Broadcom Leads JPMorgan's 2027 Chip Picks as Custom AI Processors Gain Ground",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-18T16:31:01Z",
       "source": "Trefis",
       "url": "https://finance.yahoo.com/markets/stocks/articles/just-happened-applied-materials-stock-163101340.html"
-    },
-    {
-      "title": "Micron Q1 Earnings Beat Estimates on Higher Prices and AI Demand",
-      "summary": "MU's record Q1 results reflect sharp memory price increases and AI demand, while customer commitments and sold-out HBM extend visibility.",
-      "pub_date": "2026-12-18T12:58:00Z",
-      "source": "Zacks",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/micron-q1-earnings-beat-estimates-125800861.html"
     }
   ]
 }

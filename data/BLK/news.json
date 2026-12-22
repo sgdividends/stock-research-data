@@ -1,7 +1,35 @@
 {
   "ticker": "BLK",
-  "generated_at": "2026-12-21T20:41:39.476521+00:00",
+  "generated_at": "2026-12-22T05:09:33.636695+00:00",
   "items": [
+    {
+      "title": "Buffett Named Vanguard for His 90/10 Plan. 2 iShares ETFs Do It for $180 a Year on $500,000",
+      "summary": "Buffett's famous one-sentence portfolio came with a brand name attached, but the two funds that copy it here carry a quirk he never mentioned. One sleeve is shorter than he described, and the other rides almost entirely on stocks.",
+      "pub_date": "2026-12-22T02:03:57Z",
+      "source": "24/7 Wall St.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/buffett-named-vanguard-90-10-020357171.html"
+    },
+    {
+      "title": "BlackRock and a hard place: Asia's $100bn deal flop",
+      "summary": "IntelliNews summary: Blue Owl shelved a $20bn-25bn sale of Stack's Asia-Pacific data centres on December 10 after failing to agree a price with a group including BlackRock and IFM. BlackRock's APCO II closed no new deal in an extension that ended in November, having raised less than half its $1bn target.",
+      "pub_date": "2026-12-22T01:21:26Z",
+      "source": "IntelliNews",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/blackrock-hard-place-asias-100bn-012126639.html"
+    },
+    {
+      "title": "Crypto token sinks 25% as court rules in billion-dollar inheritance battle",
+      "summary": "A court ruling in the battle over Ondo founder Nathan Allman\u2019s estate sends ONDO down 25%.",
+      "pub_date": "2026-12-21T23:00:00Z",
+      "source": "TheStreet",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/crypto-token-sinks-25-court-230000023.html"
+    },
+    {
+      "title": "The Best Vanguard ETFs to Buy for the Long Term",
+      "summary": "From a lineup featuring nearly 120 options, here's how to identify the best Vanguard ETFs to buy.",
+      "pub_date": "2026-12-21T20:11:46Z",
+      "source": "Kiplinger",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/best-vanguard-etfs-buy-213200159.html"
+    },
     {
       "title": "How tokenization reshapes the capital markets; AI agents start trading for retail",
       "summary": "On this episode of CoinDesk's Public Keys from the New York Stock Exchange, Jill Malandrino is joined by Sharplink CEO Joseph Chalom, who helped launch BlackRock's first tokenized fund, BUIDL, to discuss why Ether's 2026 selloff looks like consolidation, how tokenization could bring 24/7 trading to funds, stocks, bonds and private assets, and why he expects Ethereum to be post-quantum ready by the first quarter of 2027.\n\nCryptex Finance Co-Founder Joe Sticco breaks down the firm's Cryptex Digital Market Cap Index and a regulatory outlook shaped by the stalled CLARITY Act and a more active SEC and CFTC.\n\nPlus, Coinbase Developer Platform Head of Engineering Yuga Cohler explains how Coinbase for Agents lets retail investors research and trade through AI agents, why stablecoins are the preferred rail for agent payments, and how 92% of bitcoin on Coinbase is now quantum-resistant.",
@@ -29,34 +57,6 @@
       "pub_date": "2026-12-21T10:00:34Z",
       "source": "CCN",
       "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-braces-another-crash-short-100034066.html"
-    },
-    {
-      "title": "BlackRock Canada Announces Estimated December Cash Distributions for iShares ETFs (NYSE:BLK)",
-      "summary": "TORONTO, Ontario \u2014 December 21, 2026 \u2014 Leads & Copy \u2014 BlackRock Asset Management Canada Limited (\u201cBlackRock Canada\u201d), an indirect, wholly-owned subsidiary of BlackRock, Inc. (NYSE: BLK), today announced the estimated December cash distributions for the iShares ETFs listed on the TSX or Cboe...",
-      "pub_date": "2026-12-21T10:00:06Z",
-      "source": "CanadianMarkets.news",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/blackrock-canada-announces-estimated-december-100006385.html"
-    },
-    {
-      "title": "60% of Gen X Say They're on Track to Retire. BlackRock Says Their 401(k)s Could Fall $17,000 a Year Short",
-      "summary": "Quick Read BlackRock projects that Gen X workers\u2019 workplace retirement savings could generate about $17,450 in annual income, far below the $34,704 they expect \u2014 a potential shortfall of $17,254 a year. Even though 60% of Gen X respondents feel...",
-      "pub_date": "2026-12-20T21:00:07Z",
-      "source": "Benzinga",
-      "url": "https://finance.yahoo.com/markets/articles/60-gen-x-theyre-track-210007471.html"
-    },
-    {
-      "title": "BitGo Beats Coinbase, Keeper of BlackRock's Bitcoin, by 0.8 Points",
-      "summary": "BitGo leads Coinbase, which holds BlackRock's Bitcoin, by 0.8 points among 21 crypto custodians on the BeInCrypto Live Index.",
-      "pub_date": "2026-12-20T18:26:00Z",
-      "source": "BeInCrypto",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/bitgo-beats-coinbase-keeper-blackrocks-182600707.html"
-    },
-    {
-      "title": "BlackRock (BLK) Has A New AI Lending Risk Investors May Not Ignore",
-      "summary": "BlackRock (NYSE:BLK) faces fresh scrutiny as AI infrastructure lender exposure comes into focus following concerns around CoreWeave's financial health. CoreWeave, a major Nvidia customer and AI data center operator, is reported to be at risk of a potential loan default. Analysts are highlighting circular financing links between CoreWeave and large tech partners such as Nvidia as a possible source of systemic stress. The emerging CoreWeave default risk sits against wider AI infrastructure...",
-      "pub_date": "2026-12-19T19:06:36Z",
-      "source": "Simply Wall St.",
-      "url": "https://finance.yahoo.com/technology/ai/articles/blackrock-blk-ai-lending-risk-190636445.html"
     }
   ]
 }

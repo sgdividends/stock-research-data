@@ -1,7 +1,14 @@
 {
   "ticker": "CME",
-  "generated_at": "2026-12-21T20:41:45.315601+00:00",
+  "generated_at": "2026-12-22T05:09:40.513934+00:00",
   "items": [
+    {
+      "title": "Intercontinental Exchange Bets $5.9 Billion on the Future of Bond Trading",
+      "summary": "ICE closed its $5.9 billion MarketAxess acquisition, boosting bond-trading infrastructure amid revenue growth, rising leverage, insider selling, and a mostly bullish analyst outlook.",
+      "pub_date": "2026-12-21T20:35:00Z",
+      "source": "MarketBeat",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/intercontinental-exchange-bets-5-9-203500550.html"
+    },
     {
       "title": "PCE Inflation Report: Prices May Have Stopped Rising in November. The Fed Might Hike Anyway",
       "summary": "Cheaper gasoline could make November's inflation report look almost painless, yet the Fed has already voted unanimously to tighten once and markets see another move coming. One number inside the report could decide whether stock investors keep their nerve.",
@@ -11,7 +18,7 @@
     },
     {
       "title": "BC-Lumber Futures",
-      "summary": "NEW YORK (AP) \u2014 Prices as of 2:30:00 PM Monday, December 21.Contract Open High Low Last Change Today's Volume Friday's Volume  Jan 27 523.",
+      "summary": "NEW YORK (AP) \u2014 Prices as of 4:05:00 PM Monday, December 21.Contract Open High Low Last Change Today's Volume Friday's Volume  Jan 27 523.",
       "pub_date": "2026-12-21T15:30:13Z",
       "source": "Associated Press",
       "url": "https://finance.yahoo.com/markets/commodities/articles/bc-lumber-futures-153013766.html"
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-18T16:35:30Z",
       "source": "Investing.com",
       "url": "https://finance.yahoo.com/economy/policy/articles/fed-williams-says-ai-boom-163530008.html"
-    },
-    {
-      "title": "BC-Lumber Futures",
-      "summary": "NEW YORK (AP) \u2014 Prices as of 4:05:00 PM Friday, December 18.Contract Open High Low Last Change Today's Volume Thursday's Volume  Jan 27 534.",
-      "pub_date": "2026-12-18T15:30:14Z",
-      "source": "Associated Press",
-      "url": "https://finance.yahoo.com/markets/commodities/articles/bc-lumber-futures-153014258.html"
     }
   ]
 }

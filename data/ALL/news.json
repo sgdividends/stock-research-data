@@ -1,7 +1,14 @@
 {
   "ticker": "ALL",
-  "generated_at": "2026-12-21T20:41:32.356783+00:00",
+  "generated_at": "2026-12-22T05:09:26.172826+00:00",
   "items": [
+    {
+      "title": "Erie Indemnity says unauthorized party stole insurance policy, claims data",
+      "summary": "Dec 21 (Reuters) - Erie Indemnity said on Monday that an unauthorized third party had accessed and stolen information from its computer network, including potentially sensitive insurance policy and",
+      "pub_date": "2026-12-21T21:49:49Z",
+      "source": "Reuters",
+      "url": "https://finance.yahoo.com/technology/articles/erie-indemnity-says-unauthorized-party-214949270.html"
+    },
     {
       "title": "Retirees Who Own Allstate Have Watched the Dividend Triple in 10 Years. Now It\u2019s Buying Back $5 Billion of Stock",
       "summary": "Allstate's payout has multiplied over the past decade, yet the cash it sends retirees each quarter is still small. A look at what the buyback really does for holders, and the one threat that could stall both.",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-17T21:45:02Z",
       "source": "Zacks",
       "url": "https://finance.yahoo.com/markets/stocks/articles/heres-why-allstate-gained-lagged-214502853.html"
-    },
-    {
-      "title": "Lessons from how Allstate communicated its customer service downtime",
-      "summary": "Customers tend to be understanding of downtime \u2014 provided businesses are transparent about what\u2019s happening, Gartner\u2019s Patrick Quinlan said.",
-      "pub_date": "2026-12-17T19:10:28Z",
-      "source": "CX Dive",
-      "url": "https://finance.yahoo.com/technology/ai/articles/lessons-allstate-communicated-customer-downtime-191028141.html"
     }
   ]
 }

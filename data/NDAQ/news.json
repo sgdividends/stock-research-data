@@ -1,7 +1,14 @@
 {
   "ticker": "NDAQ",
-  "generated_at": "2026-12-21T20:42:30.032852+00:00",
+  "generated_at": "2026-12-22T05:10:27.303599+00:00",
   "items": [
+    {
+      "title": "Intercontinental Exchange Bets $5.9 Billion on the Future of Bond Trading",
+      "summary": "ICE closed its $5.9 billion MarketAxess acquisition, boosting bond-trading infrastructure amid revenue growth, rising leverage, insider selling, and a mostly bullish analyst outlook.",
+      "pub_date": "2026-12-21T20:35:00Z",
+      "source": "MarketBeat",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/intercontinental-exchange-bets-5-9-203500550.html"
+    },
     {
       "title": "Anthropic Slides as AI Lab Joins Nasdaq 100, Tigress Evaluates Growth Against Expected Volatility",
       "summary": "Anthropic's (ANT) shares tumbled on Monday as the artificial intelligence company joined the Nasdaq",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-18T10:50:02Z",
       "source": "Motley Fool",
       "url": "https://finance.yahoo.com/markets/stocks/articles/most-overlooked-risk-nasdaq-100-105002472.html"
-    },
-    {
-      "title": "Anthropic, GM, and Hilton stocks set to join the Nasdaq-100 next week, while CoreWeave will get booted",
-      "summary": "Anthropic is set to join the Nasdaq-100 next week as part of a group that includes General Motors and Hilton, while CoreWeave is among the stocks being removed.",
-      "pub_date": "2026-12-14T17:07:24Z",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/article/anthropic-gm-and-hilton-stocks-set-to-join-the-nasdaq-100-next-week-while-coreweave-will-get-booted-170724636.html"
     }
   ]
 }
