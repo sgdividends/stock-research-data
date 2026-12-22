@@ -1,7 +1,35 @@
 {
   "ticker": "ANET",
-  "generated_at": "2026-12-22T05:09:27.426294+00:00",
+  "generated_at": "2026-12-22T15:29:19.524952+00:00",
   "items": [
+    {
+      "title": "Jim Cramer\u2019s Cheaper Way to Play the Cybersecurity Boom: Cisco and Arista Stock",
+      "summary": "Jim Cramer says two networking giants hide a cybersecurity bet inside every switch they sell. Before you chase them, check how much of the thesis the rally has already priced in, and where the numbers still don't add up.",
+      "pub_date": "2026-12-22T15:23:45Z",
+      "source": "24/7 Wall St.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-cheaper-way-play-152345804.html"
+    },
+    {
+      "title": "What Could Derail Arista Stock?",
+      "summary": "If you own Arista Networks, the past year has treated you well. The stock returned about 85%, against about 10% for the S&P 500, and revenue grew 58.5% from a year earlier in the quarter that ended in September. Yet on the call where Arista raised its outlook, management described a problem sitting underneath everything it ships. What is that problem, and is it showing up yet.",
+      "pub_date": "2026-12-22T15:00:37Z",
+      "source": "Trefis",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/could-derail-arista-stock-150037283.html"
+    },
+    {
+      "title": "Jim Cramer Sees More Upside In CSCO, ANET Stocks After More Than 70% Rally This Year \u2014 Why This Strategist Is Buying Cisco For 2027",
+      "summary": "CNBC\u2019s Jim Cramer believes that Cisco and Arista have a strong cybersecurity opportunity alongside the AI buildout.",
+      "pub_date": "2026-12-22T07:21:27Z",
+      "source": "Stocktwits",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-sees-more-upside-072127346.html"
+    },
+    {
+      "title": "Arista Tops William Blair\u2019s List of Winners in the Race to Protect Data Centers From Quantum Attacks",
+      "summary": "Key TakeawaysWilliam Blair listed Arista Networks first among five potential winners as data centers move to quantum-resistant encryption, alongside Cisco, F5, Rambus and Lattice Semiconductor. The stronger case for Arista is its AI growth, and a quantum upgrade cycle would be a bonus on top.",
+      "pub_date": "2026-12-22T06:24:56Z",
+      "source": "TIKR",
+      "url": "https://finance.yahoo.com/technology/ai/articles/arista-tops-william-blair-list-062456549.html"
+    },
     {
       "title": "Top Stock Reports for NVIDIA, Walmart & Merck",
       "summary": "NVIDIA's AI growth, Walmart's digital expansion and Merck's strong drug portfolio support their prospects despite mounting industry-specific risks.",
@@ -29,34 +57,6 @@
       "pub_date": "2026-12-21T09:29:00Z",
       "source": "Zacks",
       "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-vertiv-092900459.html"
-    },
-    {
-      "title": "Cisco Went \u201cFrom Zero to $9.3 Billion\u201d in AI Orders in Two Years. GPUs Are \u201cUseless\u201d Without the Network",
-      "summary": "Key TakeawaysCisco took $9. 3 billion of AI infrastructure orders from hyperscalers in fiscal 2026, and it now expects about $9 billion of AI infrastructure revenue in fiscal 2027.",
-      "pub_date": "2026-12-20T03:50:25Z",
-      "source": "TIKR",
-      "url": "https://finance.yahoo.com/technology/ai/articles/cisco-went-zero-9-3-035025873.html"
-    },
-    {
-      "title": "Arista Networks Stock and 2 AI Infrastructure Picks for US Data Center Demand",
-      "summary": "Europe is wrestling with AI rules and capital shortages while founders quietly book flights to New York and Nasdaq. Money and talent are following, and that shift is shaping where growth stories may emerge next. If you care about where the AI infrastructure buildout could concentrate over the coming years, you cannot ignore this moment. This article walks through three stocks from our screener that look especially exposed to that news, and why their stories matter now. The three stocks below...",
-      "pub_date": "2026-12-19T20:07:40Z",
-      "source": "Simply Wall St.",
-      "url": "https://finance.yahoo.com/technology/ai/articles/arista-networks-stock-2-ai-200740986.html"
-    },
-    {
-      "title": "Apple Is \u201cDoing Nothing in AI\u201d and Still Led Big Tech This Year. Microsoft\u2019s Capex Has Some Explaining to Do",
-      "summary": "Key TakeawaysApple is big tech\u2019s best-performing stock of 2026, even as it cut capex to $9. 04 billion in its latest fiscal year.",
-      "pub_date": "2026-12-19T15:20:53Z",
-      "source": "TIKR",
-      "url": "https://finance.yahoo.com/technology/articles/apple-doing-nothing-ai-still-152053831.html"
-    },
-    {
-      "title": "Meta\u2019s 2027 Plan Is to Train a Model \u201cin the Same Class as Today\u2019s Leaders.\u201d Meta\u2019s Capex Isn\u2019t Done",
-      "summary": "Key TakeawaysA reported internal memo puts training an AI model \u201cin the same class as today\u2019s leaders\u201d among Meta\u2019s 2027 goals, along with launching Muse for Enterprise in the first half of the year. That goal admits Meta\u2019s models trail rivals such as Alphabet\u2019s Gemini, and catching up points to more capital spending in 2027.",
-      "pub_date": "2026-12-19T13:06:37Z",
-      "source": "TIKR",
-      "url": "https://finance.yahoo.com/technology/ai/articles/meta-2027-plan-train-model-130637183.html"
     }
   ]
 }
