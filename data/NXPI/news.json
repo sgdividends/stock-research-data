@@ -1,7 +1,14 @@
 {
   "ticker": "NXPI",
-  "generated_at": "2026-12-22T15:30:23.735920+00:00",
+  "generated_at": "2026-12-22T21:13:32.120365+00:00",
   "items": [
+    {
+      "title": "Intel Or NVIDIA For The AI Build-Out?",
+      "summary": "Intel and NVIDIA are both owned as bets on the AI build-out, and both companies said on their latest earnings calls that demand for their data center chips still runs ahead of what they can supply. They part ways on how much of each company that bet covers, which in their latest quarters was nearly all of NVIDIA's sales but less than half of Intel's. On most of the measures that matter, that difference favors NVIDIA.",
+      "pub_date": "2026-12-22T17:10:05Z",
+      "source": "Trefis",
+      "url": "https://finance.yahoo.com/technology/ai/articles/intel-nvidia-ai-build-171005787.html"
+    },
     {
       "title": "AMD's Rising Embedded Sales: Can Strong Design Wins Fuel Growth?",
       "summary": "Advanced Micro Devices' Embedded business recovery is lifting revenues and margins, while rising design wins could fuel further growth. Can the momentum continue?",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-17T12:16:09Z",
       "source": "GuruFocus.com",
       "url": "https://finance.yahoo.com/technology/articles/top-bank-names-amd-broadcom-121609989.html"
-    },
-    {
-      "title": "Can QCOM's aiMotive Deal Accelerate Its Autonomous Driving Business?",
-      "summary": "Qualcomm expands its autonomous driving capabilities with the aiMotive acquisition, strengthening Snapdragon Ride and unlocking growth opportunities in robotics.",
-      "pub_date": "2026-12-16T14:58:00Z",
-      "source": "Zacks",
-      "url": "https://finance.yahoo.com/technology/ai/articles/qcoms-aimotive-deal-accelerate-autonomous-145800273.html"
     }
   ]
 }

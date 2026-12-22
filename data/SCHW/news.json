@@ -1,6 +1,6 @@
 {
   "ticker": "SCHW",
-  "generated_at": "2026-12-22T15:30:35.698984+00:00",
+  "generated_at": "2026-12-22T21:13:43.265853+00:00",
   "items": [
     {
       "title": "Can HOOD's AI Trading Push Offset Crypto Weakness & Regulatory Risks?",
@@ -8,6 +8,13 @@
       "pub_date": "2026-12-22T12:43:00Z",
       "source": "Zacks",
       "url": "https://finance.yahoo.com/markets/stocks/articles/hoods-ai-trading-push-offset-124300665.html"
+    },
+    {
+      "title": "It\u2019s Beginning to Look a Lot Like a Bull Market, as Rally Extends to Fourth Straight Day",
+      "summary": "The S&P 500 is up 6.6% since last week\u2019s nadir and even one famously cautious firm says it\u2019s now taking a rosier view into 2027.",
+      "pub_date": "2026-12-22T05:01:00Z",
+      "source": "The Daily Upside",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/beginning-look-lot-bull-market-050100547.html"
     },
     {
       "title": "Charles Schwab Says Thinkorswim Issues Fixed After Platform Faces Second Reported Disruption In A Week \u2014 Retail Traders Are Talking About Switching Brokers",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-19T17:09:55Z",
       "source": "24/7 Wall St.",
       "url": "https://finance.yahoo.com/markets/articles/magic-number-retire-americans-told-170955713.html"
-    },
-    {
-      "title": "What Is Charles Schwab (SCHW) Saying About Its Thinkorswim Desktop Outage?",
-      "summary": "Charles Schwab (NYSE:SCHW) reported an outage of its Thinkorswim desktop trading platform after detecting suspicious activity on December 17, 2026. The brokerage restricted access to the desktop version while it conducted a security review, keeping web and mobile trading available. Schwab told clients that account holdings and cash remained secure and started a phased restoration of Thinkorswim Desktop access. The Thinkorswim Desktop outage and security review shows only part of what is...",
-      "pub_date": "2026-12-19T07:15:06Z",
-      "source": "Simply Wall St.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/charles-schwab-schw-saying-thinkorswim-071506773.html"
     }
   ]
 }

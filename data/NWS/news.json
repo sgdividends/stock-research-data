@@ -1,7 +1,14 @@
 {
   "ticker": "NWS",
-  "generated_at": "2026-12-22T15:30:23.573311+00:00",
+  "generated_at": "2026-12-22T21:13:31.854745+00:00",
   "items": [
+    {
+      "title": "Is News Corporation Stock Underperforming the Nasdaq?",
+      "summary": "News Corporation\u2019s shares have trailed behind the Nasdaq Composite over the past three months, but analysts\u2019 sentiment toward NWSA stock remains upbeat.",
+      "pub_date": "2026-12-22T11:22:11Z",
+      "source": "Barchart",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/news-corporation-stock-underperforming-nasdaq-112211259.html"
+    },
     {
       "title": "Is News Corporation Stock Underperforming the S&P 500?",
       "summary": "News Corporation has lagged the broader S&P 500 Index this year, but analysts remain bullish on the stock.",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-03T09:34:00Z",
       "source": "Zacks",
       "url": "https://finance.yahoo.com/markets/stocks/articles/strong-buy-stocks-december-3rd-093400434.html"
-    },
-    {
-      "title": "Has New York Times Stock Really Become Cheaper?",
-      "summary": "Today's big story: Anthropic Below Its IPO Price: Do Giants Come Back.",
-      "pub_date": "2026-11-25T11:50:43Z",
-      "source": "Trefis",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/york-times-stock-really-become-115043779.html"
     }
   ]
 }

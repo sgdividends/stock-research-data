@@ -1,7 +1,14 @@
 {
   "ticker": "TT",
-  "generated_at": "2026-12-22T15:30:44.725115+00:00",
+  "generated_at": "2026-12-22T21:13:50.780065+00:00",
   "items": [
+    {
+      "title": "Quote of the week: Trane CFO",
+      "summary": "Chris Kuehn, finance chief of the Ireland-based manufacturer, believes companies should deploy AI strategically rather than broadly out of fear of falling behind.",
+      "pub_date": "2026-12-22T18:11:49Z",
+      "source": "CFO Dive",
+      "url": "https://finance.yahoo.com/technology/ai/articles/quote-week-trane-cfo-181149486.html"
+    },
     {
       "title": "Trane Stock Is 21% Off Its High as It Makes a $6.75 Billion Data-Center Cooling Deal",
       "summary": "Trane just bet billions on the hardware that keeps AI servers from melting, yet the market barely flinched. The fine print on margins, spending and timing shows why this purchase may take years to prove itself.",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-21T17:37:12Z",
       "source": "TIKR",
       "url": "https://finance.yahoo.com/markets/stocks/articles/opinion-trane-best-house-really-173712257.html"
-    },
-    {
-      "title": "Trane Technologies Bets $6.75 Billion on Data Center Cooling With Baltimore Aircoil Deal",
-      "summary": "Trane Technologies (NYSE:TT) has agreed to acquire Baltimore Aircoil Company for $6.75 billion, a deal the company says will expand its cooling technology portfolio and strengthen its position in the growing data center market. The purchase price is $6.23 billion net of tax benefits, or 16.3 times",
-      "pub_date": "2026-12-21T17:12:10Z",
-      "source": "MarketBeat",
-      "url": "https://finance.yahoo.com/technology/articles/trane-technologies-bets-6-75-171210143.html"
     }
   ]
 }

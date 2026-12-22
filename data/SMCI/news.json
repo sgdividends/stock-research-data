@@ -1,7 +1,35 @@
 {
   "ticker": "SMCI",
-  "generated_at": "2026-12-22T15:30:36.477686+00:00",
+  "generated_at": "2026-12-22T21:13:44.024988+00:00",
   "items": [
+    {
+      "title": "Super Micro Stock Falls Despite New AI Storage Server",
+      "summary": "Super Micro Stock Drops as China Probe and Margin Fears Overshadow AI Demand",
+      "pub_date": "2026-12-22T20:18:23Z",
+      "source": "GuruFocus.com",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/super-micro-stock-falls-despite-201823093.html"
+    },
+    {
+      "title": "Super Micro Falls 2% on \u201cMost Comprehensive\u201d Chip Export Curbs",
+      "summary": "Key TakeawaysSuper Micro fell 2% today after the House voted 331-0 to send chip export curbs, including location tracking for AI chips, to President Trump. Commerce Secretary Howard Lutnick has said smuggled chips likely went through packagers like Dell or Super Micro, so chip tracking puts them in the spotlight.",
+      "pub_date": "2026-12-22T18:01:11Z",
+      "source": "TIKR",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/super-micro-falls-2-most-180111615.html"
+    },
+    {
+      "title": "AMD Stock Draws Higher Target From Mizuho On AI Server Strength While LRCX, SMCI See Sharp Price Cuts",
+      "summary": "AI server demand remains strong across GPU and agentic CPU servers, with server CPU unit shipments potentially rising more than 30% in 2027, according to TheFly.",
+      "pub_date": "2026-12-22T16:20:30Z",
+      "source": "Stocktwits",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/amd-stock-draws-higher-target-162030691.html"
+    },
+    {
+      "title": "DELL's AI Momentum Accelerates: Can HPE and SMCI Slow Its Growth?",
+      "summary": "Dell Technologies' surging AI server demand, record backlog and expanding enterprise footprint strengthen its competitive position against HPE and SMCI.",
+      "pub_date": "2026-12-22T15:06:00Z",
+      "source": "Zacks",
+      "url": "https://finance.yahoo.com/technology/ai/articles/dells-ai-momentum-accelerates-hpe-150600488.html"
+    },
     {
       "title": "3 AI Hardware Stocks With Lower China Exposure After US Chip Export Curbs",
       "summary": "Washington is tightening the screws on advanced chip exports to China, and the first reaction has been a sharp rethink of where risk really sits in semiconductor and AI hardware stocks. That sort of shock often creates pricing gaps. Some shares absorb too much fear, while others keep pricing in a smooth ride. This article spotlights 3 stocks exposed to the latest export-control headlines and explains why some investors are watching them closely now. The stocks highlighted below are just a...",
@@ -29,34 +57,6 @@
       "pub_date": "2026-12-21T17:20:32Z",
       "source": "TIKR",
       "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-driving-quarter-p-earnings-172032728.html"
-    },
-    {
-      "title": "Super Micro Computer (SMCI) Unveiled A Petascale All Flash Storage Server",
-      "summary": "Super Micro Computer (NasdaqGS:SMCI) unveiled a new Petascale all-flash storage server aimed at data center consolidation and power savings. The system is designed for AI and data intensive workloads, targeting both enterprise customers and hyperscale cloud operators. Management positions the Petascale platform as a way to pack more storage capacity into fewer racks, with lower energy usage per unit of data. Super Micro Computer has more going on than this Petascale all flash storage launch...",
-      "pub_date": "2026-12-21T17:14:38Z",
-      "source": "Simply Wall St.",
-      "url": "https://finance.yahoo.com/technology/articles/super-micro-computer-smci-unveiled-171438317.html"
-    },
-    {
-      "title": "Companies \u201cAren\u2019t Going to Be the First to Know\u201d When Memory Turns, per Mike Santoli. Discount Micron\u2019s Sold-Out Talk?",
-      "summary": "Key TakeawaysMicron reported record fiscal first-quarter revenue of $63. 61 billion on Dec.",
-      "pub_date": "2026-12-21T14:50:33Z",
-      "source": "TIKR",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/companies-aren-t-going-first-145033519.html"
-    },
-    {
-      "title": "5 Low Price-to-Book Value Stocks to Buy as 2026 Nears Close",
-      "summary": "SMCI, VSNT, GTN, ARW and SHG stand out as five low price-to-book stocks with attractive valuations and earnings growth potential.",
-      "pub_date": "2026-12-21T14:37:00Z",
-      "source": "Zacks",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/5-low-price-book-value-143700790.html"
-    },
-    {
-      "title": "China Imported $31.4 Billion More AI Chips Than Taiwan Exported: \u201cProbably All Smuggled Chips.\u201d Nvidia Could Face a Fine",
-      "summary": "Key TakeawaysChina\u2019s customs data show $31. 4 billion more Taiwan-made AI chips coming in over 2025 and 2026 than Taiwan reported shipping to China.",
-      "pub_date": "2026-12-21T12:36:30Z",
-      "source": "TIKR",
-      "url": "https://finance.yahoo.com/technology/ai/articles/china-imported-31-4-billion-123630634.html"
     }
   ]
 }

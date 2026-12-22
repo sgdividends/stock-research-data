@@ -1,7 +1,35 @@
 {
   "ticker": "FTNT",
-  "generated_at": "2026-12-22T15:29:51.009618+00:00",
+  "generated_at": "2026-12-22T21:13:06.581382+00:00",
   "items": [
+    {
+      "title": "What You Really Own In The HACK Cybersecurity ETF",
+      "summary": "The Amplify Cybersecurity ETF (HACK), a fund of companies that protect business computers from hackers, closed at a record on Monday. It rose about 12% in five trading days, while an S&P 500 fund, which holds the 500 largest US companies, gained about 5%. For people who own a lot of HACK, that is good news with a catch. The run has made the fund a bigger part of their savings than many of them chose.",
+      "pub_date": "2026-12-22T20:27:08Z",
+      "source": "Trefis",
+      "url": "https://finance.yahoo.com/markets/options/articles/really-own-hack-cybersecurity-etf-202708543.html"
+    },
+    {
+      "title": "Should Fortinet Stock's New High Stop You From Buying?",
+      "summary": "The old rule says buy low and never buy at the top. By that rule, now looks like a poor time to buy Fortinet, which closed at a 52-week high on Monday, December 21. The more useful thing to know is what happened to people who bought at its earlier highs. Does the rule hold for this stock.",
+      "pub_date": "2026-12-22T20:10:03Z",
+      "source": "Trefis",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/fortinet-stocks-high-stop-buying-201003521.html"
+    },
+    {
+      "title": "Encryption Upgrades Now Run on \u201cAI Timelines,\u201d Not Quantum, Warns a Palo Alto Executive. That Pulls Demand Forward",
+      "summary": "Key TakeawaysPalo Alto Networks\u2019 Lee Klarich says the encryption upgrade deadline now depends on when AI\u2019s findings go public, and the riskiest connections need upgrading within three to six months. Microsoft and Cloudflare have both pulled their post-quantum deadlines forward from 2029, to the end of 2027 and the end of March 2027, respectively.",
+      "pub_date": "2026-12-22T15:21:02Z",
+      "source": "TIKR",
+      "url": "https://finance.yahoo.com/technology/ai/articles/encryption-upgrades-now-run-ai-152102089.html"
+    },
+    {
+      "title": "Dear Cybersecurity Industry, Meet Your New $12 Billion Challenger",
+      "summary": "CrowdStrike and Palo Alto aren't the only names to watch in cybersecurity. Accenture's $12 billion cybersecurity business is becoming a force to reckon with.",
+      "pub_date": "2026-12-22T14:43:12Z",
+      "source": "Barchart",
+      "url": "https://finance.yahoo.com/technology/ai/articles/dear-cybersecurity-industry-meet-12-144312664.html"
+    },
     {
       "title": "Nadella Warns AI Cyberattacks Could Be a \u201cPermanent Tax on the World.\u201d Palo Alto Is First in Line to Collect",
       "summary": "Key TakeawaysMicrosoft CEO Satya Nadella warned that each advance in AI raises what businesses spend on cyber defense, \u201cimposing a permanent tax on the world. \u201dPalo Alto Networks is first in line to collect that tax, with revenue up 39% last quarter, acquisitions included.",
@@ -29,34 +57,6 @@
       "pub_date": "2026-12-21T21:50:35Z",
       "source": "TIKR",
       "url": "https://finance.yahoo.com/technology/ai/articles/cloudflare-soars-6-microsoft-ceo-215035945.html"
-    },
-    {
-      "title": "3 Cybersecurity Stocks Investors Are Watching For Post Quantum Bank Security",
-      "summary": "Cyberattacks aimed at banks are getting smarter, faster and harder to spot, and that shift is rattling confidence in parts of the financial system. For investors, that worry can also signal potential opportunity as demand for tougher, post-quantum grade defenses becomes more urgent. This article walks through three stocks from our Post-Quantum and Financial-Grade Cybersecurity Providers screener that appear closely exposed to the latest headlines, and why that matters for your portfolio...",
-      "pub_date": "2026-12-21T21:10:49Z",
-      "source": "Simply Wall St.",
-      "url": "https://finance.yahoo.com/technology/ai/articles/3-cybersecurity-stocks-investors-watching-211049827.html"
-    },
-    {
-      "title": "What Sent Rubrik Stock Higher On Friday?",
-      "summary": "Rubrik stock rose 9.7% on Friday, December 18. That day the S&P 500 gained 1.5%, and 34 of the 36 other systems software companies with a market value of $2 billion or more rose too, most of them by far less. The earnings calendar and S&P index releases showed nothing for Rubrik from December 15 to December 18, and it filed nothing with the SEC on December 17 or 18.",
-      "pub_date": "2026-12-21T15:40:05Z",
-      "source": "Trefis",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/sent-rubrik-stock-higher-friday-154005358.html"
-    },
-    {
-      "title": "Did You Miss Palo Alto Networks Stock's Run?",
-      "summary": "If you have been waiting to buy Palo Alto Networks, the cybersecurity company, the wait has cost you. Its shares gained about 31% over the past three months while the S&P 500 slipped, and on Friday, December 18, they closed at their highest level of the past year. At that price, you are paying for fast growth to keep going. The question now is whether you have already missed the run.",
-      "pub_date": "2026-12-21T15:30:06Z",
-      "source": "Trefis",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/did-miss-palo-alto-networks-153006414.html"
-    },
-    {
-      "title": "Okta vs. Fortinet: Two Security Stocks Up Over 140% in 2026, but Only One Is Still Cheap",
-      "summary": "Both cybersecurity stocks have more than doubled this year, and both claim a piece of the AI boom. One sells the firewall, the other guards the login. When you compare growth, cash flow, and price targets, the two look very different.",
-      "pub_date": "2026-12-21T13:57:43Z",
-      "source": "24/7 Wall St.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/okta-vs-fortinet-two-security-135743158.html"
     }
   ]
 }
