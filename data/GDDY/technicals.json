@@ -1,10 +1,10 @@
 {
   "ticker": "GDDY",
   "as_of": "2026-12-21",
-  "generated_at": "2026-12-22T13:11:41.615848+00:00",
+  "generated_at": "2026-12-23T12:53:10.501620+00:00",
   "close": 101.27,
   "rsi_14": 46.96,
-  "rsi_14_pctile_1y": 43.5,
+  "rsi_14_pctile_1y": 43.2,
   "sma_20": 101.53,
   "sma_20_pct_from_price": -0.26,
   "sma_50": 106.42,
@@ -19,10 +19,10 @@
   "bb_mid": 101.53,
   "bb_lower": 98.29,
   "bb_pctb": 0.46,
-  "bb_pctb_pctile_1y": 49.6,
+  "bb_pctb_pctile_1y": 49.4,
   "atr_14": 4.21,
   "atr_pct": 4.16,
-  "week52_high": 127.73,
+  "week52_high": 127.61,
   "week52_low": 71.59,
   "note": "Support/resistance still needs a manual read of price action -- not automated here. Percentile ranks are vs this ticker's own trailing 1yr distribution, not cross-sectional vs the rest of the universe (see data/_screener.json for that)."
 }

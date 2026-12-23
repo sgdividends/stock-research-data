@@ -1,10 +1,10 @@
 {
   "ticker": "EQIX",
   "as_of": "2026-12-21",
-  "generated_at": "2026-12-22T13:11:41.331723+00:00",
+  "generated_at": "2026-12-23T12:53:10.037435+00:00",
   "close": 1055.02,
   "rsi_14": 60.02,
-  "rsi_14_pctile_1y": 70.5,
+  "rsi_14_pctile_1y": 70.8,
   "sma_20": 1007.65,
   "sma_20_pct_from_price": 4.7,
   "sma_50": 1010.92,
@@ -19,10 +19,10 @@
   "bb_mid": 1007.65,
   "bb_lower": 958.04,
   "bb_pctb": 0.977,
-  "bb_pctb_pctile_1y": 87.1,
+  "bb_pctb_pctile_1y": 87.0,
   "atr_14": 29.61,
   "atr_pct": 2.81,
   "week52_high": 1128.68,
-  "week52_low": 751.22,
+  "week52_low": 753.11,
   "note": "Support/resistance still needs a manual read of price action -- not automated here. Percentile ranks are vs this ticker's own trailing 1yr distribution, not cross-sectional vs the rest of the universe (see data/_screener.json for that)."
 }

@@ -1,7 +1,7 @@
 {
   "ticker": "APP",
   "as_of": "2026-12-21",
-  "generated_at": "2026-12-22T13:11:33.578041+00:00",
+  "generated_at": "2026-12-23T12:53:04.487261+00:00",
   "close": 496.16,
   "rsi_14": 72.89,
   "rsi_14_pctile_1y": 96.6,
@@ -19,10 +19,10 @@
   "bb_mid": 423.88,
   "bb_lower": 356.66,
   "bb_pctb": 1.038,
-  "bb_pctb_pctile_1y": 95.3,
+  "bb_pctb_pctile_1y": 95.2,
   "atr_14": 26.07,
   "atr_pct": 5.25,
-  "week52_high": 738.01,
+  "week52_high": 737.0,
   "week52_low": 225.19,
   "note": "Support/resistance still needs a manual read of price action -- not automated here. Percentile ranks are vs this ticker's own trailing 1yr distribution, not cross-sectional vs the rest of the universe (see data/_screener.json for that)."
 }

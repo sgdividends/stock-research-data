@@ -1,7 +1,7 @@
 {
   "ticker": "LIN",
   "as_of": "2026-12-21",
-  "generated_at": "2026-12-22T13:11:49.316384+00:00",
+  "generated_at": "2026-12-23T12:53:15.574670+00:00",
   "close": 500.5,
   "rsi_14": 43.86,
   "rsi_14_pctile_1y": 16.9,
@@ -19,10 +19,10 @@
   "bb_mid": 513.04,
   "bb_lower": 484.21,
   "bb_pctb": 0.283,
-  "bb_pctb_pctile_1y": 20.7,
+  "bb_pctb_pctile_1y": 20.8,
   "atr_14": 9.08,
   "atr_pct": 1.81,
   "week52_high": 548.2,
-  "week52_low": 420.53,
+  "week52_low": 422.08,
   "note": "Support/resistance still needs a manual read of price action -- not automated here. Percentile ranks are vs this ticker's own trailing 1yr distribution, not cross-sectional vs the rest of the universe (see data/_screener.json for that)."
 }

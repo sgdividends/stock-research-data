@@ -1,10 +1,10 @@
 {
   "ticker": "Q",
   "as_of": "2026-12-21",
-  "generated_at": "2026-12-22T13:11:56.919761+00:00",
+  "generated_at": "2026-12-23T12:53:21.135929+00:00",
   "close": 114.5,
   "rsi_14": 51.75,
-  "rsi_14_pctile_1y": 49.4,
+  "rsi_14_pctile_1y": 49.6,
   "sma_20": 111.76,
   "sma_20_pct_from_price": 2.45,
   "sma_50": 115.36,
@@ -19,10 +19,10 @@
   "bb_mid": 111.76,
   "bb_lower": 101.22,
   "bb_pctb": 0.63,
-  "bb_pctb_pctile_1y": 57.3,
+  "bb_pctb_pctile_1y": 57.6,
   "atr_14": 5.61,
   "atr_pct": 4.9,
   "week52_high": 177.28,
-  "week52_low": 80.54,
+  "week52_low": 81.13,
   "note": "Support/resistance still needs a manual read of price action -- not automated here. Percentile ranks are vs this ticker's own trailing 1yr distribution, not cross-sectional vs the rest of the universe (see data/_screener.json for that)."
 }

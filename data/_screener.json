@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T13:12:05.002111+00:00",
+  "generated_at": "2026-12-23T12:53:26.807037+00:00",
   "universe_size": 509,
   "most_oversold_rsi": [
     {
@@ -39,18 +39,18 @@
     },
     {
       "ticker": "NVR",
-      "rsi_14_pctile_1y": 4.6,
+      "rsi_14_pctile_1y": 4.7,
       "close": 4834.72
     },
     {
-      "ticker": "GILD",
-      "rsi_14_pctile_1y": 4.6,
-      "close": 155.66
+      "ticker": "KO",
+      "rsi_14_pctile_1y": 4.7,
+      "close": 92.78
     },
     {
-      "ticker": "KO",
-      "rsi_14_pctile_1y": 5.1,
-      "close": 92.78
+      "ticker": "GILD",
+      "rsi_14_pctile_1y": 4.7,
+      "close": 155.66
     },
     {
       "ticker": "AFL",
@@ -73,9 +73,9 @@
       "close": 188.05
     },
     {
-      "ticker": "ADM",
+      "ticker": "CRM",
       "rsi_14_pctile_1y": 5.5,
-      "close": 61.19
+      "close": 155.35
     }
   ],
   "most_overbought_rsi": [
@@ -121,7 +121,7 @@
     },
     {
       "ticker": "CEG",
-      "rsi_14_pctile_1y": 95.4,
+      "rsi_14_pctile_1y": 95.8,
       "close": 280.73
     },
     {
@@ -178,12 +178,12 @@
     },
     {
       "ticker": "YUM",
-      "bb_pctb_pctile_1y": 3.4,
+      "bb_pctb_pctile_1y": 3.5,
       "close": 162.05
     },
     {
       "ticker": "CLX",
-      "bb_pctb_pctile_1y": 3.4,
+      "bb_pctb_pctile_1y": 3.5,
       "close": 104.45
     },
     {
@@ -193,28 +193,28 @@
     },
     {
       "ticker": "DHI",
-      "bb_pctb_pctile_1y": 6.0,
+      "bb_pctb_pctile_1y": 6.1,
       "close": 128.23
     },
     {
       "ticker": "PKG",
-      "bb_pctb_pctile_1y": 6.0,
+      "bb_pctb_pctile_1y": 6.1,
       "close": 227.71
     },
     {
       "ticker": "LLY",
-      "bb_pctb_pctile_1y": 7.3,
+      "bb_pctb_pctile_1y": 7.4,
       "close": 1314.47
     },
     {
-      "ticker": "LEN",
-      "bb_pctb_pctile_1y": 7.3,
-      "close": 62.88
+      "ticker": "ZBH",
+      "bb_pctb_pctile_1y": 7.4,
+      "close": 102.88
     },
     {
-      "ticker": "ZBH",
-      "bb_pctb_pctile_1y": 7.8,
-      "close": 102.88
+      "ticker": "LEN",
+      "bb_pctb_pctile_1y": 7.4,
+      "close": 62.88
     },
     {
       "ticker": "BBY",
@@ -223,12 +223,12 @@
     },
     {
       "ticker": "FAST",
-      "bb_pctb_pctile_1y": 8.6,
+      "bb_pctb_pctile_1y": 8.7,
       "close": 51.45
     },
     {
       "ticker": "HST",
-      "bb_pctb_pctile_1y": 8.6,
+      "bb_pctb_pctile_1y": 8.7,
       "close": 23.85
     }
   ],
@@ -265,7 +265,7 @@
     },
     {
       "ticker": "AMZN",
-      "bb_pctb_pctile_1y": 96.6,
+      "bb_pctb_pctile_1y": 96.5,
       "close": 269.62
     },
     {
@@ -300,12 +300,12 @@
     },
     {
       "ticker": "APP",
-      "bb_pctb_pctile_1y": 95.3,
+      "bb_pctb_pctile_1y": 95.2,
       "close": 496.16
     },
     {
       "ticker": "VZ",
-      "bb_pctb_pctile_1y": 95.3,
+      "bb_pctb_pctile_1y": 95.2,
       "close": 50.18
     }
   ],

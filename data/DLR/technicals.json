@@ -1,10 +1,10 @@
 {
   "ticker": "DLR",
   "as_of": "2026-12-21",
-  "generated_at": "2026-12-22T13:11:41.149345+00:00",
+  "generated_at": "2026-12-23T12:53:09.737836+00:00",
   "close": 172.42,
   "rsi_14": 53.28,
-  "rsi_14_pctile_1y": 56.1,
+  "rsi_14_pctile_1y": 56.4,
   "sma_20": 167.56,
   "sma_20_pct_from_price": 2.9,
   "sma_50": 173.25,
@@ -19,10 +19,10 @@
   "bb_mid": 167.56,
   "bb_lower": 160.51,
   "bb_pctb": 0.845,
-  "bb_pctb_pctile_1y": 84.5,
+  "bb_pctb_pctile_1y": 84.4,
   "atr_14": 5.11,
   "atr_pct": 2.97,
   "week52_high": 208.14,
-  "week52_low": 149.95,
+  "week52_low": 151.5,
   "note": "Support/resistance still needs a manual read of price action -- not automated here. Percentile ranks are vs this ticker's own trailing 1yr distribution, not cross-sectional vs the rest of the universe (see data/_screener.json for that)."
 }

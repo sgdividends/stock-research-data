@@ -1,10 +1,10 @@
 {
   "ticker": "WMB",
   "as_of": "2026-12-21",
-  "generated_at": "2026-12-22T13:12:04.446617+00:00",
+  "generated_at": "2026-12-23T12:53:26.333290+00:00",
   "close": 73.68,
   "rsi_14": 60.11,
-  "rsi_14_pctile_1y": 75.1,
+  "rsi_14_pctile_1y": 75.8,
   "sma_20": 70.22,
   "sma_20_pct_from_price": 4.93,
   "sma_50": 70.11,
@@ -19,10 +19,10 @@
   "bb_mid": 70.22,
   "bb_lower": 64.76,
   "bb_pctb": 0.818,
-  "bb_pctb_pctile_1y": 73.3,
+  "bb_pctb_pctile_1y": 73.6,
   "atr_14": 2.08,
   "atr_pct": 2.82,
   "week52_high": 80.08,
-  "week52_low": 58.43,
+  "week52_low": 58.49,
   "note": "Support/resistance still needs a manual read of price action -- not automated here. Percentile ranks are vs this ticker's own trailing 1yr distribution, not cross-sectional vs the rest of the universe (see data/_screener.json for that)."
 }

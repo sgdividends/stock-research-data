@@ -1,10 +1,10 @@
 {
   "ticker": "ETR",
   "as_of": "2026-12-21",
-  "generated_at": "2026-12-22T13:11:41.377882+00:00",
+  "generated_at": "2026-12-23T12:53:10.115877+00:00",
   "close": 103.65,
   "rsi_14": 44.18,
-  "rsi_14_pctile_1y": 24.9,
+  "rsi_14_pctile_1y": 25.0,
   "sma_20": 105.64,
   "sma_20_pct_from_price": -1.88,
   "sma_50": 107.12,
@@ -19,10 +19,10 @@
   "bb_mid": 105.64,
   "bb_lower": 99.16,
   "bb_pctb": 0.347,
-  "bb_pctb_pctile_1y": 32.8,
+  "bb_pctb_pctile_1y": 32.9,
   "atr_14": 2.14,
   "atr_pct": 2.07,
   "week52_high": 118.45,
-  "week52_low": 90.87,
+  "week52_low": 90.92,
   "note": "Support/resistance still needs a manual read of price action -- not automated here. Percentile ranks are vs this ticker's own trailing 1yr distribution, not cross-sectional vs the rest of the universe (see data/_screener.json for that)."
 }

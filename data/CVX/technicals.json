@@ -1,10 +1,10 @@
 {
   "ticker": "CVX",
   "as_of": "2026-12-21",
-  "generated_at": "2026-12-22T13:11:41.043299+00:00",
+  "generated_at": "2026-12-23T12:53:09.566010+00:00",
   "close": 204.29,
   "rsi_14": 46.38,
-  "rsi_14_pctile_1y": 25.7,
+  "rsi_14_pctile_1y": 25.8,
   "sma_20": 206.62,
   "sma_20_pct_from_price": -1.13,
   "sma_50": 214.91,
@@ -19,10 +19,10 @@
   "bb_mid": 206.62,
   "bb_lower": 191.7,
   "bb_pctb": 0.422,
-  "bb_pctb_pctile_1y": 32.8,
+  "bb_pctb_pctile_1y": 32.9,
   "atr_14": 4.52,
   "atr_pct": 2.21,
   "week52_high": 236.48,
-  "week52_low": 148.7,
+  "week52_low": 149.65,
   "note": "Support/resistance still needs a manual read of price action -- not automated here. Percentile ranks are vs this ticker's own trailing 1yr distribution, not cross-sectional vs the rest of the universe (see data/_screener.json for that)."
 }

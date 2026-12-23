@@ -1,10 +1,10 @@
 {
   "ticker": "MU",
   "as_of": "2026-12-21",
-  "generated_at": "2026-12-22T13:11:56.475395+00:00",
+  "generated_at": "2026-12-23T12:53:20.422561+00:00",
   "close": 800.0,
   "rsi_14": 54.06,
-  "rsi_14_pctile_1y": 48.9,
+  "rsi_14_pctile_1y": 49.2,
   "sma_20": 725.76,
   "sma_20_pct_from_price": 10.23,
   "sma_50": 787.27,
@@ -19,10 +19,10 @@
   "bb_mid": 725.76,
   "bb_lower": 601.33,
   "bb_pctb": 0.798,
-  "bb_pctb_pctile_1y": 73.3,
+  "bb_pctb_pctile_1y": 73.6,
   "atr_14": 62.13,
   "atr_pct": 7.77,
   "week52_high": 1255.0,
-  "week52_low": 268.29,
+  "week52_low": 272.32,
   "note": "Support/resistance still needs a manual read of price action -- not automated here. Percentile ranks are vs this ticker's own trailing 1yr distribution, not cross-sectional vs the rest of the universe (see data/_screener.json for that)."
 }

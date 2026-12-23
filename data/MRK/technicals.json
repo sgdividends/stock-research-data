@@ -1,7 +1,7 @@
 {
   "ticker": "MRK",
   "as_of": "2026-12-21",
-  "generated_at": "2026-12-22T13:11:56.405155+00:00",
+  "generated_at": "2026-12-23T12:53:20.302941+00:00",
   "close": 136.08,
   "rsi_14": 41.05,
   "rsi_14_pctile_1y": 7.6,
@@ -23,6 +23,6 @@
   "atr_14": 3.56,
   "atr_pct": 2.62,
   "week52_high": 156.92,
-  "week52_low": 100.4,
+  "week52_low": 104.33,
   "note": "Support/resistance still needs a manual read of price action -- not automated here. Percentile ranks are vs this ticker's own trailing 1yr distribution, not cross-sectional vs the rest of the universe (see data/_screener.json for that)."
 }
