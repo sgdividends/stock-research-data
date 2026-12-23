@@ -1,7 +1,14 @@
 {
   "ticker": "CDNS",
-  "generated_at": "2026-12-23T15:26:22.752093+00:00",
+  "generated_at": "2026-12-23T21:00:22.610861+00:00",
   "items": [
+    {
+      "title": "Cadence Stock Just Had Its Worst Day Since December 2008",
+      "summary": "A policy scare and an AI chip-design demo wiped billions off Cadence in a single session, yet the company just raised guidance for the third time. Is Wall Street punishing a real threat or a phantom one?",
+      "pub_date": "2026-12-23T15:23:53Z",
+      "source": "24/7 Wall St.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/cadence-stock-just-had-worst-152353819.html"
+    },
     {
       "title": "Cadence (CDNS) Stock Down 14%: Overreaction After Chip Bill?",
       "summary": "On Tuesday, December 22, Cadence Design Systems (CDNS) fell 13.9% to $277.71, its worst single-day drop since December 2008. The selloff erased roughly $12 billion in market value after Congress passed the Export Controls Modernization Act of 2026 (S. 6088). The drop looks like an overreaction, though probably by less than the headline number suggests. Whether the stock deserves your capital depends on how broadly regulators apply the law and how much of the slide actually belongs to China.",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-22T13:04:00Z",
       "source": "Zacks",
       "url": "https://finance.yahoo.com/markets/stocks/articles/top-wide-moat-stocks-invest-130400389.html"
-    },
-    {
-      "title": "Cadence's Margin Pressure: Can AI Revenue Offset Rising Investments?",
-      "summary": "CDNS sees agentic AI monetization and improving Hexagon D&E profitability supporting future margin expansion despite ongoing investments.",
-      "pub_date": "2026-12-22T12:00:00Z",
-      "source": "Zacks",
-      "url": "https://finance.yahoo.com/technology/ai/articles/cadences-margin-pressure-ai-revenue-120000633.html"
     }
   ]
 }

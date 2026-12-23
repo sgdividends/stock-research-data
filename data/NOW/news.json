@@ -1,7 +1,21 @@
 {
   "ticker": "NOW",
-  "generated_at": "2026-12-23T15:27:04.982474+00:00",
+  "generated_at": "2026-12-23T21:01:18.036139+00:00",
   "items": [
+    {
+      "title": "David Tepper and Other Big Funds Piled Into Software Stocks. Core Scientific Is Down 32% Since. Time to Buy?",
+      "summary": "Key TakeawaysDavid Tepper\u2019s Appaloosa and 38 other big funds piled into software stocks in the third quarter, including Core Scientific, CoreWeave, Oracle, ServiceNow and a fifth software stock. All five are down since Sept.",
+      "pub_date": "2026-12-23T17:37:20Z",
+      "source": "TIKR",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/david-tepper-other-big-funds-173720942.html"
+    },
+    {
+      "title": "Anthropic was 2026's biggest market mover \u2014 and it didn't have a ticker for 10 months: Chart of the Day",
+      "summary": "From the SaaSpocalypse to bitcoin's crash, these were Anthropic's four market moves of 2026.",
+      "pub_date": "2026-12-23T17:30:41Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/article/anthropic-was-2026s-biggest-market-mover--and-it-didnt-have-a-ticker-for-10-months-chart-of-the-day-173041075.html"
+    },
     {
       "title": "William Blair reveals its top 12 large-cap stock picks for 2027",
       "summary": "Investing.com -- William Blair\u2019s Equity Research Group has released its top large-cap stock picks for 2027, drawing from seven individual sector groups: consumer, energy and power technologies, financial services and technology, global services, healthcare, industrials, and technology, media and communications.",
@@ -43,20 +57,6 @@
       "pub_date": "2026-12-22T16:10:29Z",
       "source": "Simply Wall St.",
       "url": "https://finance.yahoo.com/technology/ai/articles/servicenow-now-draws-securities-class-161029359.html"
-    },
-    {
-      "title": "Down 49%, ServiceNow Stock Is on Pace for Its Worst Year Ever. Time to Buy the Dip?",
-      "summary": "A two-cent earnings miss from a company that almost never misses triggered the worst day in ServiceNow history. Now the market is betting on one number in 2027, and the case for a rebound hinges on it.",
-      "pub_date": "2026-12-22T14:22:29Z",
-      "source": "24/7 Wall St.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/down-49-servicenow-stock-pace-142229719.html"
-    },
-    {
-      "title": "Anthropic Is Working \u201cto Replace as Many Third-Party Dependencies\u201d as It Can, Says Its CEO. That\u2019s Bad News for Salesforce and ServiceNow",
-      "summary": "Key TakeawaysAnthropic CEO Dario Amodei wrote on Nov. 30 that the company is replacing as many outside dependencies as it can with software it builds itself, and that Claude has sped that work up.",
-      "pub_date": "2026-12-22T13:53:10Z",
-      "source": "TIKR",
-      "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-working-replace-many-third-135310105.html"
     }
   ]
 }
