@@ -1,7 +1,14 @@
 {
   "ticker": "HOOD",
-  "generated_at": "2026-12-22T21:13:12.821092+00:00",
+  "generated_at": "2026-12-23T04:27:23.965982+00:00",
   "items": [
+    {
+      "title": "Crypto stocks rally as Bitcoin jumps on Anthropic quantum research",
+      "summary": "Investing.com -- Crypto-linked equities and digital asset treasury stocks climbed in after-hours trading Tuesday as Bitcoin rallied nearly 9% back over $49,000. The rebound followed the publication of new Anthropic research on GitHub examining how digital wallets can be engineered to withstand future quantum computing threats.",
+      "pub_date": "2026-12-22T23:04:22Z",
+      "source": "Investing.com",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/crypto-stocks-rally-bitcoin-jumps-230422562.html"
+    },
     {
       "title": "Congress Sends Trump a Prediction Market Ban on War, Assassinations or Death",
       "summary": "Congress just drew its first federal line around prediction markets, and gaming groups say what the bill leaves unsaid about sports could matter more than what it bans. Robinhood and DraftKings investors face very different stakes.",
@@ -25,7 +32,7 @@
     },
     {
       "title": "At Mar-a-Lago event, Robinhood CEO says the new American Dream is a Trump Account you get at birth",
-      "summary": "Vlad Tenev says Trump Accounts make ownership a \"birthright.\" In October, he told investors a large portion of those kids should become customers.",
+      "summary": "Vlad Tenev says Trump Accounts make ownership a \u201cbirthright.\u201d In October, he told investors a large portion of those kids should become customers.",
       "pub_date": "2026-12-22T14:00:32Z",
       "source": "Fortune",
       "url": "https://finance.yahoo.com/markets/stocks/articles/mar-lago-event-robinhood-ceo-140032645.html"
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-22T13:30:02Z",
       "source": "Zacks",
       "url": "https://finance.yahoo.com/markets/stocks/articles/robinhood-markets-hood-considered-good-133002574.html"
-    },
-    {
-      "title": "Can HOOD's AI Trading Push Offset Crypto Weakness & Regulatory Risks?",
-      "summary": "Robinhood's AI trading push could diversify revenue, but crypto weakness, legal risks and uncertain monetization challenge its growth story.",
-      "pub_date": "2026-12-22T12:43:00Z",
-      "source": "Zacks",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/hoods-ai-trading-push-offset-124300665.html"
     }
   ]
 }

@@ -1,7 +1,14 @@
 {
   "ticker": "MPWR",
-  "generated_at": "2026-12-22T21:13:27.055814+00:00",
+  "generated_at": "2026-12-23T04:27:42.054724+00:00",
   "items": [
+    {
+      "title": "Nasdaq Dragged by New US Curbs on AI Chips: Stock Market Today",
+      "summary": "We were never going to jingle all the way into 2027 on an extended Santa Claus rally. Perhaps today's price action is a refreshing pause.",
+      "pub_date": "2026-12-22T21:10:59Z",
+      "source": "Kiplinger",
+      "url": "https://finance.yahoo.com/technology/ai/articles/nasdaq-dragged-us-curbs-ai-211059216.html"
+    },
     {
       "title": "Monolithic Power Systems Tops $1 Billion in Q3 Sales \u2013 a Company First \u2013 All-Time Highs Within Reach",
       "summary": "Monolithic Power Systems, Inc. (MPWR) shares up 205% since institutions first bought big in 2023.",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-17T22:04:45Z",
       "source": "TIKR",
       "url": "https://finance.yahoo.com/markets/stocks/articles/palantir-soars-6-ai-rally-220445903.html"
-    },
-    {
-      "title": "Alphabet Soars 5% in AI Rally as Its TPU Delivers \u201cUp to 3.24x\u201d the Tokens per Dollar of Nvidia\u2019s GB300",
-      "summary": "Key TakeawaysAlphabet shares rose 5% today as AI and chip stocks rallied again, with SiTime, Arm and Monolithic Power Systems up even more. SemiAnalysis found Google\u2019s TPU7x delivers up to 3.",
-      "pub_date": "2026-12-17T20:09:23Z",
-      "source": "TIKR",
-      "url": "https://finance.yahoo.com/technology/ai/articles/alphabet-soars-5-ai-rally-200923152.html"
     }
   ]
 }
