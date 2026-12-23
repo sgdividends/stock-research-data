@@ -1,7 +1,14 @@
 {
   "ticker": "FTNT",
-  "generated_at": "2026-12-23T04:27:17.666882+00:00",
+  "generated_at": "2026-12-23T15:26:40.662294+00:00",
   "items": [
+    {
+      "title": "Jim Cramer Weighs In On 2027 AI Trade: Why Micron Beats SanDisk And Neoclouds Remain Risky",
+      "summary": "Cramer prefers Micron over cheaper SanDisk, citing its HBM business and long-term supply agreements.",
+      "pub_date": "2026-12-23T06:17:25Z",
+      "source": "Stocktwits",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-weighs-2027-ai-061725372.html"
+    },
     {
       "title": "What You Really Own In The HACK Cybersecurity ETF",
       "summary": "The Amplify Cybersecurity ETF (HACK), a fund of companies that protect business computers from hackers, closed at a record on Monday. It rose about 12% in five trading days, while an S&P 500 fund, which holds the 500 largest US companies, gained about 5%. For people who own a lot of HACK, that is good news with a catch. The run has made the fund a bigger part of their savings than many of them chose.",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-22T11:00:21Z",
       "source": "Trefis",
       "url": "https://finance.yahoo.com/markets/stocks/articles/crowdstrike-jumped-6-doubling-110021927.html"
-    },
-    {
-      "title": "Cloudflare Soars 6% as Microsoft CEO Warns AI Cyber Costs Could Be a \u201cPermanent Tax\u201d",
-      "summary": "Key TakeawaysCloudflare shares rose 6% today after Microsoft CEO Satya Nadella warned that AI could make cyber defense a \u201cpermanent tax\u201d on businesses. CrowdStrike, Zscaler and Fortinet rose on the same warning, but Cloudflare\u2019s 39% revenue growth is faster than any of theirs.",
-      "pub_date": "2026-12-21T21:50:35Z",
-      "source": "TIKR",
-      "url": "https://finance.yahoo.com/technology/ai/articles/cloudflare-soars-6-microsoft-ceo-215035945.html"
     }
   ]
 }
