@@ -1,7 +1,14 @@
 {
   "ticker": "DDOG",
-  "generated_at": "2026-12-24T15:19:55.094463+00:00",
+  "generated_at": "2026-12-24T20:59:08.560074+00:00",
   "items": [
+    {
+      "title": "ServiceNow Lost Half Its Value, Not Its Customers",
+      "summary": "ServiceNow is the kind of stock people own for its steady subscriptions. Big companies pay for its software by the seat, and its renewal rate was 98% in the quarter that ended in September. The risk worth watching is that those companies could pay differently once AI does more of their work. Sales are still growing about as fast as a year earlier, yet the stock has lost about half its value over the past year.",
+      "pub_date": "2026-12-24T16:15:06Z",
+      "source": "Trefis",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/servicenow-lost-half-value-not-161506029.html"
+    },
     {
       "title": "Nebius Eyes Pre-Tax Breakeven by 2027: The Funding Shift Bulls Watch",
       "summary": "Nebius stock sits far below its peak, yet customers are paying billions upfront for capacity that does not exist yet. Could that shift in who funds the buildout quietly rewrite the math behind a much higher share price?",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-23T03:41:27Z",
       "source": "TIKR",
       "url": "https://finance.yahoo.com/markets/stocks/articles/datadog-just-gained-25-month-034127342.html"
-    },
-    {
-      "title": "Here's Why Datadog (DDOG) Fell More Than Broader Market",
-      "summary": "Datadog (DDOG) closed the most recent trading day at $196.45, moving 3.77% from the previous trading session.",
-      "pub_date": "2026-12-22T21:45:03Z",
-      "source": "Zacks",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/heres-why-datadog-ddog-fell-214503113.html"
     }
   ]
 }
