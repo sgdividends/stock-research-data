@@ -1,7 +1,49 @@
 {
   "ticker": "CSCO",
-  "generated_at": "2026-12-24T04:34:05.663296+00:00",
+  "generated_at": "2026-12-24T15:19:53.143015+00:00",
   "items": [
+    {
+      "title": "Wow, it's the Dow back above 50K \u2014 what investors should glean from this rally",
+      "summary": "The Dow Jones Industrial Average (^DJI) closed above 50,000 for the first time since December 9 on Wednesday.\n\nYahoo Finance Executive Editor Brian Sozzi breaks down what the market may be trying to tell investors as indexes continue to defy the odds.",
+      "pub_date": "2026-12-24T14:39:53Z",
+      "source": "Yahoo Finance Video",
+      "url": "https://finance.yahoo.com/video/wow-its-the-dow-back-above-50k--what-investors-should-glean-from-this-rally-143953135.html"
+    },
+    {
+      "title": "Former CFTC Chair: Nothing you do with money is private anymore",
+      "summary": "Former CFTC Chairman J. Christopher Giancarlo breaks down to Yahoo Finance Executive Editor Brian Sozzi why the Binance hack doesn't scare him, how the Jensen Huang saga will become a political football for both parties, and why lawmakers trading stocks is \"outrageous.\"",
+      "pub_date": "2026-12-24T11:00:00Z",
+      "source": "Yahoo Finance Video",
+      "url": "https://finance.yahoo.com/video/former-cftc-chair-nothing-money-110000149.html"
+    },
+    {
+      "title": "What Is Broadcom No Longer Telling You?",
+      "summary": "Broadcom stock closed on Wednesday at about 42 times the company's earnings over the past year, roughly double the S&P 500's 21 times. At that price you are paying for growth, and whether Broadcom is worth it depends on where that growth comes from. A year ago, management made the case for its VMware software business. On its December 9 call, it emphasized custom AI chips. So what went quiet.",
+      "pub_date": "2026-12-24T14:41:40Z",
+      "source": "Trefis",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-no-longer-telling-144140711.html"
+    },
+    {
+      "title": "IBM on Track to Rejoin the Dogs of the Dow. Is Its Dividend Worth Buying For?",
+      "summary": "IBM's slump handed it a spot among the Dow's highest yielders, but the stock's recent rally could snatch it away before the year closes. What does that mean for income investors counting on a century-old payout?",
+      "pub_date": "2026-12-24T13:23:59Z",
+      "source": "24/7 Wall St.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/ibm-track-rejoin-dogs-dow-132359100.html"
+    },
+    {
+      "title": "Is HPE Stock Paying You Enough For Its Swings?",
+      "summary": "If you own Hewlett Packard Enterprise shares, or are about to buy some, they likely sit beside money that already moves with the market. The company sells the servers, storage and networking gear that businesses use to run AI, and every share you add changes how your whole portfolio moves on the market's good and bad days. So does Hewlett Packard Enterprise make the rest of your money riskier, and have you been paid for it.",
+      "pub_date": "2026-12-24T13:20:14Z",
+      "source": "Trefis",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/hpe-stock-paying-enough-swings-132014640.html"
+    },
+    {
+      "title": "Moderna's 700% moonshot and Nvidia's $1.2 trillion free fall are making 2026 the stock market's wildest ride in years",
+      "summary": "Moderna, memory, and cybersecurity stocks soared in 2026, while software, fintech, and crypto names sank.",
+      "pub_date": "2026-12-24T13:00:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/article/modernas-700-moonshot-and-nvidias-12-trillion-free-fall-are-making-2026-the-stock-markets-wildest-ride-in-years-130000242.html"
+    },
     {
       "title": "Any Investor Could Have Made Money on Palo Alto\u2019s Earnings, If They Looked",
       "summary": "At 4:05 PM on Nov. 18, Palo Alto Networks reported earnings. Within ten minutes six other stocks were rising, and three of its largest competitors were not. A list in its annual report separates them, and an investor who had read it could have made money by morning.",
@@ -15,48 +57,6 @@
       "pub_date": "2026-12-24T02:11:11Z",
       "source": "Stocktwits",
       "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-could-fall-6-021111925.html"
-    },
-    {
-      "title": "Jim Cramer Calls Cisco a Must-Own as Its AI Forecast Climbs to $9 Billion",
-      "summary": "Cisco shares rose 1.06% to $132.01 on Wednesday morning, adding to a 2026 gain of about 70%.",
-      "pub_date": "2026-12-23T17:51:47Z",
-      "source": "GuruFocus.com",
-      "url": "https://finance.yahoo.com/technology/ai/articles/jim-cramer-calls-cisco-must-175147675.html"
-    },
-    {
-      "title": "Arista Networks Soars 19% in a Week on Jabil\u2019s AI Outlook and Nvidia\u2019s Rebound. Take Profits, or Buy More?",
-      "summary": "Key TakeawaysArista Networks rose 19% in the past week as Jabil\u2019s AI outlook and Nvidia\u2019s rebound lifted AI networking stocks, Cisco included. Arista had no news of its own, but its 2027 plan still calls for 38% to 40% revenue growth.",
-      "pub_date": "2026-12-23T17:50:24Z",
-      "source": "TIKR",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/arista-networks-soars-19-week-175024959.html"
-    },
-    {
-      "title": "Arista Stock Nears Its High as AI Networking Heads Toward $7 Billion",
-      "summary": "Arista shares rose 2.11% to $231.07 on Wednesday morning as the networking group extended its December rally.",
-      "pub_date": "2026-12-23T17:49:59Z",
-      "source": "GuruFocus.com",
-      "url": "https://finance.yahoo.com/technology/ai/articles/arista-stock-nears-high-ai-174959043.html"
-    },
-    {
-      "title": "Jim Cramer on 4 Stocks to Buy and 1 to Avoid After the Fed Hike",
-      "summary": "The Federal Reserve\u2019s December interest rate hike has added another layer of uncertainty to an already struggling US stock market. On December 9, the Federal Open Market Committee unanimously voted to raise its benchmark interest rate by by 25 basis points to a range of 4% to 4.25%. Investors have also been dealing with concerns [\u2026]",
-      "pub_date": "2026-12-23T15:14:58Z",
-      "source": "Insider Monkey",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-4-stocks-buy-151458186.html"
-    },
-    {
-      "title": "Where Does Cisco Systems (CSCO) Value Sit As AI Demand Builds?",
-      "summary": "Cisco Systems has been on a powerful run, and the question now is whether the recent share price puts too much weight or not enough on the cash it is expected to generate. With AI infrastructure spending, cybersecurity risks and headline grabbing vulnerabilities all in the mix, the stock's valuation has become tightly linked to what its cash flows can realistically support. Over the past 3 years, Cisco Systems has returned 180.3%, which puts a lot of previous assumptions about the business's...",
-      "pub_date": "2026-12-23T15:09:12Z",
-      "source": "Simply Wall St.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/where-does-cisco-systems-csco-150912247.html"
-    },
-    {
-      "title": "Can Nokia's Latest Networking Innovations Boost Its Competitive Edge?",
-      "summary": "NOK advances its RAN business with a world-first dual-band FDD Massive MIMO deployment and AI-driven networking initiatives to support long-term growth.",
-      "pub_date": "2026-12-23T14:32:00Z",
-      "source": "Zacks",
-      "url": "https://finance.yahoo.com/technology/articles/nokias-latest-networking-innovations-boost-143200751.html"
     }
   ]
 }
