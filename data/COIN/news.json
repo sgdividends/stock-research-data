@@ -1,7 +1,28 @@
 {
   "ticker": "COIN",
-  "generated_at": "2026-12-25T15:24:43.898865+00:00",
+  "generated_at": "2026-12-25T21:03:03.542884+00:00",
   "items": [
+    {
+      "title": "Coinbase confirms exploit",
+      "summary": "Coinbase, the largest crypto exchange in the U.S., confirms exploit.",
+      "pub_date": "2026-12-25T17:38:39Z",
+      "source": "TheStreet",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-confirms-exploit-173839114.html"
+    },
+    {
+      "title": "Coinbase Hacked on Christmas Day, Loss Could Exceed Q3 Profit",
+      "summary": "Coinbase says it lost a \u201csmall amount\u201d in a Christmas Day hack. Lookonchain\u2019s $85.6 million estimate is 39% higher than Coinbase\u2019s Q3 operating profit.",
+      "pub_date": "2026-12-25T16:02:37Z",
+      "source": "BeInCrypto",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-hacked-christmas-day-loss-160237940.html"
+    },
+    {
+      "title": "Strategy Is Bleeding With Bitcoin While Bears Scream Collapse\u2014I Can\u2019t Stop Buying the Torque",
+      "summary": "The stock is down more than half this year, critics call it a death spiral, and one investor keeps buying anyway. Why does a retirement account owner prefer this leveraged Bitcoin bet over a simple ETF?",
+      "pub_date": "2026-12-25T15:13:47Z",
+      "source": "24/7 Wall St.",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/strategy-bleeding-bitcoin-while-bears-151347259.html"
+    },
     {
       "title": "Robinhood Is Up 17% in a Month. Are AI Trading Agents Really That Good?",
       "summary": "Key TakeawaysRobinhood stock is up 17% in the past month after it opened trading to AI agents and applied for a crypto trust bank. Fewer than 1% of customers use the AI agents so far, and the trust bank, which would rival Coinbase in crypto custody, still needs approval.",
@@ -36,27 +57,6 @@
       "pub_date": "2026-12-24T22:10:38Z",
       "source": "Simply Wall St.",
       "url": "https://finance.yahoo.com/markets/crypto/articles/ethereum-control-impact-bitmine-immersion-221038677.html"
-    },
-    {
-      "title": "Has Coinbase Global (COIN) Fallen Far Enough To Justify Its Sales Value?",
-      "summary": "Coinbase Global has seen its share price fall 60.4% over the past five years, even as the business keeps pushing into areas like staking, tokenized stocks and stablecoins. With the stock last closing at US$101.72, the question for investors is whether that price lines up with the sales the company is generating today and what those sales could reasonably support. A 60.4% share price decline over five years puts the spotlight squarely on whether Coinbase\u2019s current revenue base and trajectory...",
-      "pub_date": "2026-12-24T22:10:28Z",
-      "source": "Simply Wall St.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/coinbase-global-coin-fallen-far-221028285.html"
-    },
-    {
-      "title": "Coinbase Brings Prediction Markets to AI Agents, Enabling Automated Trades for US Users",
-      "summary": "Coinbase (NASDAQ: $COIN) has added prediction markets to Coinbase for Agents, allowing eligible U.S. customers to r...",
-      "pub_date": "2026-12-24T21:39:00Z",
-      "source": "CryptoProwl",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-brings-prediction-markets-ai-213900895.html"
-    },
-    {
-      "title": "Coinbase Stock Climbs Past $100, but Nearly Half Its Revenue Isn't Trading",
-      "summary": "The crypto exchange rose 3.02% Thursday as bitcoin's rebound lifted hopes for busier markets.",
-      "pub_date": "2026-12-24T19:17:16Z",
-      "source": "GuruFocus.com",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-stock-climbs-past-100-191716458.html"
     }
   ]
 }

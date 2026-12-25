@@ -1,7 +1,14 @@
 {
   "ticker": "INTC",
-  "generated_at": "2026-12-25T15:25:09.631822+00:00",
+  "generated_at": "2026-12-25T21:03:33.546421+00:00",
   "items": [
+    {
+      "title": "New Nancy Pelosi? A Congresswoman Just Disclosed 3,013 Stock Trades at Once",
+      "summary": "Headlines compare a Georgia congresswoman's massive stock disclosure to Nancy Pelosi's trading, but the paperwork tells a different story. Look closer at the dates, the accounts, and who actually manages them before you accept the label.",
+      "pub_date": "2026-12-25T15:38:42Z",
+      "source": "24/7 Wall St.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nancy-pelosi-congresswoman-just-disclosed-153842617.html"
+    },
     {
       "title": "The Brutal Choice Between Intel and Broadcom: Burn $20B in Concrete or Print $45.3B in Cash",
       "summary": "Both chipmakers just reported earnings, and both are riding the AI boom. One is flush with cash while the other can barely build fast enough to meet demand. Which strategy wins 2027, and what single event could change the verdict?",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-24T13:38:01Z",
       "source": "Motley Fool",
       "url": "https://finance.yahoo.com/technology/ai/articles/alphabet-one-cheapest-ai-valuations-133801297.html"
-    },
-    {
-      "title": "Can Intel's Upcoming D270 GPU Meet the Growing AI Inference Demand?",
-      "summary": "INTC targets growing AI inference demand with its upcoming D270 GPU launch, combining high memory capacity with impressive inference performance.",
-      "pub_date": "2026-12-24T12:59:00Z",
-      "source": "Zacks",
-      "url": "https://finance.yahoo.com/technology/ai/articles/intels-upcoming-d270-gpu-meet-125900511.html"
     }
   ]
 }

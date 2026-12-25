@@ -1,7 +1,35 @@
 {
   "ticker": "GOOGL",
-  "generated_at": "2026-12-25T15:25:03.371456+00:00",
+  "generated_at": "2026-12-25T21:03:27.095557+00:00",
   "items": [
+    {
+      "title": "Michael Burry is buying a chip supplier to Google",
+      "summary": "Burry\u2019s latest buy works behind the scenes for some of tech\u2019s biggest spenders. He thinks the market is missing where its sales are headed.",
+      "pub_date": "2026-12-25T18:47:00Z",
+      "source": "TheStreet",
+      "url": "https://finance.yahoo.com/technology/articles/michael-burry-buying-chip-supplier-184700647.html"
+    },
+    {
+      "title": "Forget Alphabet: Berkshire Hathaway's Biggest AI Opportunity Might Be Hiding in Plain Sight",
+      "summary": "One of Berkshire\u2019s core businesses could help it capitalize on the AI boom.",
+      "pub_date": "2026-12-25T18:35:02Z",
+      "source": "Motley Fool",
+      "url": "https://finance.yahoo.com/technology/ai/articles/forget-alphabet-berkshire-hathaways-biggest-183502943.html"
+    },
+    {
+      "title": "Prediction: This Stock Could Double by the End of 2027",
+      "summary": "Oracle's cloud business is growing at triple digits, yet the stock has lost more than a third of its value this year. The gap between the two raises one question: what would have to go right for investors to change their minds?",
+      "pub_date": "2026-12-25T17:04:15Z",
+      "source": "24/7 Wall St.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/prediction-stock-could-double-end-170415515.html"
+    },
+    {
+      "title": "Opinion: Cyber Names \u201cLike Okta Are Going to Be on the Table.\u201d Microsoft and Alphabet Have the Cash to Buy",
+      "summary": "Key TakeawaysInvestor Rick Heitzman expects hyperscalers to start buying smaller public security companies like Okta (OKTA:NASDAQ) in 2027. CrowdStrike has already agreed to buy a security company for about $43.",
+      "pub_date": "2026-12-25T16:07:57Z",
+      "source": "TIKR",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/opinion-cyber-names-okta-going-160757591.html"
+    },
     {
       "title": "NIQ Q3: Google Partnership and a New Buyback",
       "summary": "NIQ raised its 2026 outlook, partnered with Google on agentic commerce, and cut net leverage to 2.9 times a quarter ahead of plan.",
@@ -29,34 +57,6 @@
       "pub_date": "2026-12-25T14:22:52Z",
       "source": "24/7 Wall St.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/buy-alphabet-stock-364-billion-142252378.html"
-    },
-    {
-      "title": "This Week In Cloud AI - Securing AI: CoreWeave Partners With Bastille For Data Protection",
-      "summary": "CoreWeave, a significant player in the AI cloud sector, has partnered with Bastille to enhance its security measures by implementing wireless countersurveillance at its AI data centers. This development is aimed at protecting customer data and AI intellectual property from wireless threats that escape traditional network defenses. Bastille\u2019s passive RF sensors provide continuous monitoring to detect and locate unauthorized wireless devices, thereby increasing visibility into potential...",
-      "pub_date": "2026-12-25T12:37:48Z",
-      "source": "Simply Wall St.",
-      "url": "https://finance.yahoo.com/technology/ai/articles/week-cloud-ai-securing-ai-123748440.html"
-    },
-    {
-      "title": "\u201cAn Urgent Moment for AI,\u201d Says Altman. Oracle\u2019s $638 Billion Backlog Is About Half OpenAI, S&P Estimates",
-      "summary": "Key TakeawaysOpenAI CEO Sam Altman called for a federal agency to limit the most powerful AI systems and said OpenAI has slowed its capability gains. S&P has estimated that OpenAI is about half of Oracle\u2019s $638 billion backlog.",
-      "pub_date": "2026-12-25T12:37:11Z",
-      "source": "TIKR",
-      "url": "https://finance.yahoo.com/technology/ai/articles/urgent-moment-ai-says-altman-123711266.html"
-    },
-    {
-      "title": "6% of Households Pay for AI, PNC Says. That\u2019s \u201cDoubling Every 11 Months.\u201d Alphabet and Microsoft Have Room to Sell",
-      "summary": "Key TakeawaysPNC\u2019s card data shows that approximately 6% of households pay for an AI subscription, with that share doubling roughly every 11 months. Alphabet (GOOG) has reached 1 billion Gemini users, while Microsoft (MSFT) reported 17% growth in Microsoft 365 consumer cloud revenue.",
-      "pub_date": "2026-12-25T12:36:23Z",
-      "source": "TIKR",
-      "url": "https://finance.yahoo.com/technology/ai/articles/6-households-pay-ai-pnc-123623894.html"
-    },
-    {
-      "title": "Big Tech Nearly Doubled Its Capital Spending In 2026. Was The AI Gold Rush Worth It?",
-      "summary": "An IBT analysis of Amazon, Alphabet, Microsoft and Meta examines whether record infrastructure investments are translating into sustainable business returns.",
-      "pub_date": "2026-12-25T12:32:01Z",
-      "source": "International Business Times",
-      "url": "https://finance.yahoo.com/technology/ai/articles/big-tech-nearly-doubled-capital-123201813.html"
     }
   ]
 }
