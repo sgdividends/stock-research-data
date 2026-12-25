@@ -1,7 +1,14 @@
 {
   "ticker": "DLR",
-  "generated_at": "2026-12-25T04:13:33.323153+00:00",
+  "generated_at": "2026-12-25T15:24:49.562139+00:00",
   "items": [
+    {
+      "title": "Opinion: There\u2019s \u201c160 Gigawatts of Demand\u201d and Only 43 of Supply, per Dan Ives. Nvidia\u2019s Ceiling Is Power",
+      "summary": "Key TakeawaysDan Ives puts AI data center demand at 160 gigawatts against 43 gigawatts of supply, even if 10% to 20% of planned data centers never get built. Power now sets the pace of Nvidia\u2019s growth.",
+      "pub_date": "2026-12-25T11:11:39Z",
+      "source": "TIKR",
+      "url": "https://finance.yahoo.com/energy/articles/opinion-160-gigawatts-demand-only-111139297.html"
+    },
     {
       "title": "These 3 Data Center Landlords Are Turning the AI Boom Into Passive Income",
       "summary": "Three REITs collect rent on the buildings behind every AI model, but their dividends differ sharply in safety, growth, and yield. One payout is frozen, one is stretched thin, and one has room to spare. Which landlord fits your income goal?",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-15T13:51:17Z",
       "source": "24/7 Wall St.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/tuesday-top-analyst-dividend-stock-135117519.html"
-    },
-    {
-      "title": "Digital Realty Secures $600M APG Commitment for Data Center Strategy",
-      "summary": "DLR gets a $600 million APG commitment for its perpetual-life strategy for operational hyperscale data centers.",
-      "pub_date": "2026-12-15T12:10:00Z",
-      "source": "Zacks",
-      "url": "https://finance.yahoo.com/real-estate/articles/digital-realty-secures-600m-apg-121000114.html"
     }
   ]
 }

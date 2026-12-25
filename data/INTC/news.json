@@ -1,7 +1,14 @@
 {
   "ticker": "INTC",
-  "generated_at": "2026-12-25T04:13:52.407348+00:00",
+  "generated_at": "2026-12-25T15:25:09.631822+00:00",
   "items": [
+    {
+      "title": "The Brutal Choice Between Intel and Broadcom: Burn $20B in Concrete or Print $45.3B in Cash",
+      "summary": "Both chipmakers just reported earnings, and both are riding the AI boom. One is flush with cash while the other can barely build fast enough to meet demand. Which strategy wins 2027, and what single event could change the verdict?",
+      "pub_date": "2026-12-25T13:49:31Z",
+      "source": "24/7 Wall St.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/brutal-choice-between-intel-broadcom-134931559.html"
+    },
     {
       "title": "This Analyst Picks Bloom Energy As His \u2018Single Best Idea\u2019 For 2027, Broadcom \u2018Safest\u2019 Bet",
       "summary": "Mizuho Securities\u2019 analyst Jordan Klein is betting on Bloom Energy for 2027's biggest upside while urging caution on major AI chipmakers amid volatile markets.",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-24T12:59:00Z",
       "source": "Zacks",
       "url": "https://finance.yahoo.com/technology/ai/articles/intels-upcoming-d270-gpu-meet-125900511.html"
-    },
-    {
-      "title": "AMD Is Up 128% in 2026: Take Profits, or Buy More?",
-      "summary": "Key TakeawaysAMD stock is up 128% in 2026 on gigawatt-scale GPU deals with Meta and OpenAI, plus a record third quarter with data center sales up 97%. Those deals came with warrants for up to 320 million AMD shares.",
-      "pub_date": "2026-12-24T12:18:25Z",
-      "source": "TIKR",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/amd-128-2026-profits-buy-121825370.html"
     }
   ]
 }
