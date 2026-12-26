@@ -1,7 +1,14 @@
 {
   "ticker": "UBER",
-  "generated_at": "2026-12-25T21:04:11.876033+00:00",
+  "generated_at": "2026-12-26T04:12:38.104550+00:00",
   "items": [
+    {
+      "title": "Lucid sends Elon Musk a 35,000-car message",
+      "summary": "While Tesla built a new car to run without a driver, Lucid is building Uber\u2019s robotaxis on the same line as its family SUV.",
+      "pub_date": "2026-12-26T03:03:00Z",
+      "source": "TheStreet",
+      "url": "https://finance.yahoo.com/technology/articles/lucid-sends-elon-musk-35-030300170.html"
+    },
     {
       "title": "New Nancy Pelosi? A Congresswoman Just Disclosed 3,013 Stock Trades at Once",
       "summary": "Headlines compare a Georgia congresswoman's massive stock disclosure to Nancy Pelosi's trading, but the paperwork tells a different story. Look closer at the dates, the accounts, and who actually manages them before you accept the label.",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-24T21:34:34Z",
       "source": "TIKR",
       "url": "https://finance.yahoo.com/markets/stocks/articles/musk-200-miles-per-gallon-213434161.html"
-    },
-    {
-      "title": "Uber\u2019s driverless push comes with a catch for passengers",
-      "summary": "Uber expects its robotaxi fleet to nearly triple in 2027, but one of the biggest questions for American consumers remains unanswered.",
-      "pub_date": "2026-12-24T20:47:00Z",
-      "source": "TheStreet",
-      "url": "https://finance.yahoo.com/technology/articles/uber-driverless-push-comes-catch-204700745.html"
     }
   ]
 }

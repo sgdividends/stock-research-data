@@ -1,6 +1,6 @@
 {
   "ticker": "BR",
-  "generated_at": "2026-12-25T21:02:55.262750+00:00",
+  "generated_at": "2026-12-26T04:11:20.858575+00:00",
   "items": [
     {
       "title": "Broadridge Financial Solutions (BR) Expands Onchain Proxy Voting And 24 7 Settlement",
@@ -15,6 +15,13 @@
       "pub_date": "2026-12-19T17:38:16Z",
       "source": "TIKR",
       "url": "https://finance.yahoo.com/markets/stocks/articles/better-dividend-stock-retirees-broadridge-173816206.html"
+    },
+    {
+      "title": "SpaceX Is Buying Only Nvidia Chips for Its Data Centers. Here's What That Means for Nvidia Stock.",
+      "summary": "Space Exploration Technologies has big plans for Nvidia's processors both on Earth and in orbit.",
+      "pub_date": "2026-12-18T12:53:01Z",
+      "source": "Motley Fool",
+      "url": "https://finance.yahoo.com/technology/ai/articles/spacex-buying-only-nvidia-chips-125301815.html"
     },
     {
       "title": "Broadridge and Superstate partner on tokenised share proxy voting",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-11T15:11:00Z",
       "source": "Zacks",
       "url": "https://finance.yahoo.com/markets/stocks/articles/hold-fold-broadridge-36-6-151100595.html"
-    },
-    {
-      "title": "Broadridge and LSEG partner to advance onchain repo settlement",
-      "summary": "Broadridge and LSEG have partnered to integrate DiSH into the DLR repo platform and connect DLX to LSEG's Digital Securities Depository.",
-      "pub_date": "2026-12-11T09:57:50Z",
-      "source": "The Paypers",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/broadridge-lseg-partner-advance-onchain-095750287.html"
     }
   ]
 }

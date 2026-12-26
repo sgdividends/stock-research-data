@@ -1,7 +1,21 @@
 {
   "ticker": "AVGO",
-  "generated_at": "2026-12-25T21:02:50.892057+00:00",
+  "generated_at": "2026-12-26T04:11:16.608247+00:00",
   "items": [
+    {
+      "title": "How Investors Are Reacting To Broadcom (AVGO) AI Chip Growth",
+      "summary": "Broadcom recently reported AI semiconductor sales of $22.3b for its latest quarter, up 245% year over year, and guided that AI chips will contribute $26.0b of the roughly $38.7b expected next quarter. The firm is pairing that AI accelerator surge with deeper software reach, rolling out continuous security features for TrueSource Data Services that tie Broadcom into customers' open source data engines and hybrid cloud estates. We will look at how Broadcom's investment narrative is affected by...",
+      "pub_date": "2026-12-25T23:09:04Z",
+      "source": "Simply Wall St.",
+      "url": "https://finance.yahoo.com/technology/ai/articles/investors-reacting-broadcom-avgo-ai-230904051.html"
+    },
+    {
+      "title": "Should AI Chip Growth Require Action From Broadcom (AVGO) Investors?",
+      "summary": "Broadcom has rolled out new continuous security features for its TrueSource Data Services portfolio, aiming to harden open source data engines like Postgres, MySQL, Valkey, DocumentDB, and RabbitMQ across hybrid cloud environments using curated distributions, automated CVE scanning, and SLSA Level 3 clean-room builds. The expanded TrueSource platform links database security, encryption, and lifecycle management across Kubernetes and VMware Cloud Foundation, which reinforces Broadcom\u2019s role...",
+      "pub_date": "2026-12-25T22:07:49Z",
+      "source": "Simply Wall St.",
+      "url": "https://finance.yahoo.com/technology/ai/articles/ai-chip-growth-require-action-220749950.html"
+    },
     {
       "title": "The 3 Best Stocks to Buy Before the New Year",
       "summary": "The AI trade should come roaring back in 2027.",
@@ -43,20 +57,6 @@
       "pub_date": "2026-12-25T14:06:54Z",
       "source": "TIKR",
       "url": "https://finance.yahoo.com/markets/stocks/articles/marvell-89-2026-yet-half-140654096.html"
-    },
-    {
-      "title": "The Brutal Choice Between Intel and Broadcom: Burn $20B in Concrete or Print $45.3B in Cash",
-      "summary": "Both chipmakers just reported earnings, and both are riding the AI boom. One is flush with cash while the other can barely build fast enough to meet demand. Which strategy wins 2027, and what single event could change the verdict?",
-      "pub_date": "2026-12-25T13:49:31Z",
-      "source": "24/7 Wall St.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/brutal-choice-between-intel-broadcom-134931559.html"
-    },
-    {
-      "title": "Marvell Still Down 38% Over 3 Months Despite Recent Rebound: KeyBanc Analyst Expects 120% Gains Within 12 Months",
-      "summary": "Marvell keeps raising its outlook while its stock keeps sinking, and analysts have cut price targets even as their earnings estimates climb. What does the market see that the Street does not, and which risks could prove it right?",
-      "pub_date": "2026-12-25T12:37:30Z",
-      "source": "24/7 Wall St.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/marvell-still-down-38-over-123730390.html"
     }
   ]
 }
