@@ -1,7 +1,28 @@
 {
   "ticker": "COIN",
-  "generated_at": "2026-12-26T19:52:43.839131+00:00",
+  "generated_at": "2026-12-26T23:18:50.318045+00:00",
   "items": [
+    {
+      "title": "Coinbase hit by Christmas Day hack via deposit bug",
+      "summary": "Investing.com - Coinbase Global was hit by a Christmas Day cyberattack after hackers exploited a deposit-processing bug to siphon corporate cash, a top company executive said, with Bloomberg citing third-party analysts\u2019 estimating losses at more than $86 million.",
+      "pub_date": "2026-12-26T22:51:26Z",
+      "source": "Investing.com",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-hit-christmas-day-hack-225126772.html"
+    },
+    {
+      "title": "Coinbase Hit as Hackers Take \u2018Small Amount\u2019 of Corporate Cash",
+      "summary": "Coinbase Global Inc. was hacked as attackers exploited a deposit processing bug to take corporate cash, a company executive said.",
+      "pub_date": "2026-12-26T21:42:25Z",
+      "source": "Bloomberg",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-hit-hackers-small-amount-214225156.html"
+    },
+    {
+      "title": "Coinbase Global (COIN) Lost $80 Million In Corporate Cash To A Software Bug",
+      "summary": "Coinbase Global (NasdaqGS:COIN) disclosed a software vulnerability that allowed thieves to steal about US$80 million from corporate cash reserves. The incident involved only Coinbase corporate funds, with the company stating that customer accounts and custodial assets were not touched. Management has begun reviewing internal controls and security protocols after identifying the platform bug that enabled the theft. The corporate cash theft tied to a Coinbase bug is only one piece of what...",
+      "pub_date": "2026-12-26T21:07:49Z",
+      "source": "Simply Wall St.",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-global-coin-lost-80-210749479.html"
+    },
     {
       "title": "Analysts See 69% Upside for Coinbase Stock by 2027",
       "summary": "Coinbase's co-founder insists the facts on the ground look better than the numbers show, yet the stock has been cut in half this year. What would it take for shares to double, and can new businesses beyond trading deliver?",
@@ -36,27 +57,6 @@
       "pub_date": "2026-12-25T21:30:05Z",
       "source": "Benzinga",
       "url": "https://finance.yahoo.com/small-business/articles/coinbase-ceo-brian-armstrong-reveals-213005693.html"
-    },
-    {
-      "title": "Coinbase Hacked on Christmas Day, Loss Could Exceed Q3 Profit",
-      "summary": "Coinbase says it lost a \u201csmall amount\u201d in a Christmas Day hack. Lookonchain\u2019s $85.6 million estimate is 39% higher than Coinbase\u2019s Q3 operating profit.",
-      "pub_date": "2026-12-25T16:02:37Z",
-      "source": "BeInCrypto",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-hacked-christmas-day-loss-160237940.html"
-    },
-    {
-      "title": "Strategy Is Bleeding With Bitcoin While Bears Scream Collapse\u2014I Can\u2019t Stop Buying the Torque",
-      "summary": "The stock is down more than half this year, critics call it a death spiral, and one investor keeps buying anyway. Why does a retirement account owner prefer this leveraged Bitcoin bet over a simple ETF?",
-      "pub_date": "2026-12-25T15:13:47Z",
-      "source": "24/7 Wall St.",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/strategy-bleeding-bitcoin-while-bears-151347259.html"
-    },
-    {
-      "title": "Robinhood Is Up 17% in a Month. Are AI Trading Agents Really That Good?",
-      "summary": "Key TakeawaysRobinhood stock is up 17% in the past month after it opened trading to AI agents and applied for a crypto trust bank. Fewer than 1% of customers use the AI agents so far, and the trust bank, which would rival Coinbase in crypto custody, still needs approval.",
-      "pub_date": "2026-12-25T11:11:28Z",
-      "source": "TIKR",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/robinhood-17-month-ai-trading-111128196.html"
     }
   ]
 }
