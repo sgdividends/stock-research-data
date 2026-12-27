@@ -1,7 +1,21 @@
 {
   "ticker": "INTC",
-  "generated_at": "2026-12-27T17:42:49.239250+00:00",
+  "generated_at": "2026-12-27T23:26:08.285213+00:00",
   "items": [
+    {
+      "title": "Bernstein Sees Server CPUs Hitting $223 Billion by 2030, 3.5x 2026. That\u2019s Great News for AMD and Arm",
+      "summary": "Key TakeawaysBernstein sees server CPUs becoming a $223 billion market by 2030 as AI data centers move toward one CPU for every GPU. That\u2019s great news for AMD, whose management sees about the same market, and for Arm, which Masayoshi Son says is becoming a chip producer.",
+      "pub_date": "2026-12-27T19:01:49Z",
+      "source": "TIKR",
+      "url": "https://finance.yahoo.com/technology/articles/bernstein-sees-server-cpus-hitting-190149418.html"
+    },
+    {
+      "title": "Is It Better to Buy Intel Stock Before or After Its Next Earnings Report?",
+      "summary": "Investors who waited a day to buy shares of the chipmaker often got a sizable discount.",
+      "pub_date": "2026-12-27T17:41:02Z",
+      "source": "Motley Fool",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/better-buy-intel-stock-next-174102956.html"
+    },
     {
       "title": "AI Coding Agents Spend \u201cVery Different Machine Time\u201d on Intel and AMD Chips, per SemiAnalysis. That\u2019s Bad News for Intel",
       "summary": "Key TakeawaysSemiAnalysis replayed recorded coding-agent sessions on Amazon\u2019s cloud and found the machine took up 30% of each session on Intel\u2019s Xeon chips and just 19% on AMD\u2019s EPYC. As AI agents push more work onto server CPUs, the chip that gets through the same work faster should win share, and this first test favors AMD.",
@@ -43,20 +57,6 @@
       "pub_date": "2026-12-26T14:37:33Z",
       "source": "24/7 Wall St.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/intel-stock-having-worst-quarter-143733850.html"
-    },
-    {
-      "title": "Trump's government portfolio set to end 2026 with stakes in 41 companies after 30 additions this year",
-      "summary": "The investments have now become a central feature of Trump 2.0, with multiple departments involved in stakes that span a range of sectors.",
-      "pub_date": "2026-12-26T14:00:00Z",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/article/trumps-government-portfolio-set-to-end-2026-with-stakes-in-41-companies-after-30-additions-this-year-140000876.html"
-    },
-    {
-      "title": "New Nancy Pelosi? A Congresswoman Just Disclosed 3,013 Stock Trades at Once",
-      "summary": "Headlines compare a Georgia congresswoman's massive stock disclosure to Nancy Pelosi's trading, but the paperwork tells a different story. Look closer at the dates, the accounts, and who actually manages them before you accept the label.",
-      "pub_date": "2026-12-25T15:38:42Z",
-      "source": "24/7 Wall St.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/nancy-pelosi-congresswoman-just-disclosed-153842617.html"
     }
   ]
 }

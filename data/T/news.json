@@ -1,7 +1,14 @@
 {
   "ticker": "T",
-  "generated_at": "2026-12-27T17:43:13.443123+00:00",
+  "generated_at": "2026-12-27T23:26:38.307672+00:00",
   "items": [
+    {
+      "title": "Billionaire Carl Icahn Slashed His Stake in a Company With a $20 Billion SpaceX Deal by 64%",
+      "summary": "Icahn trimmed a stock tied to one of the biggest spectrum deals in years, yet the move may matter less than the fine print. What EchoStar shareholders really own depends on a closing date more than a year away.",
+      "pub_date": "2026-12-27T20:55:54Z",
+      "source": "24/7 Wall St.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/billionaire-carl-icahn-slashed-stake-205554983.html"
+    },
     {
       "title": "AT&T customers could soon pay a new price for phone and internet",
       "summary": "A change at AT&T is set to reach your phone service and your internet bill.",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-25T11:07:40Z",
       "source": "TIKR",
       "url": "https://finance.yahoo.com/markets/stocks/articles/t-cummins-only-one-gets-110740864.html"
-    },
-    {
-      "title": "Starlink\u2019s Next-Gen Phone Satellites Promise \u201c100x the Data Density.\u201d That\u2019s a Big Problem for AST SpaceMobile",
-      "summary": "Key TakeawaysSpaceX signed SoftBank for its next-gen Starlink V2 phone network, which Starlink says brings 100x the data density of V1, with native calls and streaming. That puts Starlink in AST SpaceMobile\u2019s business, days after a venture of AT&T, Verizon and T-Mobile agreed in principle to make AST its first satellite partner.",
-      "pub_date": "2026-12-24T20:36:27Z",
-      "source": "TIKR",
-      "url": "https://finance.yahoo.com/technology/articles/starlink-next-gen-phone-satellites-203627153.html"
     }
   ]
 }
