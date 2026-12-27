@@ -1,7 +1,14 @@
 {
   "ticker": "DASH",
-  "generated_at": "2026-12-27T10:55:03.338348+00:00",
+  "generated_at": "2026-12-27T17:42:30.304071+00:00",
   "items": [
+    {
+      "title": "DoorDash's Instacart deal comes with a $1.25 billion catch",
+      "summary": "The delivery giant faces a major obstacle to its proposed acquisition, which carries a substantial termination fee.",
+      "pub_date": "2026-12-27T16:33:00Z",
+      "source": "TheStreet",
+      "url": "https://finance.yahoo.com/economy/policy/articles/doordashs-instacart-deal-comes-1-163300935.html"
+    },
     {
       "title": "DoorDash Needs $13 Billion in Cash for Instacart. It Has $6 Billion",
       "summary": "The financing is signed, yet Instacart's stock still trades well below DoorDash's offer. Two wildcards, a federal antitrust review and what shareholders choose to receive, could change the final bill and decide whether the deal closes at all.",
@@ -15,6 +22,13 @@
       "pub_date": "2026-12-25T11:16:00Z",
       "source": "TIKR",
       "url": "https://finance.yahoo.com/markets/stocks/articles/doordash-down-19-2026-doj-111600465.html"
+    },
+    {
+      "title": "AI Hackers Set the Table for Cybersecurity Companies",
+      "summary": "DoorDash, Deloitte and Nestle all disclosed breaches in December that exposed the personal info of customers, employees or both.",
+      "pub_date": "2026-12-24T05:01:00Z",
+      "source": "The Daily Upside",
+      "url": "https://finance.yahoo.com/technology/ai/articles/ai-hackers-set-table-cybersecurity-050100500.html"
     },
     {
       "title": "Is Uber Stock Worth More Than Its Rivals?",
@@ -43,20 +57,6 @@
       "pub_date": "2026-12-22T21:12:46Z",
       "source": "Simply Wall St.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/doordash-dash-shares-climbed-behind-211246165.html"
-    },
-    {
-      "title": "DoorDash-Instacart deal: risk, valuation, and what the spread signals",
-      "summary": "Investing.com -- DOJ scrutiny of the DoorDash-Instacart deal looks like a risk to the timeline and the deal\u2019s strategic payoff. It doesn\u2019t look like a direct threat to DoorDash\u2019s balance sheet. The market\u2019s own pricing backs this up.",
-      "pub_date": "2026-12-22T20:50:46Z",
-      "source": "Investing.com",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/doordash-instacart-deal-risk-valuation-205046782.html"
-    },
-    {
-      "title": "DoorDash's Instacart deal will undergo more review by the Justice Department",
-      "summary": "DOJ seeks more information on DoorDash's $17 billion Instacart acquisition,",
-      "pub_date": "2026-12-22T19:24:29Z",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/article/doordashs-instacart-deal-will-undergo-more-review-by-the-justice-department-192429113.html"
     }
   ]
 }

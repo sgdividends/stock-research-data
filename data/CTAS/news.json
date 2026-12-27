@@ -1,7 +1,14 @@
 {
   "ticker": "CTAS",
-  "generated_at": "2026-12-27T10:55:01.543526+00:00",
+  "generated_at": "2026-12-27T17:42:28.636070+00:00",
   "items": [
+    {
+      "title": "MarketBeat Week in Review - 12/21 - 12/25",
+      "summary": "Stocks rallied despite a hot PCE inflation report, as MarketBeat contributors covered earnings, deals, and analyst moves at Micron, Cintas, Amazon, Lennar, Alphabet, Rocket Lab, GE Vernova, and more.",
+      "pub_date": "2026-12-26T12:00:00Z",
+      "source": "MarketBeat",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/marketbeat-week-review-12-21-120000619.html"
+    },
     {
       "title": "This 1 Stock Hasn\u2019t Had a Down Year Since 2008",
       "summary": "A humble uniform rental giant has outlasted recessions, a pandemic, and a bear market without a losing year. Now a pricey valuation and a federal lawsuit threaten the run, and the clock ticks down to Dec. 31.",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-18T13:12:17Z",
       "source": "Simply Wall St.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/cintas-ctas-telling-investors-record-131217920.html"
-    },
-    {
-      "title": "What Happened in Cintas' Q2 Earnings? 3 Things to Know",
-      "summary": "Cintas's core business is growing in volume rather than price, while management has declined to discuss the UniFirst deal it must still resolve.",
-      "pub_date": "2026-12-18T02:41:59Z",
-      "source": "Motley Fool",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/happened-cintas-q2-earnings-3-024159762.html"
     }
   ]
 }

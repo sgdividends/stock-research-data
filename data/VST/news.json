@@ -1,7 +1,14 @@
 {
   "ticker": "VST",
-  "generated_at": "2026-12-27T10:56:22.852077+00:00",
+  "generated_at": "2026-12-27T17:43:16.877717+00:00",
   "items": [
+    {
+      "title": "MarketBeat Week in Review - 12/21 - 12/25",
+      "summary": "Stocks rallied despite a hot PCE inflation report, as MarketBeat contributors covered earnings, deals, and analyst moves at Micron, Cintas, Amazon, Lennar, Alphabet, Rocket Lab, GE Vernova, and more.",
+      "pub_date": "2026-12-26T12:00:00Z",
+      "source": "MarketBeat",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/marketbeat-week-review-12-21-120000619.html"
+    },
     {
       "title": "Investors Heavily Search Vistra Corp. (VST): Here is What You Need to Know",
       "summary": "Vistra (VST) has received quite a bit of attention from Zacks.com users lately. Therefore, it is wise to be aware of the facts that can impact the stock's prospects.",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-23T19:19:28Z",
       "source": "Barchart",
       "url": "https://finance.yahoo.com/energy/articles/amazon-just-signed-20-nuclear-191928917.html"
-    },
-    {
-      "title": "Amazon Goes Nuclear: What Its Power Deal Means for Vistra and X-Energy",
-      "summary": "Amazon, Vistra, and X-Energy announced a 20-year power purchase agreement and a proposed 960-megawatt nuclear expansion at Pennsylvania's Beaver Valley plant using small modular reactors.",
-      "pub_date": "2026-12-23T17:50:00Z",
-      "source": "MarketBeat",
-      "url": "https://finance.yahoo.com/energy/articles/amazon-goes-nuclear-power-deal-175000418.html"
     }
   ]
 }

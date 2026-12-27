@@ -1,7 +1,42 @@
 {
   "ticker": "COIN",
-  "generated_at": "2026-12-27T10:54:58.207405+00:00",
+  "generated_at": "2026-12-27T17:42:26.142154+00:00",
   "items": [
+    {
+      "title": "Robinhood's CEO Could Get $17.3 Billion. Buy The Stock?",
+      "summary": "Our recent big story: Chip Limits Reach Trump; Lam Gets 34% From China.",
+      "pub_date": "2026-12-27T15:55:07Z",
+      "source": "Trefis",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/robinhoods-ceo-could-17-3-155507312.html"
+    },
+    {
+      "title": "Not Good: Coinbase Lost an Estimated $80 Million of Corporate Cash to a Bug. Customer Trust Is the Bigger Bill",
+      "summary": "Key TakeawaysCoinbase confirmed on Christmas Day that an attacker used a deposit bug to take company funds, which on-chain trackers put at about $80 million. The estimated loss is about 1% of Coinbase\u2019s cash, but it\u2019s more than the company\u2019s whole third-quarter operating profit.",
+      "pub_date": "2026-12-27T15:52:11Z",
+      "source": "TIKR",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/not-good-coinbase-lost-estimated-155211727.html"
+    },
+    {
+      "title": "Bitcoin Is Down Nearly 19% in a Month. Why Are Ethereum and Dogecoin Holding Up Better Than BTC?",
+      "summary": "A quantum scare, billions in forced liquidations, and heavy ETF outflows hit crypto at once, yet the damage was far from even. One major coin shrugged off most of the pain, and the reason may not be what traders assume.",
+      "pub_date": "2026-12-27T13:01:05Z",
+      "source": "24/7 Wall St.",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-down-nearly-19-month-130105136.html"
+    },
+    {
+      "title": "Bitcoin Was A Smoother Ride Than Chip Stocks For Nearly Half Of 2026 \u2014 But Chips Made The Money",
+      "summary": "Doubts over AI spending gave semiconductor stocks bigger price swings than Bitcoin in early December, according to Coinbase.",
+      "pub_date": "2026-12-27T12:06:11Z",
+      "source": "Stocktwits",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-smoother-ride-chip-stocks-120611279.html"
+    },
+    {
+      "title": "Coinbase\u2019s Christmas Hack \u201cCould Be Costly.\u201d Circle Has 31% of USDC Riding on Coinbase",
+      "summary": "Key TakeawaysCoinbase was hacked on Christmas Day and lost an estimated $80 million to $86 million of corporate cash, mostly in USDC. It says no customer funds were touched.",
+      "pub_date": "2026-12-27T09:57:54Z",
+      "source": "TIKR",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-christmas-hack-could-costly-095754047.html"
+    },
     {
       "title": "COIN Stock To Face First Trading Test Since Christmas Exploit \u2014 Investigator Says Funds Linked To Attack Frozen On Bybit",
       "summary": "Coinbase said attackers used a deposit processing bug to take corporate cash, with no impact on customer funds.",
@@ -22,41 +57,6 @@
       "pub_date": "2026-12-27T04:12:15Z",
       "source": "Investing.com",
       "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-holds-near-49-000-041215645.html"
-    },
-    {
-      "title": "Coinbase Hit by Christmas Day Exploit, Onchain Analysts Estimate Up to $86 Million Taken",
-      "summary": "Coinbase (NASDAQ: $COIN) said on Friday that an attacker exploited a bug in its deposit processing system to take w...",
-      "pub_date": "2026-12-27T04:02:00Z",
-      "source": "CryptoProwl",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-hit-christmas-day-exploit-040200070.html"
-    },
-    {
-      "title": "Coinbase hit by Christmas Day hack via deposit bug",
-      "summary": "Investing.com - Coinbase Global was hit by a Christmas Day cyberattack after hackers exploited a deposit-processing bug to siphon corporate cash, a top company executive said, with Bloomberg citing third-party analysts\u2019 estimating losses at more than $86 million.",
-      "pub_date": "2026-12-26T22:51:26Z",
-      "source": "Investing.com",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-hit-christmas-day-hack-225126772.html"
-    },
-    {
-      "title": "Coinbase Hit as Hackers Take \u2018Small Amount\u2019 of Corporate Cash",
-      "summary": "Coinbase Global Inc. was hacked as attackers exploited a deposit processing bug to take corporate cash, a company executive said.",
-      "pub_date": "2026-12-26T21:42:25Z",
-      "source": "Bloomberg",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-hit-hackers-small-amount-214225156.html"
-    },
-    {
-      "title": "Coinbase Global (COIN) Lost $80 Million In Corporate Cash To A Software Bug",
-      "summary": "Coinbase Global (NasdaqGS:COIN) disclosed a software vulnerability that allowed thieves to steal about US$80 million from corporate cash reserves. The incident involved only Coinbase corporate funds, with the company stating that customer accounts and custodial assets were not touched. Management has begun reviewing internal controls and security protocols after identifying the platform bug that enabled the theft. The corporate cash theft tied to a Coinbase bug is only one piece of what...",
-      "pub_date": "2026-12-26T21:07:49Z",
-      "source": "Simply Wall St.",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-global-coin-lost-80-210749479.html"
-    },
-    {
-      "title": "Analysts See 69% Upside for Coinbase Stock by 2027",
-      "summary": "Coinbase's co-founder insists the facts on the ground look better than the numbers show, yet the stock has been cut in half this year. What would it take for shares to double, and can new businesses beyond trading deliver?",
-      "pub_date": "2026-12-26T16:33:41Z",
-      "source": "24/7 Wall St.",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/analysts-see-69-upside-coinbase-163341998.html"
     }
   ]
 }

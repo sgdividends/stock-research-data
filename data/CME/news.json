@@ -1,6 +1,6 @@
 {
   "ticker": "CME",
-  "generated_at": "2026-12-27T10:54:56.514400+00:00",
+  "generated_at": "2026-12-27T17:42:24.770622+00:00",
   "items": [
     {
       "title": "Morgan Stanley Stock and Other Financials Facing the Next Fed Rate Test",
@@ -38,6 +38,13 @@
       "url": "https://finance.yahoo.com/markets/commodities/articles/bc-lumber-futures-153013717.html"
     },
     {
+      "title": "Key Inflation Metric Hits 3-Year High",
+      "summary": "Overall PCE reading ticked up 3.8% year over year in November, while the core PCE inflation rate rose 3.4%.",
+      "pub_date": "2026-12-24T05:01:00Z",
+      "source": "The Daily Upside",
+      "url": "https://finance.yahoo.com/economy/policy/articles/key-inflation-metric-hits-3-050100519.html"
+    },
+    {
       "title": "CME vs. PayPal: Which Stock Is a Better Buy for 2027?",
       "summary": "CME runs the world's leading derivatives marketplace, while PayPal links 439 million active accounts across about 200 markets.",
       "pub_date": "2026-12-24T03:50:03Z",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-24T01:31:42Z",
       "source": "Stocktwits",
       "url": "https://finance.yahoo.com/economy/policy/articles/trump-says-fed-america-biggest-013142791.html"
-    },
-    {
-      "title": "Markets Shake Off Higher-Than-Expected Inflation Gauge. Stocks Climb.",
-      "summary": "US stocks advanced despite hotter-than-expected PCE inflation, while chipmakers recovered after Donald Trump warned that broad restrictions on advanced AI chip exports could hurt markets and US-China relations.",
-      "pub_date": "2026-12-23T21:03:17Z",
-      "source": "International Business Times",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/markets-shake-off-higher-expected-210317418.html"
     }
   ]
 }
