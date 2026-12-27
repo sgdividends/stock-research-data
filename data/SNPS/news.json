@@ -1,7 +1,14 @@
 {
   "ticker": "SNPS",
-  "generated_at": "2026-12-27T03:53:48.483644+00:00",
+  "generated_at": "2026-12-27T10:56:06.674136+00:00",
   "items": [
+    {
+      "title": "A $9.4 Billion Fund Bought These 3 Stocks Last Quarter",
+      "summary": "Key TakeawaysA $9. 4 billion fund opened new positions in Synopsys and Intuitive Surgical in the third quarter and nearly tripled its stake in Stryker.",
+      "pub_date": "2026-12-26T05:39:53Z",
+      "source": "TIKR",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/9-4-billion-fund-bought-053953763.html"
+    },
     {
       "title": "Stryker (SYK) Detracted Following Integration Noise at Recently Acquired Inari",
       "summary": "Generation Investment Management, an investment management firm, released its third-quarter 2026 investor letter for \u201cGlobal Equity Strategy.\u201d The letter can be downloaded here. The letter examined shifting market leadership and quality companies leveraging AI for lasting growth. The firm noted that its focus on quality businesses had weighed on performance as markets favored companies supplying [\u2026]",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-23T20:20:01Z",
       "source": "Motley Fool",
       "url": "https://finance.yahoo.com/markets/stocks/articles/docusign-vs-synopsys-tech-stock-202001153.html"
-    },
-    {
-      "title": "Synopsys (SNPS) Launches Sentaurus II For Semiconductor R And D",
-      "summary": "Synopsys (NasdaqGS:SNPS) has released Sentaurus II, a new TCAD platform for semiconductor R&D teams, integrating tools from the Ansys acquisition. The system combines GPU-accelerated simulation, agentic workflows, and AI-driven multiphysics analysis across the device to package design flow. Sentaurus II targets bottlenecks in complex chip design and manufacturing by supporting faster, larger scale virtual experiments for process engineers and device modelers. There is more to Synopsys than...",
-      "pub_date": "2026-12-23T20:06:08Z",
-      "source": "Simply Wall St.",
-      "url": "https://finance.yahoo.com/technology/articles/synopsys-snps-launches-sentaurus-ii-200608027.html"
     }
   ]
 }

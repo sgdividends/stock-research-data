@@ -1,7 +1,35 @@
 {
   "ticker": "COIN",
-  "generated_at": "2026-12-27T03:52:44.016959+00:00",
+  "generated_at": "2026-12-27T10:54:58.207405+00:00",
   "items": [
+    {
+      "title": "COIN Stock To Face First Trading Test Since Christmas Exploit \u2014 Investigator Says Funds Linked To Attack Frozen On Bybit",
+      "summary": "Coinbase said attackers used a deposit processing bug to take corporate cash, with no impact on customer funds.",
+      "pub_date": "2026-12-27T07:10:32Z",
+      "source": "Stocktwits",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/coin-stock-face-first-trading-071032995.html"
+    },
+    {
+      "title": "Hackers exploit Coinbase platform bug to steal 'small amount' of corporate cash, exchange says",
+      "summary": "Coinbase says hackers exploited a deposit processing bug to steal corporate cash on Christmas Day, as Jeff Lunglhofer says customer funds were safe.",
+      "pub_date": "2026-12-27T04:15:02Z",
+      "source": "Fox Business",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/hackers-exploit-coinbase-platform-bug-041502807.html"
+    },
+    {
+      "title": "Bitcoin holds near $49,000 as rate outlook, liquidity concerns weigh",
+      "summary": "Investing.com-- Bitcoin held near $49,000 in Asian trading on Sunday, struggling to sustain a move above the $50,000 threshold as investors remained cautious about tightening liquidity, expectations of higher U.S. interest rates and subdued market sentiment.",
+      "pub_date": "2026-12-27T04:12:15Z",
+      "source": "Investing.com",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-holds-near-49-000-041215645.html"
+    },
+    {
+      "title": "Coinbase Hit by Christmas Day Exploit, Onchain Analysts Estimate Up to $86 Million Taken",
+      "summary": "Coinbase (NASDAQ: $COIN) said on Friday that an attacker exploited a bug in its deposit processing system to take w...",
+      "pub_date": "2026-12-27T04:02:00Z",
+      "source": "CryptoProwl",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-hit-christmas-day-exploit-040200070.html"
+    },
     {
       "title": "Coinbase hit by Christmas Day hack via deposit bug",
       "summary": "Investing.com - Coinbase Global was hit by a Christmas Day cyberattack after hackers exploited a deposit-processing bug to siphon corporate cash, a top company executive said, with Bloomberg citing third-party analysts\u2019 estimating losses at more than $86 million.",
@@ -29,34 +57,6 @@
       "pub_date": "2026-12-26T16:33:41Z",
       "source": "24/7 Wall St.",
       "url": "https://finance.yahoo.com/markets/crypto/articles/analysts-see-69-upside-coinbase-163341998.html"
-    },
-    {
-      "title": "How Reliable Is Bitcoin Options Max Pain for Predicting BTC\u2019s Price?",
-      "summary": "Traders fixated on one number before Bitcoin's Christmas options expiry, a level they treat like a magnet for price. Forty-nine minutes before the deadline, the market and that number pointed in very different directions. Which one deserved your trust?",
-      "pub_date": "2026-12-26T16:03:43Z",
-      "source": "24/7 Wall St.",
-      "url": "https://finance.yahoo.com/markets/options/articles/reliable-bitcoin-options-max-pain-160343751.html"
-    },
-    {
-      "title": "Bitcoin\u2019s Support Near $50,000: What Could Break It and What Could Sustain It?",
-      "summary": "Bitcoin touched $50,000 on Christmas and then lost it, even as ETF money returned and record short bets piled up. Thin holiday trading could decide whether buyers finally defend that line or hand it back.",
-      "pub_date": "2026-12-26T15:20:02Z",
-      "source": "24/7 Wall St.",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-support-near-50-000-152002824.html"
-    },
-    {
-      "title": "Coinbase says platform bug let attackers take corporate cash as analysts trace $80M",
-      "summary": "Coinbase said on Friday a patched platform bug let attackers take a small amount of its corporate cash, on the day analysts flagged roughly $80 million in withdrawals from the exchange.\u201cThere was no access to Coinbase systems or accounts. A small amount of Coinbase corporate cash was taken through a ...",
-      "pub_date": "2026-12-26T08:16:00Z",
-      "source": "Cryptonews",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-says-platform-bug-let-081600730.html"
-    },
-    {
-      "title": "Coinbase CEO Brian Armstrong Reveals How Elon Musk, Peter Thiel and Paul Graham Find Startup Ideas",
-      "summary": "Quick Read Coinbase CEO Brian Armstrong shared three ways to generate startup ideas, drawing on the approaches of Elon Musk, Peter Thiel and Y Combinator co-founder Paul Graham. Musk\u2019s strategy starts with an ambitious vision, Thiel\u2019s looks for overlooked opportunities...",
-      "pub_date": "2026-12-25T21:30:05Z",
-      "source": "Benzinga",
-      "url": "https://finance.yahoo.com/small-business/articles/coinbase-ceo-brian-armstrong-reveals-213005693.html"
     }
   ]
 }
