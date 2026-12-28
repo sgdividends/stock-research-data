@@ -1,7 +1,28 @@
 {
   "ticker": "DLR",
-  "generated_at": "2026-12-28T04:18:17.351718+00:00",
+  "generated_at": "2026-12-28T18:25:29.995401+00:00",
   "items": [
+    {
+      "title": "Cipher Digital's Debt Is The Risk Behind Its Leases",
+      "summary": "When a stock loses half its value, most owners assume something broke inside the company. Cipher Digital shares have lost about 50% of their value since late March, while the S&P 500 gained about 18%. Yet over those months the company signed more rent, not less. What grew alongside the leases was the debt Cipher took on to build them, and that debt is the bigger change for anyone who owns the stock now.",
+      "pub_date": "2026-12-28T13:50:05Z",
+      "source": "Trefis",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/cipher-digitals-debt-risk-behind-135005569.html"
+    },
+    {
+      "title": "Equinix Stock And Other AI Data Center Names Facing Higher Rate Pressure",
+      "summary": "AI data centers have become the new battleground for markets just as the Federal Reserve under Kevin Warsh signals a tougher 2027 rate path and investors question how long this rebound in the S&P 500 can last. That mix of expensive money, heavy digital infrastructure spending and fragile confidence could reward the right exposure and punish the wrong one. This article unpacks three stocks that look particularly exposed to this news shift. The three stocks below are just a small sample, and...",
+      "pub_date": "2026-12-28T05:09:31Z",
+      "source": "Simply Wall St.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/equinix-stock-other-ai-data-050931163.html"
+    },
+    {
+      "title": "The AI Sell-Off May Have Gone Too Far: 3 Stocks to Buy and 2 to Avoid for 2027",
+      "summary": "Hyperscaler cloud growth and open credit keep AI infrastructure spending intact for 2027, favoring United Rentals, Dell and MasTec over CoreWeave and Oracle.",
+      "pub_date": "2026-12-27T16:15:00Z",
+      "source": "MarketBeat",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/ai-sell-off-may-gone-161500632.html"
+    },
     {
       "title": "Opinion: There\u2019s \u201c160 Gigawatts of Demand\u201d and Only 43 of Supply, per Dan Ives. Nvidia\u2019s Ceiling Is Power",
       "summary": "Key TakeawaysDan Ives puts AI data center demand at 160 gigawatts against 43 gigawatts of supply, even if 10% to 20% of planned data centers never get built. Power now sets the pace of Nvidia\u2019s growth.",
@@ -36,27 +57,6 @@
       "pub_date": "2026-12-20T10:55:08Z",
       "source": "TIKR",
       "url": "https://finance.yahoo.com/technology/ai/articles/warning-nvidia-40-41-data-105508030.html"
-    },
-    {
-      "title": "3 Data Center REITs to Watch for AI Demand and Funding Risks in 2027",
-      "summary": "EQIX, DLR and IRM lead 2027 data center REIT prospects as AI demand tests capacity, financing and execution.",
-      "pub_date": "2026-12-18T17:12:00Z",
-      "source": "Zacks",
-      "url": "https://finance.yahoo.com/real-estate/articles/3-data-center-reits-watch-171200511.html"
-    },
-    {
-      "title": "Digital Realty vs. Equinix: After a $600 Million Bet on AI Data Centers, Which Is the Better Buy?",
-      "summary": "Digital Realty yields more, but its dividend has been frozen since 2022. Equinix keeps raising its own. Which data center REIT fits you?",
-      "pub_date": "2026-12-17T08:02:44Z",
-      "source": "Barchart",
-      "url": "https://finance.yahoo.com/real-estate/articles/digital-realty-vs-equinix-600-080244063.html"
-    },
-    {
-      "title": "Tuesday\u2019s Top Analyst Dividend Stock Calls From Wall Street: Apple Hospitality REIT, Digital Realty, DTE Energy, Tyson Foods and More",
-      "summary": "Analysts just upgraded eight income stocks, from data centers to beef to refiners, yet one bank warns that REITs already look pricey after their 2026 runs. Which payouts deserve a second look before the next earnings reports?",
-      "pub_date": "2026-12-15T13:51:17Z",
-      "source": "24/7 Wall St.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/tuesday-top-analyst-dividend-stock-135117519.html"
     }
   ]
 }

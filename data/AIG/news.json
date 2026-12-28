@@ -1,7 +1,14 @@
 {
   "ticker": "AIG",
-  "generated_at": "2026-12-28T04:17:51.762006+00:00",
+  "generated_at": "2026-12-28T18:25:08.760025+00:00",
   "items": [
+    {
+      "title": "Should You Buy PepsiCo Stock At A Discount?",
+      "summary": "PepsiCo, the company behind Pepsi, Mountain Dew and SunChips, trades at about 18 times its earnings over the past year, while the middle company in the S&P 500 trades at about 22 times. That discount comes with sales and profit both rising, yet the stock returned only about 3% over the past year with dividends counted, against about 9% for the S&P 500. So is PepsiCo a sound business the market has overlooked, or a fair price for one whose growth has stalled.",
+      "pub_date": "2026-12-28T17:30:23Z",
+      "source": "Trefis",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/buy-pepsico-stock-discount-173023516.html"
+    },
     {
       "title": "CB's Proposed ASSA Deal to Expand Overseas General Insurance Business",
       "summary": "Chubb's proposed $1.2 billion ASSA deal would expand its Central American reach, with management expecting an immediate EPS boost after closing.",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-17T16:36:00Z",
       "source": "Zacks",
       "url": "https://finance.yahoo.com/markets/stocks/articles/zurichs-partnership-sixth-street-expands-163600336.html"
-    },
-    {
-      "title": "Travelers' Technology Investments Strengthen Cyber Insurance Business",
-      "summary": "TRV uses AI tools and cyber risk services to improve underwriting and help control claims costs as cyber threats drive demand.",
-      "pub_date": "2026-12-17T16:33:00Z",
-      "source": "Zacks",
-      "url": "https://finance.yahoo.com/technology/ai/articles/travelers-technology-investments-strengthen-cyber-163300190.html"
     }
   ]
 }
