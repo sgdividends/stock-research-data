@@ -1,62 +1,62 @@
 {
   "ticker": "COIN",
-  "generated_at": "2026-12-29T11:56:03.001732+00:00",
+  "generated_at": "2026-12-29T19:33:06.980179+00:00",
   "items": [
     {
-      "title": "Robinhood Stock Is Riskier Than Its Record Quarter Looks",
-      "summary": "If you own Robinhood Markets, its October report probably looked like the good part of the story, with record revenue of about $1.4 billion for the quarter that ended in September. That record came as customers traded more stocks and options and borrowed more than ever. The biggest thing that could go wrong for the stock is the reverse, a stretch when those same customers trade and borrow less. The stock's own history shows how hard that kind of turn can hit holders.",
-      "pub_date": "2026-12-29T11:29:27Z",
-      "source": "Trefis",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/robinhood-stock-riskier-record-quarter-112927481.html"
-    },
-    {
-      "title": "Coinbase\u2019s Christmas Day Theft Followed 340 Tests at Other Exchanges, BitOK Says",
-      "summary": "The analytics firm estimates that $87.56 million was taken, while Coinbase, which has fixed the bug and says no customer funds were affected, has briefed other exchanges.",
-      "pub_date": "2026-12-29T09:30:07Z",
-      "source": "Unchained",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-christmas-day-theft-followed-093007074.html"
-    },
-    {
-      "title": "Holiday Glitch Reportedly Cost Coinbase Nearly $86M In Corporate Funds",
-      "summary": "A Christmas Day deposit-processing flaw at Coinbase enabled attackers to reportedly drain roughly $86 million in company assets without touching client balances, WSJ reported.",
-      "pub_date": "2026-12-29T00:24:45Z",
-      "source": "Stocktwits",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/holiday-glitch-reportedly-cost-coinbase-002445514.html"
-    },
-    {
-      "title": "He Rolls His $900,000 401(k) Into an App at 66 and Hands the Trading to an AI Agent. The Fine Print Says Nobody Answers for Its Losses",
-      "summary": "A retiree flips on a brokerage app's AI trading agent, and the fine print quietly moves every loss onto him. Then a single paperwork error could hand the IRS, Social Security, and Medicare a bigger bite than any market crash.",
-      "pub_date": "2026-12-28T22:39:31Z",
-      "source": "24/7 Wall St.",
-      "url": "https://finance.yahoo.com/markets/options/articles/rolls-900-000-401-k-223931078.html"
-    },
-    {
-      "title": "Coinbase downplays Christmas Day theft as crypto sleuths peg haul at $86M",
-      "summary": "Shares of Coinbase sank 4% to $97.63 shortly after noon Monday on the first trading day since the holiday heist.",
-      "pub_date": "2026-12-28T18:52:19Z",
-      "source": "NY Post",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-downplays-christmas-day-theft-185219662.html"
-    },
-    {
-      "title": "Coinbase Cratered 57% From Above $250 And I Still Can\u2019t Stop Buying the Wreck",
-      "summary": "Shares have lost more than half their value, analysts are downgrading, and profits lean on paper gains. So why does one investor keep hitting the buy button on every new low? The answer hides in a revenue stream that ignores crypto prices.",
-      "pub_date": "2026-12-28T17:23:38Z",
-      "source": "24/7 Wall St.",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-cratered-57-above-250-172338229.html"
-    },
-    {
-      "title": "Coinbase Hacker Tested Kraken and KuCoin Before $87.5 Million Theft",
-      "summary": "The Coinbase hacker tested deposits at Kraken and KuCoin before an $87.56 million theft, a new BitOK report finds.",
-      "pub_date": "2026-12-28T17:18:17Z",
+      "title": "Judge Shakes Hyperliquid's America Plan, But There's One Unexpected Upside",
+      "summary": "A US judge blocked stock perps and HYPE fell. See why Hyperliquid's America plan is in doubt, and where it could gain.",
+      "pub_date": "2026-12-29T18:28:52Z",
       "source": "BeInCrypto",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-hacker-tested-kraken-kucoin-171817805.html"
+      "url": "https://finance.yahoo.com/markets/crypto/articles/judge-shakes-hyperliquids-america-plan-182852734.html"
     },
     {
-      "title": "Why Nvidia, Intel, and crypto stocks are sliding as chip standoff 'gets ugly'",
-      "summary": "With tougher U.S. chip export restrictions to China set to take effect January 1, shares of Nvidia (NVDA), Intel (INTC), Strategy (MSTR), Coinbase (COIN), Robinhood (HOOD), Carnival (CCL), Royal Caribbean (RCL), and United Airlines (UAL) are sliding while MP Materials (MP) surges on rare earth fears \u2014 putting the year-end Santa Claus rally at risk.",
-      "pub_date": "2026-12-28T16:58:21Z",
-      "source": "Yahoo Finance Video",
-      "url": "https://finance.yahoo.com/video/why-nvidia-intel-and-crypto-stocks-are-sliding-as-chip-standoff-gets-ugly-165821284.html"
+      "title": "Bitcoin's 45% crash may be masking an even bigger threat to crypto",
+      "summary": "The crypto trade that was supposed to bring institutional money pouring in is suddenly looking like a career-threatening investment.",
+      "pub_date": "2026-12-29T18:03:53Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/crypto/article/bitcoins-45-crash-may-be-masking-an-even-bigger-threat-to-crypto-180353214.html"
+    },
+    {
+      "title": "Court Halts Single-Stock Perp Trading on Kalshi, Coinbase",
+      "summary": "A New York federal judge temporarily blocked trading of single-stock \u201cperpetual\u201d futures on Kalshi Inc., Coinbase Global Inc. and Kraken-owned Bitnomial.",
+      "pub_date": "2026-12-29T17:58:09Z",
+      "source": "Bloomberg",
+      "url": "https://finance.yahoo.com/markets/options/articles/court-halts-single-stock-perp-175809992.html"
+    },
+    {
+      "title": "US Judge Blocks Coinbase and Kalshi Stock Perpetuals Weeks After Launch",
+      "summary": "A US judge blocked stock perpetuals at Coinbase, Kalshi, and Bitnomial. The CFTC has seven days to comply.",
+      "pub_date": "2026-12-29T17:30:49Z",
+      "source": "BeInCrypto",
+      "url": "https://finance.yahoo.com/markets/options/articles/us-judge-blocks-coinbase-kalshi-173049253.html"
+    },
+    {
+      "title": "The 5 Worst Hedge Fund Bets of 2026",
+      "summary": "Even seasoned investors had their judgment tested in October. A selloff in technology stocks and political shocks abroad created a demanding market for hedge funds across different investing styles, according to Bloomberg. Moments like these show why a falling stock is rarely a simple call, whether to buy more, wait or walk away. So how [\u2026]",
+      "pub_date": "2026-12-29T16:42:53Z",
+      "source": "Insider Monkey",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/5-worst-hedge-fund-bets-164253707.html"
+    },
+    {
+      "title": "Wall Street Downgraded Coinbase Right After It Landed a Bank Charter. I\u2019m Buying",
+      "summary": "Two major firms slashed their targets within days of a landmark federal approval, and one investor responded by buying more. Three overlooked numbers explain why he thinks Wall Street is staring at the wrong part of the business.",
+      "pub_date": "2026-12-29T15:45:57Z",
+      "source": "24/7 Wall St.",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/wall-street-downgraded-coinbase-landed-154557965.html"
+    },
+    {
+      "title": "Coinbase shares barely budge after reported $86 million theft",
+      "summary": "Coinbase Global Inc (NASDAQ:COIN) shares held relatively steady on Tuesday, slipping 1% to $97.44 after the cryptocurrency exchange confirmed attackers exploited a bug in its platform to steal company funds on Christmas Day. The attackers used at least 40 wallets to withdraw more than $86...",
+      "pub_date": "2026-12-29T15:26:00Z",
+      "source": "Proactive",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-shares-barely-budge-reported-152600880.html"
+    },
+    {
+      "title": "Robinhood Fell 33.5% in 2026 as Customers Poured In $82.4 Billion: Sell, or Load Up?",
+      "summary": "Key TakeawaysRobinhood shares are down 33. 5% in 2026, trailing Interactive Brokers\u2019 23.",
+      "pub_date": "2026-12-29T15:22:19Z",
+      "source": "TIKR",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/robinhood-fell-33-5-2026-152219357.html"
     }
   ]
 }

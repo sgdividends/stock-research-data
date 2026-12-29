@@ -1,7 +1,14 @@
 {
   "ticker": "IBM",
-  "generated_at": "2026-12-29T11:56:19.742848+00:00",
+  "generated_at": "2026-12-29T19:33:36.209322+00:00",
   "items": [
+    {
+      "title": "Wall St slips as AI jitters, rising yields curb risk appetite",
+      "summary": "By Purvi Agarwal and Anjana Jayakrishnan Nair Dec 29 (Reuters) - Wall Street's main indexes fell on Tuesday, with tech megacaps leading declines as nervousness over the AI trade was compounded by",
+      "pub_date": "2026-12-29T17:09:03Z",
+      "source": "Reuters",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-set-muted-open-133414180.html"
+    },
     {
       "title": "Jim Cramer calls major tech stock a 'buy, buy, buy'",
       "summary": "Cramer defers to Josh Brown on IBM, who says Big Blue is a quantum, cybersecurity, and AI implementation play.",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-28T13:10:26Z",
       "source": "Trefis",
       "url": "https://finance.yahoo.com/markets/stocks/articles/accenture-says-currency-alone-lowered-131026558.html"
-    },
-    {
-      "title": "The Quantum Industry\u2019s Scouring the Moon for Helium-3",
-      "summary": "Helium has gotten dramatically more expensive, nearly doubling from 2019 to its 2024 peak, and the Iran war pushed prices up again this year.",
-      "pub_date": "2026-12-28T05:01:00Z",
-      "source": "The Daily Upside",
-      "url": "https://finance.yahoo.com/energy/articles/quantum-industry-scouring-moon-helium-050100669.html"
     }
   ]
 }

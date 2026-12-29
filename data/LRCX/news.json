@@ -1,7 +1,42 @@
 {
   "ticker": "LRCX",
-  "generated_at": "2026-12-29T11:56:25.333114+00:00",
+  "generated_at": "2026-12-29T19:33:45.192133+00:00",
   "items": [
+    {
+      "title": "ASML Is Down 30% From Its June High. What Will It Take to Get Back to $1,950?",
+      "summary": "Key TakeawaysASML is down 30% from its June 30 high after AI-chip selloffs that hit Applied Materials and Lam Research even harder. Over the same months, ASML raised its 2026 outlook and posted record sales.",
+      "pub_date": "2026-12-29T16:21:01Z",
+      "source": "TIKR",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/asml-down-30-june-high-162101221.html"
+    },
+    {
+      "title": "Is It Worth Investing in Lam Research (LRCX) Based on Wall Street's Bullish Views?",
+      "summary": "The average brokerage recommendation (ABR) for Lam Research (LRCX) is equivalent to a Buy. The overly optimistic recommendations of Wall Street analysts make the effectiveness of this highly sought-after metric questionable. So, is it worth buying the stock?",
+      "pub_date": "2026-12-29T13:30:04Z",
+      "source": "Zacks",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/worth-investing-lam-research-lrcx-133004019.html"
+    },
+    {
+      "title": "Which corners of tech sector look best positioned to outperform in 2027?",
+      "summary": "Investing.com -- The best-positioned corners for 2027 look like AI bottleneck suppliers (memory, networking, optical, connectors) and cybersecurity/enterprise software. Valuation and capex risk separate them. This is a data-backed read, not a forecast. Screener values below are snapshots and may lag live prices (as of Dec 29, 2026).",
+      "pub_date": "2026-12-29T13:17:37Z",
+      "source": "Investing.com",
+      "url": "https://finance.yahoo.com/technology/articles/corners-tech-sector-look-best-131737512.html"
+    },
+    {
+      "title": "China Is on Track for Record Chip-Tool Imports in 2026, per SemiAnalysis. That Could Make ASML\u2019s 2027 Drop Steeper",
+      "summary": "Key TakeawaysSemiAnalysis says China\u2019s 2026 chipmaking-tool imports have already passed 2025\u2019s total for the same point in the year and are on track for a record, just as the MATCH Act heads into law. ASML (ASML:NASDAQ)\u2018s analysts still expect 29% revenue growth in 2027.",
+      "pub_date": "2026-12-29T12:48:53Z",
+      "source": "TIKR",
+      "url": "https://finance.yahoo.com/technology/articles/china-track-record-chip-tool-124853352.html"
+    },
+    {
+      "title": "Applied Materials Is Having Its Worst Quarter Since 2001",
+      "summary": "Record revenue, record earnings and a raised forecast still could not stop the selling. With a new China export bill looming and one close deciding its place in history, the real question is what the market sees that the income statement does not.",
+      "pub_date": "2026-12-29T12:43:43Z",
+      "source": "24/7 Wall St.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/applied-materials-having-worst-quarter-124343984.html"
+    },
     {
       "title": "Can KLA Stock Bounce Off Its Shaky Support?",
       "summary": "KLA stock closed at about $139 on Thursday, less than half its June peak of about $302. That puts it back in the price range where its big rally of early 2026 began. So you want to know whether this price can hold again, and what you could make if it does.",
@@ -22,41 +57,6 @@
       "pub_date": "2026-12-28T15:15:05Z",
       "source": "Trefis",
       "url": "https://finance.yahoo.com/markets/stocks/articles/much-nvidia-stock-too-much-151505399.html"
-    },
-    {
-      "title": "Update: Shares of US Chipmakers Fall, Rare Earth Stocks Rise Premarket as Trump to Allow Export Controls Modernization Act to Become Law",
-      "summary": "(Updates with additional context in the second paragraph and details about rare earth stocks in the",
-      "pub_date": "2026-12-28T14:12:03Z",
-      "source": "MT Newswires",
-      "url": "https://finance.yahoo.com/technology/articles/shares-us-chipmakers-fall-rare-141203027.html"
-    },
-    {
-      "title": "Trump Lets the Chip Bill Pass, Warns China Will \u201cGreatly Accelerate Their Chipmaking.\u201d Nvidia\u2019s China Sales Aren\u2019t Coming Back",
-      "summary": "Key TakeawaysPresident Trump said he won\u2019t sign the Export Controls Modernization Act but will let it become law, and warned China will \u201cgreatly accelerate\u201d its own chipmaking. Nvidia\u2019s China data center sales should be treated as gone for good, but Nvidia and AMD already grow without them.",
-      "pub_date": "2026-12-28T10:33:16Z",
-      "source": "TIKR",
-      "url": "https://finance.yahoo.com/technology/articles/trump-lets-chip-bill-pass-103316355.html"
-    },
-    {
-      "title": "Broadcom Stock and 2 AI Chip Picks Riding The Next Hardware Buildout",
-      "summary": "AI hardware has moved from buzzword to real capital spending, just as global trade rules are being rewritten by courts, tariffs and fragile truces. That mix of stronger merchandise trade forecasts and shifting protectionism is creating winners and complicating life for others. This article walks through three large, financially solid stocks from an AI Hardware and Semiconductor Beneficiaries screener that appear exposed to these cross currents, and explains how the same headlines can shape...",
-      "pub_date": "2026-12-27T15:08:37Z",
-      "source": "Simply Wall St.",
-      "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-stock-2-ai-chip-150837510.html"
-    },
-    {
-      "title": "Lam Research Is Down 10% in a Week. What Will It Take to Get LRCX Stock Back to $195?",
-      "summary": "Key TakeawaysLam Research (LRCX) fell 10. 3% in the week through Dec.",
-      "pub_date": "2026-12-25T15:20:56Z",
-      "source": "TIKR",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/lam-research-down-10-week-152056476.html"
-    },
-    {
-      "title": "Buy the Dip? Lam Research Is 59% Off Its High at 15 Times Forward Earnings",
-      "summary": "Lam Research has tumbled from its June peak, yet the damage looks very different depending on where you start counting. A record quarter, a looming China tool list, and one unanswered question about service revenue complicate the bargain case.",
-      "pub_date": "2026-12-25T13:36:04Z",
-      "source": "24/7 Wall St.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/buy-dip-lam-research-59-133604888.html"
     }
   ]
 }
