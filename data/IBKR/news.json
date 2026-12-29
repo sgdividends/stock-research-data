@@ -1,7 +1,14 @@
 {
   "ticker": "IBKR",
-  "generated_at": "2026-12-28T18:25:48.537720+00:00",
+  "generated_at": "2026-12-29T02:44:15.115121+00:00",
   "items": [
+    {
+      "title": "SCHW vs IBKR: revenue trends, valuations, and a pairs trade thesis",
+      "summary": "Investing.com -- On the numbers pulled today, Charles Schwab (SCHW) looks like the better value. Interactive Brokers (IBKR) looks like the better grower, and the market already charges for that. Prices are as of Dec 28, 2026, 12:35 PM EST.",
+      "pub_date": "2026-12-28T18:28:08Z",
+      "source": "Investing.com",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/schw-vs-ibkr-revenue-trends-182808569.html"
+    },
     {
       "title": "Can Robinhood Really Reach $1 Trillion in Customer Assets?",
       "summary": "Robinhood is closing in on $400 billion in platform assets, but one of its two growth engines sits entirely outside its control. Before trusting a 2030 forecast, see which engine matters more and what Schwab and Interactive Brokers reveal.",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-22T12:43:00Z",
       "source": "Zacks",
       "url": "https://finance.yahoo.com/markets/stocks/articles/hoods-ai-trading-push-offset-124300665.html"
-    },
-    {
-      "title": "Robinhood's AI Trading Expansion: Growth Driver or Regulatory Risk?",
-      "summary": "HOOD's AI trading expansion could boost customer engagement and transaction revenues, but regulatory and execution risks may complicate growth.",
-      "pub_date": "2026-12-21T16:23:00Z",
-      "source": "Zacks",
-      "url": "https://finance.yahoo.com/technology/ai/articles/robinhoods-ai-trading-expansion-growth-162300816.html"
     }
   ]
 }

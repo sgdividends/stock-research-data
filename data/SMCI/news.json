@@ -1,7 +1,14 @@
 {
   "ticker": "SMCI",
-  "generated_at": "2026-12-28T18:26:17.446854+00:00",
+  "generated_at": "2026-12-29T02:44:37.529200+00:00",
   "items": [
+    {
+      "title": "Update: US Equities Fall on China Chip Export Curbs, Cuba Strike",
+      "summary": "(Updates with index changes.) US equities fell Monday amid concerns about tighter controls over a",
+      "pub_date": "2026-12-28T21:56:45Z",
+      "source": "MT Newswires",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/us-equities-fall-china-chip-215645713.html"
+    },
     {
       "title": "Super Micro Falls 4% as Trump Lets Chip Bill Become Law: \u201cBad and Dangerous\u201d",
       "summary": "Key TakeawaysSuper Micro Computer shares fell 4% after President Trump said he would let a bill tightening AI chip exports to China become law. The law\u2019s location checks, remote-access rules and tougher penalties fall on server builders like Super Micro and Dell Technologies.",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-28T12:46:42Z",
       "source": "Trefis",
       "url": "https://finance.yahoo.com/markets/stocks/articles/super-micro-stock-fell-sales-124642398.html"
-    },
-    {
-      "title": "US Strike On Cuba Weighs On Stocks \u2014 NVDA, SMCI, MSFT, SKHY In Focus",
-      "summary": "Oil prices recovered from early losses and traded higher on Monday amid developments in U.S.-Iran diplomatic efforts.",
-      "pub_date": "2026-12-28T11:19:29Z",
-      "source": "Stocktwits",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/us-strike-cuba-weighs-stocks-111929441.html"
     }
   ]
 }

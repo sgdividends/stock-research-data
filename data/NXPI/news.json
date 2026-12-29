@@ -1,7 +1,14 @@
 {
   "ticker": "NXPI",
-  "generated_at": "2026-12-28T18:26:06.531789+00:00",
+  "generated_at": "2026-12-29T02:44:28.039902+00:00",
   "items": [
+    {
+      "title": "NXPI vs QCOM: value and growth compared",
+      "summary": "Investing.com -- Qualcomm Incorporated (QCOM) screens as the cheaper stock, while NXP Semiconductors NV (NXPI) is the faster grower. The value gap is wide on trailing numbers and nearly disappears on forward P/E. Prices are as of Dec 28, 2026, 1:41 PM EST. Multiples carry the dates shown.",
+      "pub_date": "2026-12-28T19:13:21Z",
+      "source": "Investing.com",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nxpi-vs-qcom-value-growth-191321912.html"
+    },
     {
       "title": "Should You Sell Texas Instruments Stock Now?",
       "summary": "If you've owned Texas Instruments for years and plan to retire soon, it has been a good year. $100,000 in the stock a year ago is worth about $169,000 today, counting dividends. Most owners would say you don't sell a winner. For someone about to live on this money, it depends on when you'll spend it, because a good stock can still be wrong for money you need soon.",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-18T13:53:00Z",
       "source": "Zacks",
       "url": "https://finance.yahoo.com/technology/articles/stms-lumiere-almae-deal-strengthen-135300455.html"
-    },
-    {
-      "title": "Arm Holdings (ARM) Backs Open Source AI Hardware Standard For Robotics",
-      "summary": "Arm Holdings (NasdaqGS:ARM) and Anthropic have introduced an open source Model Hardware Standard for AI-focused robotics and industrial systems. The Model Hardware Standard is backed by partners including AWS and NXP Semiconductors, targeting easier deployment of AI in physical machines. Arm plans to open source reference designs under the standard so hardware makers can align chips and boards to common AI requirements. The new Model Hardware Standard for robotics arrives alongside other...",
-      "pub_date": "2026-12-17T23:16:29Z",
-      "source": "Simply Wall St.",
-      "url": "https://finance.yahoo.com/technology/ai/articles/arm-holdings-arm-backs-open-231629441.html"
     }
   ]
 }
