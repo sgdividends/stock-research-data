@@ -1,13 +1,20 @@
 {
   "ticker": "COIN",
-  "generated_at": "2026-12-29T02:43:54.696969+00:00",
+  "generated_at": "2026-12-29T11:56:03.001732+00:00",
   "items": [
     {
-      "title": "Crypto had a terrible year. Wall Street is pushing ahead anyway.",
-      "summary": "Crypto investors are nursing heavy losses heading into 2027. But some of the biggest names on Wall Street and in the digital asset industry are still pressing ahead with plans to meld traditional finance with crypto.",
-      "pub_date": "2026-12-28T16:47:56Z",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/crypto/article/crypto-had-a-terrible-year-wall-street-is-pushing-ahead-anyway-164756022.html"
+      "title": "Robinhood Stock Is Riskier Than Its Record Quarter Looks",
+      "summary": "If you own Robinhood Markets, its October report probably looked like the good part of the story, with record revenue of about $1.4 billion for the quarter that ended in September. That record came as customers traded more stocks and options and borrowed more than ever. The biggest thing that could go wrong for the stock is the reverse, a stretch when those same customers trade and borrow less. The stock's own history shows how hard that kind of turn can hit holders.",
+      "pub_date": "2026-12-29T11:29:27Z",
+      "source": "Trefis",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/robinhood-stock-riskier-record-quarter-112927481.html"
+    },
+    {
+      "title": "Coinbase\u2019s Christmas Day Theft Followed 340 Tests at Other Exchanges, BitOK Says",
+      "summary": "The analytics firm estimates that $87.56 million was taken, while Coinbase, which has fixed the bug and says no customer funds were affected, has briefed other exchanges.",
+      "pub_date": "2026-12-29T09:30:07Z",
+      "source": "Unchained",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-christmas-day-theft-followed-093007074.html"
     },
     {
       "title": "Holiday Glitch Reportedly Cost Coinbase Nearly $86M In Corporate Funds",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-28T16:58:21Z",
       "source": "Yahoo Finance Video",
       "url": "https://finance.yahoo.com/video/why-nvidia-intel-and-crypto-stocks-are-sliding-as-chip-standoff-gets-ugly-165821284.html"
-    },
-    {
-      "title": "PayPal Stock Looks Cheap, But Its Checkout Is Stuck",
-      "summary": "Most people who own PayPal stock today see a cheap company in the middle of a turnaround. The newer parts of that turnaround are growing, but payments through the PayPal button that shoppers click at checkout, the business PayPal was built on, have grown only 1% to 2% for four straight quarters. That slow checkout growth is the number a holder should watch. The company expects the same pace through the end of 2026, and its own plan for faster growth does not count on a full recovery.",
-      "pub_date": "2026-12-28T16:30:04Z",
-      "source": "Trefis",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/paypal-stock-looks-cheap-checkout-163004816.html"
     }
   ]
 }

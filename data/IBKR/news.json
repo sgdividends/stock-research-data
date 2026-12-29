@@ -1,7 +1,14 @@
 {
   "ticker": "IBKR",
-  "generated_at": "2026-12-29T02:44:15.115121+00:00",
+  "generated_at": "2026-12-29T11:56:19.585402+00:00",
   "items": [
+    {
+      "title": "Robinhood Stock Is Riskier Than Its Record Quarter Looks",
+      "summary": "If you own Robinhood Markets, its October report probably looked like the good part of the story, with record revenue of about $1.4 billion for the quarter that ended in September. That record came as customers traded more stocks and options and borrowed more than ever. The biggest thing that could go wrong for the stock is the reverse, a stretch when those same customers trade and borrow less. The stock's own history shows how hard that kind of turn can hit holders.",
+      "pub_date": "2026-12-29T11:29:27Z",
+      "source": "Trefis",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/robinhood-stock-riskier-record-quarter-112927481.html"
+    },
     {
       "title": "SCHW vs IBKR: revenue trends, valuations, and a pairs trade thesis",
       "summary": "Investing.com -- On the numbers pulled today, Charles Schwab (SCHW) looks like the better value. Interactive Brokers (IBKR) looks like the better grower, and the market already charges for that. Prices are as of Dec 28, 2026, 12:35 PM EST.",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-22T14:51:04Z",
       "source": "TIKR",
       "url": "https://finance.yahoo.com/markets/stocks/articles/robinhood-soars-12-week-opens-145104191.html"
-    },
-    {
-      "title": "Can HOOD's AI Trading Push Offset Crypto Weakness & Regulatory Risks?",
-      "summary": "Robinhood's AI trading push could diversify revenue, but crypto weakness, legal risks and uncertain monetization challenge its growth story.",
-      "pub_date": "2026-12-22T12:43:00Z",
-      "source": "Zacks",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/hoods-ai-trading-push-offset-124300665.html"
     }
   ]
 }

@@ -1,7 +1,14 @@
 {
   "ticker": "IBM",
-  "generated_at": "2026-12-29T02:44:15.202288+00:00",
+  "generated_at": "2026-12-29T11:56:19.742848+00:00",
   "items": [
+    {
+      "title": "Jim Cramer calls major tech stock a 'buy, buy, buy'",
+      "summary": "Cramer defers to Josh Brown on IBM, who says Big Blue is a quantum, cybersecurity, and AI implementation play.",
+      "pub_date": "2026-12-29T04:07:00Z",
+      "source": "TheStreet",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-calls-major-tech-040700907.html"
+    },
     {
       "title": "What Could The U.S. Equity Stake Mean For IBM (IBM) Quantum Plans?",
       "summary": "On 28 December 2026, International Business Machines (NYSE:IBM) disclosed that the U.S. government had taken an equity stake in a new quantum computing venture. The investment uses CHIPS Act funding that is part of a broader 2026 expansion of federal exposure to advanced technology companies. The government equity position is tied to IBM's quantum computing roadmap and is expected to involve public private research collaboration and program oversight. The U.S. government equity stake in...",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-28T05:01:00Z",
       "source": "The Daily Upside",
       "url": "https://finance.yahoo.com/energy/articles/quantum-industry-scouring-moon-helium-050100669.html"
-    },
-    {
-      "title": "Not IonQ. Not Rigetti. This Is the Quantum Stock I'd Buy for 2027 and Beyond.",
-      "summary": "IonQ and Rigetti offer pure bets on quantum computing, but I think IBM gives investors a real shot at the quantum payoff without betting the whole company on it.",
-      "pub_date": "2026-12-28T02:20:02Z",
-      "source": "Motley Fool",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/not-ionq-not-rigetti-quantum-022002643.html"
     }
   ]
 }
