@@ -1,6 +1,6 @@
 {
   "ticker": "XYZ",
-  "generated_at": "2026-12-29T19:34:30.551653+00:00",
+  "generated_at": "2026-12-30T01:07:48.649128+00:00",
   "items": [
     {
       "title": "Some of the wildest stuff tech CEOs said in 2026",
@@ -8,6 +8,13 @@
       "pub_date": "2026-12-29T13:00:00Z",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/technology/article/some-of-the-wildest-stuff-tech-ceos-said-in-2026-130000229.html"
+    },
+    {
+      "title": "Polygon Tops $1 Trillion in Stablecoin Transfers in Record 2026",
+      "summary": "Polygon, the blockchain network behind the POL (CRYPTO: $POL) token, moved more than $1 trillion in stablecoins in ...",
+      "pub_date": "2026-12-29T22:28:00Z",
+      "source": "CryptoProwl",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/polygon-tops-1-trillion-stablecoin-222800981.html"
     },
     {
       "title": "Is Block (XYZ) a Solid Growth Stock? 3 Reasons to Think \"Yes\"",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-26T23:07:33Z",
       "source": "Simply Wall St.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/learn-why-bull-case-block-230733053.html"
-    },
-    {
-      "title": "Coinbase Hit as Hackers Take \u2018Small Amount\u2019 of Corporate Cash",
-      "summary": "Coinbase Global Inc. was hacked as attackers exploited a deposit processing bug to take corporate cash, a company executive said.",
-      "pub_date": "2026-12-26T21:42:25Z",
-      "source": "Bloomberg",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-hit-hackers-small-amount-214225156.html"
     }
   ]
 }

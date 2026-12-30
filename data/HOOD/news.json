@@ -1,7 +1,21 @@
 {
   "ticker": "HOOD",
-  "generated_at": "2026-12-29T19:33:33.305327+00:00",
+  "generated_at": "2026-12-30T01:06:57.652841+00:00",
   "items": [
+    {
+      "title": "Judge temporarily halts stock perpetuals, finding Trump's CFTC likely overstepped",
+      "summary": "Judge halts CFTC approval of single-stock perpetuals at Coinbase, Kalshi, and Bitnomial.",
+      "pub_date": "2026-12-29T20:13:01Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/article/judge-temporarily-halts-stock-perpetuals-finding-trumps-cftc-likely-overstepped-201301713.html"
+    },
+    {
+      "title": "Coinbase's Estimated $86 Million Theft Is A Small Bill",
+      "summary": "If you own Coinbase Global stock, the Christmas Day theft probably feels like the news that matters. Coinbase's chief security officer said a bug let hackers siphon corporate cash from the exchange. An outside estimate puts the loss at about $86 million, though Coinbase hasn't given a figure. That is real money, but it comes to about a fifth of the cash the business brought in from operations in the single quarter that ended in September. For an owner, the bigger question is bitcoin, because Coi",
+      "pub_date": "2026-12-29T19:56:49Z",
+      "source": "Trefis",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/coinbases-estimated-86-million-theft-195649133.html"
+    },
     {
       "title": "Bitcoin's 45% crash may be masking an even bigger threat to crypto",
       "summary": "The crypto trade that was supposed to bring institutional money pouring in is suddenly looking like a career-threatening investment.",
@@ -43,20 +57,6 @@
       "pub_date": "2026-12-28T22:39:31Z",
       "source": "24/7 Wall St.",
       "url": "https://finance.yahoo.com/markets/options/articles/rolls-900-000-401-k-223931078.html"
-    },
-    {
-      "title": "'Nice looking guy' Robinhood's Vlad Tenev Gets Trump's Praise as CEO Calls Trump Accounts 'Most Powerful' Charitable Giving Vehicle",
-      "summary": "Quick Read President Donald Trump praised Robinhood CEO Vlad Tenev as the company promotes Trump Accounts, a new savings program designed to give eligible children a financial head start through investment accounts. Tenev described the accounts as a powerful charitable-giving...",
-      "pub_date": "2026-12-28T22:30:04Z",
-      "source": "Benzinga",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/nice-looking-guy-robinhoods-vlad-223004258.html"
-    },
-    {
-      "title": "Semiconductor stocks just had their wildest year since the dot-com bust",
-      "summary": "Volatility has been the name of the game for chips stocks this year.",
-      "pub_date": "2026-12-28T20:45:55Z",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/article/semiconductor-stocks-just-had-their-wildest-year-since-the-dot-com-bust-204555033.html"
     }
   ]
 }

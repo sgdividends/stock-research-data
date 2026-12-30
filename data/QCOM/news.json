@@ -1,7 +1,14 @@
 {
   "ticker": "QCOM",
-  "generated_at": "2026-12-29T19:34:05.293410+00:00",
+  "generated_at": "2026-12-30T01:07:29.190512+00:00",
   "items": [
+    {
+      "title": "Qualcomm Looks Cheap at 13x, Until You Strip Out the Tax Benefit",
+      "summary": "The case for buying Qualcomm stock usually starts with its price. On the surface, Qualcomm trades at about 13 times trailing GAAP profit, well below the S&P 500 median of about 22 times. However, a one-off $5.7 billion tax benefit accounts for nearly all of that gap - stripping it out puts the normalized GAAP multiple near 22 times, while Non-GAAP earnings imply a more modest 15.6 times. With operating profit sliding for three straight quarters, buying here is less a deep-value discount and more",
+      "pub_date": "2026-12-29T19:22:35Z",
+      "source": "Trefis",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/qualcomm-looks-cheap-13x-until-192235922.html"
+    },
     {
       "title": "Arm Holdings Is Down 59% From Its June High. What Will It Take to Get Back to $450?",
       "summary": "Key TakeawaysArm Holdings is down 59% from its June high as the AI chip trade unwound, a steeper fall than Nvidia\u2019s or Qualcomm\u2019s. Revenue still grew 27% in the September quarter, but weak smartphone royalties and a short seller\u2019s claims about SoftBank Group\u2019s role in Arm\u2019s revenue added to the pressure.",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-28T15:40:05Z",
       "source": "Trefis",
       "url": "https://finance.yahoo.com/markets/stocks/articles/ceo-reversal-could-nvidia-stock-154005431.html"
-    },
-    {
-      "title": "Qualcomm Owners Should Worry More About Phones Than Apple",
-      "summary": "Apple's move away from Qualcomm's modem chips looks like the obvious danger for Qualcomm stock. Yet on its November 4 call, management said that change is fully built into how it plans the business. It also named a second pressure, memory chip prices weighing on the size of the phone market. Phones are still Qualcomm's biggest chip business, so we think a smaller phone market is the larger risk to the stock.",
-      "pub_date": "2026-12-28T14:00:13Z",
-      "source": "Trefis",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/qualcomm-owners-worry-more-phones-140013862.html"
     }
   ]
 }

@@ -1,7 +1,21 @@
 {
   "ticker": "CBOE",
-  "generated_at": "2026-12-29T19:33:01.482011+00:00",
+  "generated_at": "2026-12-30T01:06:26.538985+00:00",
   "items": [
+    {
+      "title": "Judge temporarily halts stock perpetuals, finding Trump's CFTC likely overstepped",
+      "summary": "Judge halts CFTC approval of single-stock perpetuals at Coinbase, Kalshi, and Bitnomial.",
+      "pub_date": "2026-12-29T20:13:01Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/article/judge-temporarily-halts-stock-perpetuals-finding-trumps-cftc-likely-overstepped-201301713.html"
+    },
+    {
+      "title": "Kalshi, Coinbase and Bitnomial Face Legal Setback Over Single-Stock Contracts",
+      "summary": "A federal judge in Manhattan on Tuesday blocked the Commodity Futures Trading Commission's approval of single-s...",
+      "pub_date": "2026-12-29T19:24:00Z",
+      "source": "CryptoProwl",
+      "url": "https://finance.yahoo.com/markets/options/articles/kalshi-coinbase-bitnomial-face-legal-192400772.html"
+    },
     {
       "title": "Court Halts Single-Stock Perp Trading on Kalshi, Coinbase",
       "summary": "A New York federal judge temporarily blocked trading of single-stock \u201cperpetual\u201d futures on Kalshi Inc., Coinbase Global Inc. and Kraken-owned Bitnomial.",
@@ -43,20 +57,6 @@
       "pub_date": "2026-12-18T01:14:24Z",
       "source": "Simply Wall St.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/cboe-global-markets-cboe-stock-011424867.html"
-    },
-    {
-      "title": "Should Data Growth Targets Require Action From Cboe (CBOE) Investors?",
-      "summary": "Cboe Global Markets recently raised its organic net revenue growth target for its Data Vantage segment and reported 13% year over year revenue growth in that business, while also extending its licensing pact with S&P Global through 2051 as demand for index options and related products remains strong. The combination of higher growth ambitions for recurring data services and a decades long S&P agreement strengthens Cboe Global Markets dependence on derivatives and information products as core...",
-      "pub_date": "2026-12-17T21:09:59Z",
-      "source": "Simply Wall St.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/data-growth-targets-require-action-210959940.html"
-    },
-    {
-      "title": "What Is Driving Attention Around Cboe Global Markets (CBOE) Today?",
-      "summary": "Cboe Global Markets (CBOE) has been in focus after management increased its 2026 revenue growth outlook for the Data Vantage unit, citing stronger demand for proprietary data, analytics and index related products. Recent headlines around Cboe Global Markets, including the Data Vantage upgrade, new tokenization work with Ondo Finance and fresh executive and board appointments, come against a strong backdrop where the share price has climbed 36.33% over 90 days and the 5 year total shareholder...",
-      "pub_date": "2026-12-17T20:08:51Z",
-      "source": "Simply Wall St.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/driving-attention-around-cboe-global-200851888.html"
     }
   ]
 }

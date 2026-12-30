@@ -1,13 +1,20 @@
 {
   "ticker": "CME",
-  "generated_at": "2026-12-29T19:33:05.327498+00:00",
+  "generated_at": "2026-12-30T01:06:30.133827+00:00",
   "items": [
     {
-      "title": "Stock market today: Dow, S&P 500, Nasdaq slip as investors weigh Trump's next move with Cuba",
+      "title": "Stock market today: Dow, S&P 500, Nasdaq decline as Micron leads chip stocks lower, Treasury yields rise",
       "summary": "The stock market stayed relatively quiet despite US hostilities with Iran, AI concerns, and geopolitical rumblings.",
       "pub_date": "2026-12-29T12:39:17Z",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
+    },
+    {
+      "title": "Kalshi, Coinbase and Bitnomial Face Legal Setback Over Single-Stock Contracts",
+      "summary": "A federal judge in Manhattan on Tuesday blocked the Commodity Futures Trading Commission's approval of single-s...",
+      "pub_date": "2026-12-29T19:24:00Z",
+      "source": "CryptoProwl",
+      "url": "https://finance.yahoo.com/markets/options/articles/kalshi-coinbase-bitnomial-face-legal-192400772.html"
     },
     {
       "title": "Wall Street Downgraded Coinbase Right After It Landed a Bank Charter. I\u2019m Buying",
@@ -18,7 +25,7 @@
     },
     {
       "title": "BC-Lumber Futures",
-      "summary": "NEW YORK (AP) \u2014 Prices as of 1:30:00 PM Tuesday, December 29.Contract Open High Low Last Change Today's Volume Monday's Volume  Jan 27 525.",
+      "summary": "NEW YORK (AP) \u2014 Prices as of 4:05:00 PM Tuesday, December 29.Contract Open High Low Last Change Today's Volume Monday's Volume  Jan 27 525.",
       "pub_date": "2026-12-29T15:30:13Z",
       "source": "Associated Press",
       "url": "https://finance.yahoo.com/markets/commodities/articles/bc-lumber-futures-153013259.html"
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-27T03:11:32Z",
       "source": "Simply Wall St.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-stock-other-financials-031132314.html"
-    },
-    {
-      "title": "An XRP ETF Is Combining Every 10 Shares Into One. What Happens to XRP ETF Investors Who Own Fewer Than 10 Shares?",
-      "summary": "Own a handful of XRPI shares? Volatility Shares is about to reshape the fund on December 29, and small positions face a surprising fate. Before you check your brokerage account, find out what the split really means for your stake.",
-      "pub_date": "2026-12-25T14:29:36Z",
-      "source": "24/7 Wall St.",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/xrp-etf-combining-every-10-142936629.html"
     }
   ]
 }
