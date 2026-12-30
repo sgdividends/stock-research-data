@@ -1,7 +1,14 @@
 {
   "ticker": "CTSH",
-  "generated_at": "2026-12-30T11:29:34.847506+00:00",
+  "generated_at": "2026-12-30T18:57:12.403385+00:00",
   "items": [
+    {
+      "title": "Can Accenture Stock Jump 30% From Here?",
+      "summary": "Accenture stock sits about 42% below its highest close of the past two years, reached in February 2025. Yet its free cash flow over the past year equals about 8% of its market value, against 4.2% for the median S&P 500 company. A yield that high means either the business is on sale or the market expects it to shrink.",
+      "pub_date": "2026-12-30T12:00:33Z",
+      "source": "Trefis",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/accenture-stock-jump-30-120033330.html"
+    },
     {
       "title": "Why ACN Stock's Dip Is No Rebound Bet",
       "summary": "A fall in an established company like Accenture can look like a chance to buy. Its shares closed at about $227 on Monday, down from about $257 on December 4, their highest close of the past month. Yet its own record since 2010 shows that sharp drops have not reliably turned into gains a year later. If you buy now, you are betting on the business, not on a bounce.",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-22T18:10:26Z",
       "source": "Insider Monkey",
       "url": "https://finance.yahoo.com/technology/articles/cognizant-technology-solutions-ctsh-detracted-181026544.html"
-    },
-    {
-      "title": "Palo Alto Networks (PANW) Integrated Prisma AIRS Into A Major AI Services Platform",
-      "summary": "Palo Alto Networks (NasdaqGS:PANW) and Cognizant have expanded their alliance to integrate Prisma AIRS into Cognizant's Secure AI Services portfolio. The upgraded relationship aims to provide clients with end to end security for enterprise AI models, data pipelines, and supporting infrastructure. Prisma AIRS now supports discovery, risk assessment, runtime protection, and governance for AI systems deployed through Cognizant's managed services. The deeper Prisma AIRS integration with...",
-      "pub_date": "2026-12-22T16:09:59Z",
-      "source": "Simply Wall St.",
-      "url": "https://finance.yahoo.com/technology/ai/articles/palo-alto-networks-panw-integrated-160959166.html"
     }
   ]
 }

@@ -1,7 +1,14 @@
 {
   "ticker": "COIN",
-  "generated_at": "2026-12-30T11:29:33.201686+00:00",
+  "generated_at": "2026-12-30T18:57:07.996074+00:00",
   "items": [
+    {
+      "title": "Coinbase, Kraken single-stock perpetual futures temporarily blocked",
+      "summary": "Yahoo Finance's Julie Hyman and Jake Conley welcome Interactive Brokers Chief Strategist Steve Sosnick to \"The 8:30\" to discuss a New York federal judge temporarily blocking single-stock perpetual futures trades on Coinbase (COIN) and Kraken (KRAK.PVT), setting up a CFTC-SEC fight over who regulates the products.",
+      "pub_date": "2026-12-30T14:50:07Z",
+      "source": "Yahoo Finance Video",
+      "url": "https://finance.yahoo.com/video/coinbase-kraken-single-stock-perpetual-futures-temporarily-blocked-145007962.html"
+    },
     {
       "title": "The Q-day threat became real this year. It might get even more real in 2027.",
       "summary": "Next year will be defined by companies bracing for a new computing paradigm.",
@@ -10,53 +17,46 @@
       "url": "https://finance.yahoo.com/technology/article/the-q-day-threat-became-real-this-year-it-might-get-even-more-real-in-2027-110000565.html"
     },
     {
-      "title": "Judge temporarily halts stock perpetuals, finding Trump's CFTC likely overstepped",
-      "summary": "Judge halts CFTC approval of single-stock perpetuals at Coinbase, Kalshi, and Bitnomial.",
-      "pub_date": "2026-12-29T20:13:01Z",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/article/judge-temporarily-halts-stock-perpetuals-finding-trumps-cftc-likely-overstepped-201301713.html"
-    },
-    {
-      "title": "Coinbase Says Fake Solana Deposits Let Attacker Withdraw $87.5 Million on Christmas Day",
-      "summary": "The exchange says its software missed a change in who owned the receiving accounts, and that the money taken was its own, not customers\u2019.",
-      "pub_date": "2026-12-30T11:20:54Z",
-      "source": "Unchained",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-says-fake-solana-deposits-112054727.html"
-    },
-    {
-      "title": "Judge Freezes the CFTC Approvals That Let Coinbase and Kalshi Offer Stock Perpetuals",
-      "summary": "The order is preliminary, and CFTC Chairman Michael Selig said the agency plans to take the case to a federal appeals court.",
-      "pub_date": "2026-12-30T10:20:36Z",
-      "source": "Unchained",
-      "url": "https://finance.yahoo.com/markets/options/articles/judge-freezes-cftc-approvals-let-102036465.html"
-    },
-    {
-      "title": "US Court Blocks Kalshi and Coinbase Stock Perpetuals \u2014 Is the $10.75B Market in Jeopardy?",
-      "summary": "A US federal court has suspended CFTC approvals allowing Kalshi, Coinbase and Bitnomial to offer single-stock perpetual contracts. The court ruled that stock perpetuals should\u2026",
-      "pub_date": "2026-12-30T10:06:29Z",
-      "source": "CCN",
-      "url": "https://finance.yahoo.com/markets/options/articles/us-court-blocks-kalshi-coinbase-100629344.html"
-    },
-    {
-      "title": "Coinbase\u2019s \u2018Ghost Deposit\u2019 Exploit Didn\u2019t Happen Overnight \u2014 Attacker Had Been Circling Exchange For 6 Months",
-      "summary": "Similar tests were also sent to several other exchanges, though Coinbase said it isn't clear whether any of them credited the deposits.",
-      "pub_date": "2026-12-30T08:03:36Z",
+      "title": "TAO Token Drops After Coinbase, Upbit, Bithumb Suspend TAO Deposits, Withdrawals Following $36M Hack",
+      "summary": "Bittensor confirmed that about 230,000 TAO were moved, but the company said that it remains committed to repaying the exploited users back.",
+      "pub_date": "2026-12-30T17:44:09Z",
       "source": "Stocktwits",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-ghost-deposit-exploit-didn-080336888.html"
+      "url": "https://finance.yahoo.com/markets/crypto/articles/tao-token-drops-coinbase-upbit-174409111.html"
     },
     {
-      "title": "Satoshi Nakamoto\u2019s Bitcoin Fortune May Be $1B Bigger Than Estimated, Coinbase Exec Says",
-      "summary": "Grogan said Satoshi mined less and less as others joined, going from nearly 80% of blocks in January 2009 to under 9% by April 2010.",
-      "pub_date": "2026-12-30T05:20:38Z",
-      "source": "Stocktwits",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/satoshi-nakamoto-bitcoin-fortune-may-052038555.html"
+      "title": "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Bug",
+      "summary": "An attacker exploited a bug in the company's Solana deposit software to withdraw the funds, Coinbase says.",
+      "pub_date": "2026-12-30T16:36:58Z",
+      "source": "decrypt",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-confirms-christmas-day-hack-163658731.html"
     },
     {
-      "title": "Bitcoin\u2019s Coinbase Discount Just Hit Its Longest Streak On Record\u2014 Are US Buyers Finally Coming Back?",
-      "summary": "Glassnode said U.S. investors were buying into the most recent price dip, and it wanted to see BTC trade above $51,000 to become more bullish.",
-      "pub_date": "2026-12-30T03:32:03Z",
-      "source": "Stocktwits",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-coinbase-discount-just-hit-033203640.html"
+      "title": "New Research by Coinbase Exec Adds $1B to Estimated Satoshi Bitcoin Stash",
+      "summary": "Bitcoin\u2019s (CRYPTO: $BTC) pseudonymous creator, Satoshi Nakamoto, may hold more Bitcoin than previously estima...",
+      "pub_date": "2026-12-30T16:18:00Z",
+      "source": "CryptoProwl",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/research-coinbase-exec-adds-1b-161800544.html"
+    },
+    {
+      "title": "Bitcoin Struggles to Hold Recovery as Crypto ETFs Record $1.7B December Outflows",
+      "summary": "Bitcoin (CRYPTO: $BTC) and other major cryptocurrencies struggled to extend their recovery as weak US demand and co...",
+      "pub_date": "2026-12-30T16:01:00Z",
+      "source": "CryptoProwl",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-struggles-hold-recovery-crypto-160100117.html"
+    },
+    {
+      "title": "Bitmine Is Down 63% From Its January High. What Will It Take to Get Back to $34?",
+      "summary": "Key TakeawaysBitmine is down 63% from its January high as the price of ether roughly halved, and Strategy and Coinbase fell just as hard over the same months. Bitmine owns 47% more ether than it did in January, and even after selling a lot of new stock, each share holds about 7% more ether.",
+      "pub_date": "2026-12-30T15:25:26Z",
+      "source": "TIKR",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/bitmine-down-63-january-high-152526144.html"
+    },
+    {
+      "title": "Bittensor Freezes Network as Roughly 229,000 TAO Drained From Five Accounts",
+      "summary": "Bittensor, a blockchain network designed for decentralized artificial intelligence projects, halted block productio...",
+      "pub_date": "2026-12-30T15:12:00Z",
+      "source": "CryptoProwl",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/bittensor-freezes-network-roughly-229-151200916.html"
     }
   ]
 }

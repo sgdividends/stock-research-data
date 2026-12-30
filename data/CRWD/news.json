@@ -1,62 +1,62 @@
 {
   "ticker": "CRWD",
-  "generated_at": "2026-12-30T11:29:34.397619+00:00",
+  "generated_at": "2026-12-30T18:57:10.916644+00:00",
   "items": [
     {
-      "title": "Wall St futures subdued as AI jitters persist; Fed minutes on tap",
-      "summary": "Dec 30 (Reuters) - US stock index futures were muted on Wednesday as tech stocks steadied after two sessions of losses, while doubts about the AI trade and geopolitical tensions kept investors",
-      "pub_date": "2026-12-30T11:15:02Z",
+      "title": "Cybersecurity ETF alternatives as the sector trades at overbought levels",
+      "summary": "Investing.com -- The cyberattack thesis has real support, but the ETF screen shows the trade is crowded. Every major cybersecurity ETF has a 14-day RSI between roughly 72 and 76. RSI above 70 is conventionally read as overbought.",
+      "pub_date": "2026-12-30T18:49:48Z",
+      "source": "Investing.com",
+      "url": "https://finance.yahoo.com/markets/options/articles/cybersecurity-etf-alternatives-sector-trades-184948430.html"
+    },
+    {
+      "title": "CrowdStrike sent an early warning before four state emergencies",
+      "summary": "The cyber alert reached one state in early December. What followed has CrowdStrike investors asking how far this could spread.",
+      "pub_date": "2026-12-30T18:07:00Z",
+      "source": "TheStreet",
+      "url": "https://finance.yahoo.com/technology/articles/crowdstrike-sent-early-warning-four-180700173.html"
+    },
+    {
+      "title": "Bill Ackman Warns of Growing AI Cybersecurity Threat",
+      "summary": "The billionaire investor wants security executives to work together against increasingly sophisticated cyberattacks.",
+      "pub_date": "2026-12-30T18:02:40Z",
+      "source": "GuruFocus.com",
+      "url": "https://finance.yahoo.com/technology/ai/articles/bill-ackman-warns-growing-ai-180240705.html"
+    },
+    {
+      "title": "CrowdStrike Is Up 128.7% in 2026 and Michael Burry Is Short: Take Profits, or Buy More?",
+      "summary": "Key TakeawaysCrowdStrike is up 128. 7% in 2026, trailing Palo Alto Networks\u2019 183.",
+      "pub_date": "2026-12-30T17:40:09Z",
+      "source": "TIKR",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/crowdstrike-128-7-2026-michael-174009348.html"
+    },
+    {
+      "title": "Your Fortinet Gains Now Rest On Its Price Increases",
+      "summary": "The case for owning Fortinet stock starts with its products, the firewalls and other gear it ships, whose sales rose 37% from a year earlier in the quarter that ended in September. Part of that came from price increases Fortinet put through while it still had parts bought before costs rose, and management has said that cheaper stock is running out. We think the question for owners is whether Fortinet can keep raising prices as fast as its costs climb without giving up margin.",
+      "pub_date": "2026-12-30T17:35:03Z",
+      "source": "Trefis",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/fortinet-gains-now-rest-price-173503366.html"
+    },
+    {
+      "title": "Wall St wobbles as AI recovery fizzles out ahead of Fed minutes",
+      "summary": "By Purvi Agarwal and Anjana Jayakrishnan Nair Dec 30 (Reuters) - Wall Street's main indexes declined on Wednesday, with an early recovery in the AI trade losing steam as doubts over its sustainability",
+      "pub_date": "2026-12-30T17:21:40Z",
       "source": "Reuters",
       "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-subdued-ai-111502396.html"
     },
     {
-      "title": "The Q-day threat became real this year. It might get even more real in 2027.",
-      "summary": "Next year will be defined by companies bracing for a new computing paradigm.",
-      "pub_date": "2026-12-30T11:00:00Z",
+      "title": "Wyoming's cyberattack emergency puts cybersecurity stocks in the spotlight",
+      "summary": "Cybersecurity stocks are back in focus after an eye-opening warning.",
+      "pub_date": "2026-12-30T12:29:33Z",
       "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/article/the-q-day-threat-became-real-this-year-it-might-get-even-more-real-in-2027-110000565.html"
+      "url": "https://finance.yahoo.com/markets/article/wyomings-cyberattack-emergency-puts-cybersecurity-stocks-in-the-spotlight-122933664.html"
     },
     {
-      "title": "Bill Ackman Flags \u2018Massive Global Cyber Security Problem\u2019 As Palantir Security Chief Posts Tips After Google Gemini AI Hack \u2014 CRWD, PANW, OKTA Inch Higher",
-      "summary": "Alphabet on Tuesday said a hacker stole copies of code for versions of its Gemini 4 Hydrogen and Gemini 4 Carbon models.",
-      "pub_date": "2026-12-30T06:44:26Z",
-      "source": "Stocktwits",
-      "url": "https://finance.yahoo.com/technology/ai/articles/bill-ackman-flags-massive-global-064426487.html"
-    },
-    {
-      "title": "CRWD, PANW, RBRK Stocks Could Ride This AI-Driven Cybersecurity Wave In 2027 \u2014 What Wedbush Sees Coming",
-      "summary": "Wedbush sees CrowdStrike, Palo Alto and Rubrik benefiting from rising AI threats, higher cybersecurity budgets and growing recovery demand.",
-      "pub_date": "2026-12-30T02:05:21Z",
-      "source": "Stocktwits",
-      "url": "https://finance.yahoo.com/technology/ai/articles/crwd-panw-rbrk-stocks-could-020521496.html"
-    },
-    {
-      "title": "Google's Gemini breach: Can AI labs protect their most valuable asset?",
-      "summary": "Google (GOOG) said a hacker copied code from two of its Gemini 4 models over the holiday, exploiting a vulnerability involving an employee credential. Deirdre Bosa argues that this is more than another corporate cyber headline: if it can happen at Google (GOOG), every company guarding frontier models is at risk, a scenario Anthropic (ANT) warned about in its S-1 before going public. Patrick Moorhead, founder, CEO, and chief analyst at Moor Insights &amp; Strategy, joins to discuss.",
-      "pub_date": "2026-12-29T22:14:31Z",
-      "source": "Yahoo Finance Video",
-      "url": "https://finance.yahoo.com/video/googles-gemini-breach-can-ai-labs-protect-their-most-valuable-asset-221431581.html"
-    },
-    {
-      "title": "How Doppel is taking on the next generation of cyberattacks",
-      "summary": "As AI-powered cyberattacks become increasingly sophisticated, Doppel CEO Kevin Tian joins Deirdre Bosa Live to discuss the growing threat of AI-driven social engineering attacks and how his startup is helping businesses strengthen their defenses.",
-      "pub_date": "2026-12-29T22:03:22Z",
-      "source": "Yahoo Finance Video",
-      "url": "https://finance.yahoo.com/video/how-doppel-is-taking-on-the-next-generation-of-cyberattacks-220322100.html"
-    },
-    {
-      "title": "Stocks Drop as Treasury Yields Rise: Stock Market Today",
-      "summary": "Treasury yields hit their highest level in weeks on worries that rising geopolitical tensions will increase the deficit.",
-      "pub_date": "2026-12-29T21:10:26Z",
-      "source": "Kiplinger",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/stocks-drop-treasury-yields-rise-211026144.html"
-    },
-    {
-      "title": "Xerox and Kodak cyber thesis weighed: what the numbers show",
-      "summary": "Investing.com -- The cyber thesis is real as a headline but weak as a business case, and it works very differently for each name. Neither company has reported revenue from \"offline archiving\" yet. The rally rests on sentiment, short covering and a handful of cyber incidents.",
-      "pub_date": "2026-12-29T21:10:12Z",
-      "source": "Investing.com",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/xerox-kodak-cyber-thesis-weighed-211012897.html"
+      "title": "Why CrowdStrike Stock Was Climbing Today",
+      "summary": "Another wave of cybersecurity threats is sending industry stocks higher.",
+      "pub_date": "2026-12-30T16:43:30Z",
+      "source": "Motley Fool",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/why-crowdstrike-stock-climbing-today-164330501.html"
     }
   ]
 }

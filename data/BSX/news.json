@@ -1,7 +1,14 @@
 {
   "ticker": "BSX",
-  "generated_at": "2026-12-30T11:29:28.490138+00:00",
+  "generated_at": "2026-12-30T18:57:00.183961+00:00",
   "items": [
+    {
+      "title": "Sector Update: Healthcare Stocks Softer Wednesday Afternoon",
+      "summary": "Healthcare stocks declined Wednesday afternoon, with the NYSE Healthcare Index decreasing 0.4% and t",
+      "pub_date": "2026-12-30T18:46:04Z",
+      "source": "MT Newswires",
+      "url": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-softer-wednesday-184604549.html"
+    },
     {
       "title": "Why Boston Scientific (BSX) Dipped More Than Broader Market Today",
       "summary": "The latest trading day saw Boston Scientific (BSX) settling at $46.01, representing a -2.19% change from its previous close.",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-28T13:55:07Z",
       "source": "Trefis",
       "url": "https://finance.yahoo.com/markets/stocks/articles/abbott-stock-deal-costs-not-135507643.html"
-    },
-    {
-      "title": "ISRG Faces ASC Competition: Can Its Ecosystem Protect Market Leadership?",
-      "summary": "As modular robots target outpatient surgery, can ISRG defend its ASC leadership through its installed base, lower-cost XiR system and service ecosystem?",
-      "pub_date": "2026-12-28T13:12:00Z",
-      "source": "Zacks",
-      "url": "https://finance.yahoo.com/healthcare/articles/isrg-faces-asc-competition-ecosystem-131200522.html"
     }
   ]
 }
