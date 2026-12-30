@@ -1,6 +1,6 @@
 {
   "ticker": "INTU",
-  "generated_at": "2026-12-30T01:07:01.250630+00:00",
+  "generated_at": "2026-12-30T11:29:46.733843+00:00",
   "items": [
     {
       "title": "The SaaSpocalypse isn't over. It's just gone into stealth mode",
@@ -8,6 +8,13 @@
       "pub_date": "2026-12-29T21:46:33Z",
       "source": "Yahoo Finance Video",
       "url": "https://finance.yahoo.com/video/the-saaspocalypse-isnt-over-its-just-gone-into-stealth-mode-214633576.html"
+    },
+    {
+      "title": "A stealth SaaSpocalypse is hammering Salesforce and ServiceNow: Chart of the Day",
+      "summary": "Software stocks look like they did fine this year \u2014 until you take out the cybersecurity winners.",
+      "pub_date": "2026-12-30T11:00:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/article/a-stealth-saaspocalypse-is-hammering-salesforce-and-servicenow-chart-of-the-day-110000360.html"
     },
     {
       "title": "Intuit Stock Is Having Its Worst Year Since 1996 as CFO Sells 97% of Shares",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-24T13:00:00Z",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/markets/article/modernas-700-moonshot-and-nvidias-12-trillion-free-fall-are-making-2026-the-stock-markets-wildest-ride-in-years-130000242.html"
-    },
-    {
-      "title": "Anthropic was 2026's biggest market mover \u2014 and it didn't have a ticker for 10 months: Chart of the Day",
-      "summary": "From the SaaSpocalypse to bitcoin's crash, these were Anthropic's four market moves of 2026.",
-      "pub_date": "2026-12-23T17:30:41Z",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/article/anthropic-was-2026s-biggest-market-mover--and-it-didnt-have-a-ticker-for-10-months-chart-of-the-day-173041075.html"
     }
   ]
 }

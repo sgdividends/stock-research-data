@@ -1,7 +1,14 @@
 {
   "ticker": "UNH",
-  "generated_at": "2026-12-30T01:07:43.019453+00:00",
+  "generated_at": "2026-12-30T11:30:19.857397+00:00",
   "items": [
+    {
+      "title": "Jim Cramer makes striking call on beaten-down health stock down 44%",
+      "summary": "Cramer says UnitedHealth can beat the numbers its CEO set, and that the valuation already prices in a long recovery.",
+      "pub_date": "2026-12-30T03:03:00Z",
+      "source": "TheStreet",
+      "url": "https://finance.yahoo.com/healthcare/articles/jim-cramer-makes-striking-call-030300451.html"
+    },
     {
       "title": "Mark Cuban: \u201cWhere You at, FTC?\u201d as He Criticizes UnitedHealth Surgery Partners Bid",
       "summary": "Key TakeawaysUnitedHealth offered $28 a share in cash for Surgery Partners, topping the $25 a share HealthSpan Partners agreed to pay. Mark Cuban urged the FTC, the DOJ and lawmakers to ask how the deal helps competition, a risk Surgery Partners\u2019 board raised in November.",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-29T12:12:00Z",
       "source": "Zacks",
       "url": "https://finance.yahoo.com/healthcare/articles/unitedhealths-28-bid-surgery-partners-121200596.html"
-    },
-    {
-      "title": "AI Is Raising UnitedHealth\u2019s Costs: Provider Bills Climb \u201cas AI Tools Layer On More Codes,\u201d Says Its CFO",
-      "summary": "Key TakeawaysUnitedHealth\u2019s CFO says AI tools that add more billing codes are pushing provider costs higher, and employers are shifting more of that cost to workers. AI now raises insurers\u2019 costs from two sides: hospitals bill more codes, and patients use AI assistants to fight denials.",
-      "pub_date": "2026-12-29T10:16:53Z",
-      "source": "TIKR",
-      "url": "https://finance.yahoo.com/healthcare/articles/ai-raising-unitedhealth-costs-provider-101653796.html"
     }
   ]
 }
