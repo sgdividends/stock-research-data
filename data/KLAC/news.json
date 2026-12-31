@@ -1,7 +1,14 @@
 {
   "ticker": "KLAC",
-  "generated_at": "2026-12-31T11:51:16.191362+00:00",
+  "generated_at": "2026-12-31T19:24:25.029080+00:00",
   "items": [
+    {
+      "title": "Applied Materials Stock Halved Despite A Record Quarter",
+      "summary": "You may still think that a stock which has lost more than half its value since the start of July must have a business in trouble. Yet Applied Materials, which makes the machines chip factories run on, just had a record quarter, with revenue up 53% from a year earlier. By management's own account, what limits its growth now is how fast it and its suppliers can build those machines, and customers are asking for them sooner.",
+      "pub_date": "2026-12-31T16:00:15Z",
+      "source": "Trefis",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/applied-materials-stock-halved-despite-160015240.html"
+    },
     {
       "title": "Wedbush Flags 2 Stocks as Long-Term Winners in the Memory Boom",
       "summary": "Wedbush Names KLA and Applied Materials as Powerful 3D DRAM Plays",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-29T14:27:00Z",
       "source": "Zacks",
       "url": "https://finance.yahoo.com/technology/ai/articles/ter-rides-strong-ai-infrastructure-142700416.html"
-    },
-    {
-      "title": "Can FormFactor Sustain Its Gross Margin Improvement Momentum?",
-      "summary": "FORM's gross margin hits 56.5%, aided by one-time gains. Can higher yields and lower manufacturing costs keep margins improving?",
-      "pub_date": "2026-12-29T13:27:00Z",
-      "source": "Zacks",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/formfactor-sustain-gross-margin-improvement-132700084.html"
     }
   ]
 }

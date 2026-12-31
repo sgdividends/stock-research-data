@@ -1,7 +1,21 @@
 {
   "ticker": "CME",
-  "generated_at": "2026-12-31T11:50:57.043002+00:00",
+  "generated_at": "2026-12-31T19:23:53.061607+00:00",
   "items": [
+    {
+      "title": "BC-Lumber Futures",
+      "summary": "NEW YORK (AP) \u2014 Prices as of 1:30:00 PM Thursday, December 31.Contract Open High Low Last Change Today's Volume Wednesday's Volume  Jan 27 544.",
+      "pub_date": "2026-12-31T15:30:12Z",
+      "source": "Associated Press",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/bc-lumber-futures-153012696.html"
+    },
+    {
+      "title": "How Much More Could You Lose In Coinbase Stock?",
+      "summary": "If you own Coinbase Global stock, you have already lost about 60% over the past year, while the S&P 500 returned about 7%. The shares closed at about $93 on Wednesday, December 30, roughly 64% below their mid-January high. What would a market-wide sell-off add on top of that.",
+      "pub_date": "2026-12-31T11:55:16Z",
+      "source": "Trefis",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/much-more-could-lose-coinbase-115516181.html"
+    },
     {
       "title": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern",
       "summary": "By Howard Schneider WASHINGTON, Dec 30 (Reuters) - Nearly all US Federal Reserve officials at the central bank's December 8-9 meeting saw the need for further rate hikes in 2027, with inflation stuck",
@@ -43,20 +57,6 @@
       "pub_date": "2026-12-30T13:06:07Z",
       "source": "MT Newswires",
       "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-rise-pre-130607148.html"
-    },
-    {
-      "title": "Stock market today: Dow, S&P 500, Nasdaq decline as Micron leads chip stocks lower, Treasury yields rise",
-      "summary": "The stock market stayed relatively quiet despite US hostilities with Iran, AI concerns, and geopolitical rumblings.",
-      "pub_date": "2026-12-29T12:39:17Z",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
-    },
-    {
-      "title": "Kalshi, Coinbase and Bitnomial Face Legal Setback Over Single-Stock Contracts",
-      "summary": "A federal judge in Manhattan on Tuesday blocked the Commodity Futures Trading Commission's approval of single-s...",
-      "pub_date": "2026-12-29T19:24:00Z",
-      "source": "CryptoProwl",
-      "url": "https://finance.yahoo.com/markets/options/articles/kalshi-coinbase-bitnomial-face-legal-192400772.html"
     }
   ]
 }

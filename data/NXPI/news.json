@@ -1,7 +1,21 @@
 {
   "ticker": "NXPI",
-  "generated_at": "2026-12-31T11:51:23.145442+00:00",
+  "generated_at": "2026-12-31T19:24:38.210532+00:00",
   "items": [
+    {
+      "title": "Can ADI Sustain Free Cash Flow Growth Despite Rising Capex?",
+      "summary": "Analog Devices expects free cash flow growth despite a sharp rise in capital spending, but can strong demand and operating leverage sustain the momentum?",
+      "pub_date": "2026-12-31T12:40:00Z",
+      "source": "Zacks",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/adi-sustain-free-cash-flow-124000027.html"
+    },
+    {
+      "title": "ON Semiconductor\u2019s 25% Downturn Over 6 Months: Why One Analyst is Predicting 85% Returns in The Next 12 Months",
+      "summary": "A botched Investor Day and a shaky auto outlook knocked nearly a third off onsemi's stock, yet AI data center demand keeps one analyst far above the crowd. Is Wall Street missing the rebound, or is the dip a warning?",
+      "pub_date": "2026-12-31T12:17:19Z",
+      "source": "24/7 Wall St.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/semiconductor-25-downturn-over-6-121719506.html"
+    },
     {
       "title": "NXP Semiconductors (NXPI) Registers a Bigger Fall Than the Market: Important Facts to Note",
       "summary": "NXP Semiconductors (NXPI) closed at $269.14 in the latest trading session, marking a -1.03% move from the prior day.",
@@ -43,20 +57,6 @@
       "pub_date": "2026-12-23T19:10:57Z",
       "source": "Simply Wall St.",
       "url": "https://finance.yahoo.com/technology/articles/3-semiconductor-stocks-retail-investors-191057940.html"
-    },
-    {
-      "title": "Intel Or NVIDIA For The AI Build-Out?",
-      "summary": "Intel and NVIDIA are both owned as bets on the AI build-out, and both companies said on their latest earnings calls that demand for their data center chips still runs ahead of what they can supply. They part ways on how much of each company that bet covers, which in their latest quarters was nearly all of NVIDIA's sales but less than half of Intel's. On most of the measures that matter, that difference favors NVIDIA.",
-      "pub_date": "2026-12-22T17:10:05Z",
-      "source": "Trefis",
-      "url": "https://finance.yahoo.com/technology/ai/articles/intel-nvidia-ai-build-171005787.html"
-    },
-    {
-      "title": "AMD's Rising Embedded Sales: Can Strong Design Wins Fuel Growth?",
-      "summary": "Advanced Micro Devices' Embedded business recovery is lifting revenues and margins, while rising design wins could fuel further growth. Can the momentum continue?",
-      "pub_date": "2026-12-21T13:13:00Z",
-      "source": "Zacks",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/amds-rising-embedded-sales-strong-131300841.html"
     }
   ]
 }

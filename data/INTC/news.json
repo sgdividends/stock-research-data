@@ -1,62 +1,62 @@
 {
   "ticker": "INTC",
-  "generated_at": "2026-12-31T11:51:13.671698+00:00",
+  "generated_at": "2026-12-31T19:24:20.353286+00:00",
   "items": [
+    {
+      "title": "Wall Street Bets on a Strong 2027 Despite Cracks in the AI Boom",
+      "summary": "Major investment banks forecast S&P 500 gains of 6% to 23%, but the market remains heavily dependent on AI spending and a small group of technology companies.",
+      "pub_date": "2026-12-31T16:24:47Z",
+      "source": "International Business Times",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-bets-strong-2027-162447304.html"
+    },
+    {
+      "title": "NVIDIA Is Down 27% in 2026 as the Megaspeed Chip Probe Hangs Over the Stock. What Will It Take to Get NVDA Stock Back to $175?",
+      "summary": "Record earnings should have made NVIDIA a winner this year. Instead, a chip-diversion case in Singapore and an empty CEO chair have turned the AI giant into the mega-cap laggard while rivals soar. Can anything reverse the slide?",
+      "pub_date": "2026-12-31T14:55:56Z",
+      "source": "24/7 Wall St.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-down-27-2026-megaspeed-145556354.html"
+    },
+    {
+      "title": "CBRS Hyperscaler Deals Lift Demand Visibility: Can It Beat AMD & INTC?",
+      "summary": "Cerebras Systems gains clearer visibility into AI inference demand through hyperscaler deals as it forecasts revenues will triple in 2027.",
+      "pub_date": "2026-12-31T14:10:00Z",
+      "source": "Zacks",
+      "url": "https://finance.yahoo.com/technology/articles/cbrs-hyperscaler-deals-lift-demand-141000657.html"
+    },
+    {
+      "title": "\u2018AMD Venice Will Blow the Rest of the Market Out of the Water,\u2019 Says SemiAnalysis\u2019 Sagar Kumathe. AMD Is Up 118% This Year as AI Agents Lift CPU Demand",
+      "summary": "AI agents are quietly driving a boom in a part of the chip market most investors overlooked. One analyst says a single AMD server processor will leave rivals behind, but tight supply and a stock that has surged could complicate the story.",
+      "pub_date": "2026-12-31T14:05:46Z",
+      "source": "24/7 Wall St.",
+      "url": "https://finance.yahoo.com/technology/articles/amd-venice-blow-rest-market-140546074.html"
+    },
+    {
+      "title": "Server Supply, Not PCs, Could Lift Intel Stock",
+      "summary": "It is easy to assume that Intel stock needs a PC recovery before it can climb again, because PC chips are still Intel's biggest business. Intel doesn't expect one soon: it is planning for industry PC unit sales to fall roughly 10% in 2027. Yet on its October 29 call, it said demand for its data center chips was running ahead of what its factories can supply. We think the case for a big rise in Intel stock runs through how many server chips Intel can make, not through PCs.",
+      "pub_date": "2026-12-31T14:00:31Z",
+      "source": "Trefis",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/server-supply-not-pcs-could-140031632.html"
+    },
+    {
+      "title": "Astera Labs and Intel Are Down 55%+ From Their Highs: Which Is the Better Buy?",
+      "summary": "Key TakeawaysAstera Labs and Intel both sit about 60% below their June 30 highs, though both are still up for 2026. Analysts expect Astera\u2019s revenue to grow 138% in 2026, against 17% for Intel, whose server sales are rising along with AMD\u2019s.",
+      "pub_date": "2026-12-31T12:37:08Z",
+      "source": "TIKR",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/astera-labs-intel-down-55-123708162.html"
+    },
+    {
+      "title": "Intel Faces PC Market Weakness: Can AI PCs Drive a Recovery?",
+      "summary": "INTC's AI PC revenues rise 35% as its client business weakened. Can growing adoption counter a shrinking PC market and a steep fourth-quarter decline?",
+      "pub_date": "2026-12-31T12:13:00Z",
+      "source": "Zacks",
+      "url": "https://finance.yahoo.com/technology/articles/intel-faces-pc-market-weakness-121300618.html"
+    },
     {
       "title": "Nvidia Stock Fell 27%. Is It Time To Sell?",
       "summary": "Say you own Nvidia stock and wonder whether to sell. Its sales doubled in a year, which says stay. Its stock is down about 27% so far in 2026, which says go. Which one should you believe.",
       "pub_date": "2026-12-31T11:23:37Z",
       "source": "Trefis",
       "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-fell-27-time-112337691.html"
-    },
-    {
-      "title": "AMD Could Steal The Spotlight From Nvidia And Intel In 2027, Says SemiAnalysis \u2014 Sees AI\u2019s \u2018Most Underappreciated\u2019 Trade Taking Off",
-      "summary": "SemiAnalysis identified growing CPU demand from AI agents as potentially the \u201cmost underappreciated\u201d side of the AI trade.",
-      "pub_date": "2026-12-31T04:43:31Z",
-      "source": "Stocktwits",
-      "url": "https://finance.yahoo.com/technology/ai/articles/amd-could-steal-spotlight-nvidia-044331662.html"
-    },
-    {
-      "title": "S&P 500, Nasdaq Drop For Third Session Amid Broader Tech Weakness, While Fed Minutes Reveal Lingering Inflation \u2014  ANT, UBER, INTC, NVDA, SPCX In Focus",
-      "summary": "Minutes from the Federal Reserve\u2019s December meeting showed unanimous support for the 25-basis-point hike, along with broad expectations for more hikes in 2027.",
-      "pub_date": "2026-12-30T23:51:20Z",
-      "source": "Stocktwits",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-nasdaq-drop-third-235120943.html"
-    },
-    {
-      "title": "Intel Eyes New CPU Bet as It Looks to Strengthen Data Center Business",
-      "summary": "Intel Could Make Strategic Investment in Little-Known Chip Startup RosaicLabs",
-      "pub_date": "2026-12-30T22:19:45Z",
-      "source": "GuruFocus.com",
-      "url": "https://finance.yahoo.com/technology/articles/intel-eyes-cpu-bet-looks-221945583.html"
-    },
-    {
-      "title": "Quantum computing stocks: sentiment, fundamentals, and a relative ranking",
-      "summary": "Investing.com -- Quantum stocks are in a hangover after a euphoric run. The Defiance Quantum ETF (QTUM) trades at $125.50, down 16.4% over 3 months and 23.1% over 6 months. It is still up 16.4% year to date. The WisdomTree Quantum Computing Fund (WQTM) is down 30.1% over 6 months. These are screener snapshots and may lag live prices.",
-      "pub_date": "2026-12-30T21:07:52Z",
-      "source": "Investing.com",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/quantum-computing-stocks-sentiment-fundamentals-210752741.html"
-    },
-    {
-      "title": "Intel (INTC) Has Fallen 53% Since September. Did Billionaires Buy the Top?",
-      "summary": "Intel Corporation (NASDAQ:INTC) ranks sixth on our list of Billionaires Quietly Loaded Up on These 10 Stocks Before the Sell-Off. On the surface, the third quarter of 2026 painted a perfect picture of the market. The stocks saw near-record highs, and the spending on AI was still growing. Then the buzz started to go down. [\u2026]",
-      "pub_date": "2026-12-30T20:43:03Z",
-      "source": "Insider Monkey",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/intel-intc-fallen-53-since-204303468.html"
-    },
-    {
-      "title": "5 Mega-Cap Stocks Hedge Funds Are Piling Into Ahead of 2027",
-      "summary": "Some of the biggest financial institutions believe that despite concerns relating to stock valuations and interest rates, as well as whether expenditure on AI will continue to be robust, there are further favorable conditions which may underpin further positive stock market performance in 2027. Strong company results, further investment in technology and favorable business prospects [\u2026]",
-      "pub_date": "2026-12-30T20:25:33Z",
-      "source": "Insider Monkey",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/5-mega-cap-stocks-hedge-202533337.html"
-    },
-    {
-      "title": "Tesla Is Out, SpaceX Is In. Meet the Top 5 Newcomers to Hedge Funds\u2019 Top 30 Heading Into 2027",
-      "summary": "Philippe Laffont\u2019s hedge fund tripled the number of shares it owned in Elon Musk\u2019s electric carmaker in the third quarter of 2026. It also bought nearly 900,000 more shares of Musk\u2019s rocket company. So how did the rocket company make hedge funds\u2019 Top 30 while the carmaker fell out? Each fund counts once per stock. [\u2026]",
-      "pub_date": "2026-12-30T19:47:38Z",
-      "source": "Insider Monkey",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-spacex-meet-top-5-194738864.html"
     }
   ]
 }

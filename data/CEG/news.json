@@ -1,7 +1,28 @@
 {
   "ticker": "CEG",
-  "generated_at": "2026-12-31T11:50:55.960274+00:00",
+  "generated_at": "2026-12-31T19:23:52.075174+00:00",
   "items": [
+    {
+      "title": "Fervo Energy Is Down 61% From Its May High. Wall Street Still Sees $29",
+      "summary": "Key TakeawaysFervo Energy is 61% below its May high, and analysts\u2019 average price target has dropped to $29 from $42 in late May. On Dec.",
+      "pub_date": "2026-12-31T15:09:38Z",
+      "source": "TIKR",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/fervo-energy-down-61-may-150938862.html"
+    },
+    {
+      "title": "NRG Stock Is Having Its Worst Year Since 2015, Even as a Tech Giant Talks About 2.4 GW More",
+      "summary": "A hyperscaler just locked in a 15-year power deal and is courting NRG for far more, yet the stock keeps sliding. Texas politics, weak power prices, and a heavy debt load all complicate what looks like a clear win.",
+      "pub_date": "2026-12-31T13:07:12Z",
+      "source": "24/7 Wall St.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nrg-stock-having-worst-since-130712403.html"
+    },
+    {
+      "title": "Opinion: \u201cMost of the Data Center Load Won\u2019t Show Up\u201d in 2027. That\u2019s a Problem for Constellation and Vistra",
+      "summary": "Key TakeawaysFormer Energy Department official Jigar Shah predicts that most of the expected data center load won\u2019t show up, and that at least one utility will be caught overbuilding. Weaker demand would hurt Constellation Energy, Vistra and Talen Energy, whose growth leans on tight power supply.",
+      "pub_date": "2026-12-31T05:18:34Z",
+      "source": "TIKR",
+      "url": "https://finance.yahoo.com/energy/articles/opinion-most-data-center-load-051834308.html"
+    },
     {
       "title": "Vistra Is Down 14% in a Year. What Will It Take to Get VST Stock Back to $160?",
       "summary": "Key TakeawaysVistra stock is down 14% over the past year, most of it since June, as the post-midterm backlash against AI data centers hit power stocks, Constellation Energy and Oklo included. Vistra\u2019s business kept improving: third-quarter adjusted EBITDA rose more than 50%, and Amazon signed a 20-year deal for its Beaver Valley nuclear plant.",
@@ -36,27 +57,6 @@
       "pub_date": "2026-12-30T14:23:00Z",
       "source": "Zacks",
       "url": "https://finance.yahoo.com/energy/articles/ceg-vs-vst-nuclear-power-142300923.html"
-    },
-    {
-      "title": "Constellation Energy's Best Case Is Power It Already Makes",
-      "summary": "If you own Constellation Energy, you may see it as a bet on new nuclear power for AI data centers. Yet most of the megawatts in the long-term deals it described on its November 9, 2026 call support plants that already run. We think that's the best case for the stock: selling the power Constellation already makes, for decades, at a better price. So who is buying it.",
-      "pub_date": "2026-12-30T14:20:18Z",
-      "source": "Trefis",
-      "url": "https://finance.yahoo.com/energy/articles/constellation-energys-best-case-power-142018456.html"
-    },
-    {
-      "title": "Oklo Is Down 83% From Its January High. What Will It Take to Get Back to $115?",
-      "summary": "Key TakeawaysOklo stock is down 83% from its January high after the company sold $2. 3 billion of stock in the first nine months of 2026 and moved its first Aurora plant\u2019s target to 2028-2029.",
-      "pub_date": "2026-12-30T13:56:02Z",
-      "source": "TIKR",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/oklo-down-83-january-high-135602665.html"
-    },
-    {
-      "title": "Can XE's Project Drive Growth in the Advanced Nuclear Energy Market?",
-      "summary": "X-Energy's proposed nuclear project with Amazon and Vistra could expand its SMR pipeline as power demand rises.",
-      "pub_date": "2026-12-30T12:09:00Z",
-      "source": "Zacks",
-      "url": "https://finance.yahoo.com/energy/articles/xes-project-drive-growth-advanced-120900669.html"
     }
   ]
 }

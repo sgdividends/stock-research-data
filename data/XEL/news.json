@@ -1,7 +1,28 @@
 {
   "ticker": "XEL",
-  "generated_at": "2026-12-31T11:51:41.041227+00:00",
+  "generated_at": "2026-12-31T19:24:58.425990+00:00",
   "items": [
+    {
+      "title": "Sector Update: Energy",
+      "summary": "Energy stocks fell Thursday afternoon with the NYSE Energy Sector Index easing 0.1% and the State St",
+      "pub_date": "2026-12-31T17:57:22Z",
+      "source": "MT Newswires",
+      "url": "https://finance.yahoo.com/energy/articles/sector-energy-175722273.html"
+    },
+    {
+      "title": "XEL Edges Higher On Deal To Power Data Center For Unnamed Hyperscaler With $8B Investment",
+      "summary": "In a filing with the Securities and Exchange Commission, the electric utility company said it has entered into an agreement with an unnamed hyperscaler to supply power for a large data center.",
+      "pub_date": "2026-12-31T16:43:30Z",
+      "source": "Stocktwits",
+      "url": "https://finance.yahoo.com/energy/articles/xel-edges-higher-deal-power-164330260.html"
+    },
+    {
+      "title": "Sector Update: Energy Stocks Mostly Higher Pre-Bell Thursday",
+      "summary": "Energy stocks were mostly higher premarket Thursday, with the State Street Energy Select Sector SPDR",
+      "pub_date": "2026-12-31T14:20:18Z",
+      "source": "MT Newswires",
+      "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-mostly-higher-142018222.html"
+    },
     {
       "title": "Xcel Energy signs AI data-center power deal with hyperscaler, to invest $8 billion",
       "summary": "Dec 31 (Reuters) - US utility Xcel Energy said in a regulatory filing on Thursday that it had entered into a 20-year electric service agreement with a hyperscaler for an AI data center with an",
@@ -36,27 +57,6 @@
       "pub_date": "2026-12-28T16:26:00Z",
       "source": "Zacks",
       "url": "https://finance.yahoo.com/energy/articles/ppls-diversified-energy-portfolio-drive-162600224.html"
-    },
-    {
-      "title": "A $2.2 Billion Fund Bought These 3 Stocks Last Quarter",
-      "summary": "Key TakeawaysHITE Hedge Asset Management, a firm managing $2. 2 billion, added to three electric utilities last quarter: Portland General Electric, Xcel Energy and American Electric Power.",
-      "pub_date": "2026-12-28T01:45:27Z",
-      "source": "TIKR",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/2-2-billion-fund-bought-014527458.html"
-    },
-    {
-      "title": "How Many Shares of Xcel Energy, AEP or NextEra Energy Pay $1,000 a Month in Dividends?",
-      "summary": "Key TakeawaysAt today\u2019s prices, AEP\u2019s stock takes about $392,000 to pay $1,000 a month in dividends, against about $406,200 for Xcel Energy and about $404,600 for NextEra Energy. All three pay out roughly 60% of their normalized earnings, so none of the three checks looks stretched.",
-      "pub_date": "2026-12-27T22:38:38Z",
-      "source": "TIKR",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/many-shares-xcel-energy-aep-223838780.html"
-    },
-    {
-      "title": "Xcel Energy (XEL) Stock Looks Fully Valued On Its Dividend Outlook",
-      "summary": "Xcel Energy has delivered a 3 year share price gain that puts its dividend story in sharp focus, because your future returns from this utility will lean heavily on that payout stream. With the stock around US$80.22, the live question is how much of that price is really supported by what the company can return to you in dividends over time. Over the past 3 years, Xcel Energy has returned 42.2%, which makes it important to test whether the dividend stream justifies that climb in shareholder...",
-      "pub_date": "2026-12-27T22:06:23Z",
-      "source": "Simply Wall St.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/xcel-energy-xel-stock-looks-220623521.html"
     }
   ]
 }
