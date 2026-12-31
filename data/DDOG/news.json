@@ -1,7 +1,21 @@
 {
   "ticker": "DDOG",
-  "generated_at": "2026-12-30T18:57:13.783135+00:00",
+  "generated_at": "2026-12-31T00:49:33.605530+00:00",
   "items": [
+    {
+      "title": "CrowdStrike and Datadog surge as SaaSpocalypse 2.0 leaves Salesforce and ServiceNow in the dust: Chart of the Day",
+      "summary": "AI is sorting software stocks into winners and losers, and the old guard is on the wrong side.",
+      "pub_date": "2026-12-30T11:00:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/article/crowdstrike-and-datadog-surge-as-saaspocalypse-20-leaves-salesforce-and-servicenow-in-the-dust-chart-of-the-day-160133356.html"
+    },
+    {
+      "title": "What Do Palantir's Contract Liabilities Reveal About Future Growth?",
+      "summary": "PLTR's contract liabilities are rising even as revenues from its opening balance account for a smaller share of sales. What does this mean for growth?",
+      "pub_date": "2026-12-30T17:50:00Z",
+      "source": "Zacks",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/palantirs-contract-liabilities-reveal-future-175000693.html"
+    },
     {
       "title": "Snowflake Was Left for Dead. Now It\u2019s Up 40% in 2026, and Our Model Sees 46% More",
       "summary": "Four straight quarters of accelerating growth pulled Snowflake out of the doghouse, yet a deep GAAP loss and a lofty valuation leave almost no room for error. Does the AI bet justify the price, or is the rally running ahead of reality?",
@@ -43,20 +57,6 @@
       "pub_date": "2026-12-30T12:25:02Z",
       "source": "Motley Fool",
       "url": "https://finance.yahoo.com/markets/stocks/articles/1-glorious-growth-stock-down-122502540.html"
-    },
-    {
-      "title": "DDOG Stock Has Rallied 43% \u2014 Analyst Says Datadog\u2019s AI Opportunity Faces A New Challenge Heading Into 2027",
-      "summary": "Morningstar cut Datadog\u2019s economic moat, warning that rising competition and autonomous AI agents threaten pricing power.",
-      "pub_date": "2026-12-30T07:52:29Z",
-      "source": "Stocktwits",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/ddog-stock-rallied-43-analyst-075229502.html"
-    },
-    {
-      "title": "\u201cNow It\u2019s Time to Rein It In\u201d on AI Spending, Says ServiceNow\u2019s CFO. That\u2019s a Problem for Anthropic",
-      "summary": "Key TakeawaysServiceNow CFO Gina Mastantuono says enterprises have moved past \u201ctoken maxing\u201d and are now matching cheaper models to each task. That\u2019s a problem for Anthropic, whose quarterly revenue growth Barclays estimates slowed to about 14% in the fourth quarter, from about 47% in the third.",
-      "pub_date": "2026-12-29T15:07:51Z",
-      "source": "TIKR",
-      "url": "https://finance.yahoo.com/technology/ai/articles/now-time-rein-ai-spending-150751995.html"
     }
   ]
 }

@@ -1,7 +1,21 @@
 {
   "ticker": "HPE",
-  "generated_at": "2026-12-30T18:57:39.577695+00:00",
+  "generated_at": "2026-12-31T00:49:47.756085+00:00",
   "items": [
+    {
+      "title": "Hydra Host co-founder thinks OpenAI Jalapeno chip unlikely to dent Nvidia's lead",
+      "summary": "Hydra Host co-founder Aaron Ginn joins Yahoo Finance's Deirdre Bosa to discuss Oracle's (ORCL) $15.7 billion borrowing from Broadcom (AVGO), OpenAI's (OPAI.PVT) custom chips, GPU pricing, and the chip export controls bill.",
+      "pub_date": "2026-12-30T22:05:00Z",
+      "source": "Yahoo Finance Video",
+      "url": "https://finance.yahoo.com/video/hydra-host-co-founder-thinks-220500391.html"
+    },
+    {
+      "title": "You Haven't Missed Cisco, But The Bar Is High",
+      "summary": "If you have watched Cisco Systems stock this year, it probably feels like you missed it. The shares have returned about 27% over the past three months, dividends included, and on Tuesday they closed at their highest price of the past year. The business behind that run is real, but this price pays for Cisco to beat its own forecast, so its next report decides whether you are late.",
+      "pub_date": "2026-12-30T21:55:48Z",
+      "source": "Trefis",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/havent-missed-cisco-bar-high-215548691.html"
+    },
     {
       "title": "HPE Stock Is Up 104% in 2026, and Its CEO Is Worried About Who Pays for AI",
       "summary": "The man selling the servers behind the AI boom insists demand is real, yet he keeps asking who will foot the bill. Inside HPE's playbook for keeping risky borrowers off its own balance sheet.",
@@ -43,20 +57,6 @@
       "pub_date": "2026-12-29T20:17:55Z",
       "source": "24/7 Wall St.",
       "url": "https://finance.yahoo.com/energy/articles/pipeline-stock-yields-nearly-6-201755020.html"
-    },
-    {
-      "title": "What Is Hewlett Packard Enterprise (HPE) Proving With Its New Multicloud Software Win?",
-      "summary": "Hewlett Packard Enterprise (NYSE:HPE) is supplying its HPE Morpheus Software to power I-NET Corp's new multicloud management platform. The I-NET Corp platform supports large scale virtual machine migrations involving thousands of VMs across AWS, Microsoft Azure, and private infrastructure. The deployment includes unified control of access permissions and spend monitoring across public cloud services and on premises environments. HPE Morpheus Software underpinning I-NET Corp's multicloud...",
-      "pub_date": "2026-12-29T20:10:03Z",
-      "source": "Simply Wall St.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/hewlett-packard-enterprise-hpe-proving-201003610.html"
-    },
-    {
-      "title": "Wall Street Analysts Believe Hewlett Packard Enterprise (HPE) Could Rally 27.26%: Here's is How to Trade",
-      "summary": "The mean of analysts' price targets for Hewlett Packard Enterprise (HPE) points to a 27.3% upside in the stock. While this highly sought-after metric has not proven reasonably effective, strong agreement among analysts in raising earnings estimates does indicate an upside in the stock.",
-      "pub_date": "2026-12-29T13:55:02Z",
-      "source": "Zacks",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-analysts-believe-hewlett-135502541.html"
     }
   ]
 }

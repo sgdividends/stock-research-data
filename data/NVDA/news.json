@@ -1,7 +1,21 @@
 {
   "ticker": "NVDA",
-  "generated_at": "2026-12-30T18:58:05.238854+00:00",
+  "generated_at": "2026-12-31T00:50:05.938633+00:00",
   "items": [
+    {
+      "title": "Hydra Host co-founder thinks OpenAI Jalapeno chip unlikely to dent Nvidia's lead",
+      "summary": "Hydra Host co-founder Aaron Ginn joins Yahoo Finance's Deirdre Bosa to discuss Oracle's (ORCL) $15.7 billion borrowing from Broadcom (AVGO), OpenAI's (OPAI.PVT) custom chips, GPU pricing, and the chip export controls bill.",
+      "pub_date": "2026-12-30T22:05:00Z",
+      "source": "Yahoo Finance Video",
+      "url": "https://finance.yahoo.com/video/hydra-host-co-founder-thinks-220500391.html"
+    },
+    {
+      "title": "OpenAI's chip bet could change its IPO story",
+      "summary": "Google (GOOG) showed with Gemini 4 Neon how custom silicon can deliver an edge on cost and pricing, and now OpenAI (OPAI.PVT) wants the same with Jalape\u00f1o. Deirdre Bosa argues the chip may not fix OpenAI's (OPAI.PVT) losses before an IPO, but it could change the narrative. Daniel Newman, CEO of The Futurum Group, joins to discuss the chip race and the Big Tech balance sheets behind it.",
+      "pub_date": "2026-12-30T22:03:55Z",
+      "source": "Yahoo Finance Video",
+      "url": "https://finance.yahoo.com/video/openais-chip-bet-could-change-its-ipo-story-220355143.html"
+    },
     {
       "title": "In a record year for inflows, who were 2026's biggest ETF winners?",
       "summary": "As part of this week's ETF Report, Interactive Brokers chief strategist Steve Sosnick joins Julie Hyman and Jake Conley on The 8:30 to look back on the record net inflows that ETFs reached in 2026, eyeing the year's biggest ETF winners and losers.",
@@ -24,39 +38,25 @@
       "url": "https://finance.yahoo.com/technology/article/broadcom-not-nvidia-is-financing-oracles-157-billion-ai-chip-deal-report-125958447.html"
     },
     {
-      "title": "Nvidia Just Hit a Reality Check: Backlog vs. Circular AI Funding in 2027",
-      "summary": "In this market breakdown, 24/7 Wall St. Analysts Lee Jackson and Doug McIntyre discuss what is next for Nvidia heading into 2027. Despite fresh headlines such as Elon Musk\u2019s claim regarding over 1.2 million operational Blackwell chips,  both contend that Nvidia\u2019s supercharged multi-year run is likely cooling. Lee pushes back on triple-digit or $1,000-style moonshot expectations, comparing the setup to past mega-winners like Netflix which eventually moderated. They also examine circular AI financing tied to players like OpenAI and Anthropic, noting why shareholders might actually welcome tighter guardrails on balance-sheet checkbooks.",
-      "pub_date": "2026-12-30T18:25:37Z",
+      "title": "Elon Musk\u2019s Nvidia post misses a big 2027 stock warning",
+      "summary": "His brief X defense skips a bigger test.",
+      "pub_date": "2026-12-31T00:37:00Z",
+      "source": "TheStreet",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-nvidia-post-misses-003700652.html"
+    },
+    {
+      "title": "Jim Cramer Has Been Picking Stocks for Decades but Says Your First $10,000 Belongs in an Index Fund",
+      "summary": "Cramer's rule for new investors hasn't budged since 2019, but the fund behind it has quietly reshuffled its biggest bets. What does that simple starter choice really hold, and what risk hides inside it?",
+      "pub_date": "2026-12-31T00:07:19Z",
       "source": "24/7 Wall St.",
-      "url": "https://finance.yahoo.com/video/nvidia-just-hit-reality-check-182537812.html"
+      "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-picking-stocks-decades-000719157.html"
     },
     {
-      "title": "The China Bill \u201cStops Almost Any Export of Any Advanced Microchip.\u201d Nvidia Holders Should Model China at Zero",
-      "summary": "Key TakeawaysA chip export bill becomes law on Jan. 1 without President Trump\u2019s signature, and author Stephen Witt says it stops almost any advanced chip from reaching China.",
-      "pub_date": "2026-12-30T18:24:35Z",
-      "source": "TIKR",
-      "url": "https://finance.yahoo.com/technology/ai/articles/china-bill-stops-almost-export-182435075.html"
-    },
-    {
-      "title": "Broadcom Will Lend Oracle $15.7 Billion to Buy Broadcom\u2019s Own Chips",
-      "summary": "Neither company bothered to name themselves in their latest filings, owing to the circularity of the deal.",
-      "pub_date": "2026-12-30T18:19:05Z",
-      "source": "Moby",
-      "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-lend-oracle-15-7-181905362.html"
-    },
-    {
-      "title": "Where Investors Are Moving Their Money After Bitcoin Just Crashed From $120K to $48K",
-      "summary": "Bitcoin is trending in the wrong direction as 2026 comes to a close. 24/7 Wall St. Analysts Lee Jackson and Doug McIntyre are breaking down some of the reasons for this, and discussing where many investors are opting to put their money instead. Comparing a potential crypto collapse to the dot-com crash, when even giants like Apple, Amazon, and Nvidia fell into the single digits, the two discuss what happens if massive amounts of digital wealth suddenly need a new home. Sharing a Warren Buffett-style skepticism toward digital assets altogether, Lee also explains why losing investor trust would trigger a massive \"credibility bomb\" that could take years to rebuild.",
-      "pub_date": "2026-12-30T18:16:00Z",
-      "source": "24/7 Wall St.",
-      "url": "https://finance.yahoo.com/video/where-investors-moving-money-bitcoin-181600612.html"
-    },
-    {
-      "title": "Broadcom Could Lend Oracle $15.7 Billion for OpenAI's Nvidia Rival",
-      "summary": "The loan's 5.5% rate is well below the 7% to 8.65% Oracle paid on bonds in November",
-      "pub_date": "2026-12-30T18:15:51Z",
-      "source": "GuruFocus.com",
-      "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-could-lend-oracle-15-181551924.html"
+      "title": "Why Cisco Stock Bumped Higher Today",
+      "summary": "There were reports of major hacking incidents against Google and Anthropic.",
+      "pub_date": "2026-12-31T00:06:30Z",
+      "source": "Motley Fool",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/why-cisco-stock-bumped-higher-000630131.html"
     }
   ]
 }

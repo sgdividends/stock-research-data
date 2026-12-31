@@ -1,7 +1,35 @@
 {
   "ticker": "CSCO",
-  "generated_at": "2026-12-30T18:57:11.069958+00:00",
+  "generated_at": "2026-12-31T00:49:31.615261+00:00",
   "items": [
+    {
+      "title": "Cisco Systems (CSCO) Sees Fresh Cybersecurity Demand From AI Security Concerns",
+      "summary": "Cisco Systems (NasdaqGS:CSCO) is seeing stronger cybersecurity inquiries after a Google AI breach exposed sensitive model training data in December 2026. Enterprise clients are requesting combined networking and security reviews from Cisco that cover AI data centers and model access controls. Channel partners report fresh interest in Cisco zero trust and workload protection tools specifically for AI development and inference environments. The surge in cybersecurity demand for Cisco following...",
+      "pub_date": "2026-12-31T00:09:31Z",
+      "source": "Simply Wall St.",
+      "url": "https://finance.yahoo.com/technology/ai/articles/cisco-systems-csco-sees-fresh-000931989.html"
+    },
+    {
+      "title": "Why Cisco Stock Bumped Higher Today",
+      "summary": "There were reports of major hacking incidents against Google and Anthropic.",
+      "pub_date": "2026-12-31T00:06:30Z",
+      "source": "Motley Fool",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/why-cisco-stock-bumped-higher-000630131.html"
+    },
+    {
+      "title": "You Haven't Missed Cisco, But The Bar Is High",
+      "summary": "If you have watched Cisco Systems stock this year, it probably feels like you missed it. The shares have returned about 27% over the past three months, dividends included, and on Tuesday they closed at their highest price of the past year. The business behind that run is real, but this price pays for Cisco to beat its own forecast, so its next report decides whether you are late.",
+      "pub_date": "2026-12-30T21:55:48Z",
+      "source": "Trefis",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/havent-missed-cisco-bar-high-215548691.html"
+    },
+    {
+      "title": "Cisco Systems (CSCO) Ascends While Market Falls: Some Facts to Note",
+      "summary": "In the most recent trading session, Cisco Systems (CSCO) closed at $137.38, indicating a +1.8% shift from the previous trading day.",
+      "pub_date": "2026-12-30T21:45:03Z",
+      "source": "Zacks",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/cisco-systems-csco-ascends-while-214503946.html"
+    },
     {
       "title": "Cisco Stock Hits Record High \u2013 Is More Upside Ahead in 2027?",
       "summary": "Cisco Systems (CSCO) stock rose 2% in Tuesday\u2019s regular trading, hitting a new all-time high. The stock is up another 1.5% in premarket trading today. The gain came as cybersecurity stocks rallied after Alphabet (GOOGL) disclosed that an unauthorized party had obtained copies of code from two Gemini AI models. Heading into 2027, analysts have a Moderate Buy consensus on CSCO stock, with an average price target of $127.75. This implies 5.3% downside from its December 29 closing price of $134.95.",
@@ -29,34 +57,6 @@
       "pub_date": "2026-12-30T16:40:08Z",
       "source": "Trefis",
       "url": "https://finance.yahoo.com/markets/stocks/articles/arista-stock-prices-growth-management-164008061.html"
-    },
-    {
-      "title": "Cisco Stock Leads a Surprising Wall Street Shift for 2027",
-      "summary": "Cybersecurity and networking companies dominate Wall Street's momentum rankings.",
-      "pub_date": "2026-12-30T15:32:32Z",
-      "source": "GuruFocus.com",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/cisco-stock-leads-surprising-wall-153232546.html"
-    },
-    {
-      "title": "Cisco Stock Finally Beat Its Dot-Com Peak\u2026 Sort Of",
-      "summary": "Cisco's share price has finally cleared its 2000 bubble high, yet two other yardsticks tell a humbler story. Buybacks, inflation, and a margin squeeze decide whether this comeback is real or just a trick of the numbers.",
-      "pub_date": "2026-12-30T15:08:20Z",
-      "source": "24/7 Wall St.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/cisco-stock-finally-beat-dot-150820818.html"
-    },
-    {
-      "title": "Cybersecurity Stocks Rise After Alphabet Discloses Google Gemini Breach",
-      "summary": "US cybersecurity stocks rose Wednesday following Alphabet's (GOOG, GOOGL) disclosure a day earlier t",
-      "pub_date": "2026-12-30T15:07:44Z",
-      "source": "MT Newswires",
-      "url": "https://finance.yahoo.com/technology/ai/articles/cybersecurity-stocks-rise-alphabet-discloses-150744207.html"
-    },
-    {
-      "title": "Musk: SpaceX Has \u201cPlenty of Excess Compute\u201d; the Bottleneck Is NVLink and Ethernet. That\u2019s Where Nvidia\u2019s Next Edge Is",
-      "summary": "Key TakeawaysElon Musk said NVLink and Ethernet throughput are major limits on SpaceX\u2019s latest AI training run, which has compute to spare. Nvidia\u2019s networking revenue reached $21 billion in its October quarter, and its NVLink domains are set to grow from 72 GPUs to as many as 1,152.",
-      "pub_date": "2026-12-30T13:06:32Z",
-      "source": "TIKR",
-      "url": "https://finance.yahoo.com/technology/ai/articles/musk-spacex-plenty-excess-compute-130632432.html"
     }
   ]
 }
