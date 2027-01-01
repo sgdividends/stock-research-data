@@ -1,7 +1,14 @@
 {
   "ticker": "NOW",
-  "generated_at": "2026-12-31T19:24:36.591338+00:00",
+  "generated_at": "2027-01-01T01:07:27.304562+00:00",
   "items": [
+    {
+      "title": "What Moved BlackBerry Stock On Wednesday?",
+      "summary": "BlackBerry stock rose 11.7% on Wednesday, December 30. The S&P 500 fell 0.8% in the same session. The earnings calendar showed no report from the company from December 27 to December 30, and it filed nothing with the SEC on December 30. Its shares were higher that morning as cybersecurity stocks drew attention after code for Google's Gemini AI was stolen from a Google testing environment.",
+      "pub_date": "2026-12-31T19:25:02Z",
+      "source": "Trefis",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/moved-blackberry-stock-wednesday-192502494.html"
+    },
     {
       "title": "Arista Networks vs. ServiceNow: Which Technology Stock Is a Better Buy for 2027?",
       "summary": "Arista's 12-month revenue reached almost $12 billion, growth of approximately 41%, while ServiceNow's reached about $15.4 billion, up approximately 22%.",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-31T11:47:00Z",
       "source": "Zacks",
       "url": "https://finance.yahoo.com/markets/stocks/articles/3-ai-stocks-watch-balance-114700825.html"
-    },
-    {
-      "title": "ServiceNow Is Down 45% in 2026 While Shopify Is Up 14%: Which Is the Better Buy?",
-      "summary": "Key TakeawaysServiceNow is down 45% in 2026 and Shopify is up 14%, even though ServiceNow beat the top of its own guidance in its latest quarter. Analysts still expect ServiceNow\u2019s earnings per share to grow about 19% a year through 2028, so nearly all of the drop came from a lower multiple.",
-      "pub_date": "2026-12-30T20:07:21Z",
-      "source": "TIKR",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/servicenow-down-45-2026-while-200721236.html"
     }
   ]
 }

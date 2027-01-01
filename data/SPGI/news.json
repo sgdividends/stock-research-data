@@ -1,7 +1,14 @@
 {
   "ticker": "SPGI",
-  "generated_at": "2026-12-31T19:24:49.227583+00:00",
+  "generated_at": "2027-01-01T01:07:42.424767+00:00",
   "items": [
+    {
+      "title": "The stock market was supposed to soar in 2026. What went wrong?",
+      "summary": "The stock market ended 2026 on a whimper after strong years in 2023, 2024 and 2025. What went wrong?",
+      "pub_date": "2026-12-31T21:29:49Z",
+      "source": "USA TODAY",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-supposed-soar-2026-212949181.html"
+    },
     {
       "title": "Credit Ratings and Indices Businesses Remain S&P Global\u2019s (SPGI) Biggest Competitive Advantages",
       "summary": "GreensKeeper Asset Management\u2019s Q3 2026 scorecard reports that the Value Fund declined 0.9% in Q3, bringing the year-to-date return to 1.0%. A copy of the letter can be downloaded here. Despite stable headline equity indices, the broader market shows significant strain as bond yields rise due to persistent inflation and increased debt issuance. The letter [\u2026]",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-29T16:54:17Z",
       "source": "MT Newswires",
       "url": "https://finance.yahoo.com/real-estate/articles/home-price-growth-eases-october-165417974.html"
-    },
-    {
-      "title": "S&P Global casts fresh doubt on Nvidia's financial outlook",
-      "summary": "Record revenue arrived with an unwelcome companion.",
-      "pub_date": "2026-12-29T16:15:38Z",
-      "source": "TheStreet",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/p-global-casts-fresh-doubt-161538165.html"
     }
   ]
 }

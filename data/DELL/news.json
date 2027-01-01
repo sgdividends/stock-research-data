@@ -1,7 +1,21 @@
 {
   "ticker": "DELL",
-  "generated_at": "2026-12-31T19:23:59.064877+00:00",
+  "generated_at": "2027-01-01T01:06:50.722728+00:00",
   "items": [
+    {
+      "title": "These Were the Hottest S&P 500 Stocks of 2026",
+      "summary": "Tech names dominate the list of the S&P 500's top 25 stocks of 2026, but some of the winners might surprise you.",
+      "pub_date": "2026-12-31T21:57:36Z",
+      "source": "Kiplinger",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/were-hottest-p-500-stocks-215736940.html"
+    },
+    {
+      "title": "Is Dell Stock A Real Bargain After Its Drop?",
+      "summary": "Dell Technologies stock has lost about a third of its value since the end of September, while the S&P 500 slipped about 4%. The shares now trade at about 15 times Dell's earnings over the past year, against about 22 times for the typical S&P 500 company. Is that a growing business on sale, or a fair price for profits that may not hold.",
+      "pub_date": "2026-12-31T20:25:07Z",
+      "source": "Trefis",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/dell-stock-real-bargain-drop-202507782.html"
+    },
     {
       "title": "Apple Near Its High: Too Late To Buy?",
       "summary": "This is for you if you own Apple and will soon retire and live on your savings, or already do. Apple has had a strong year and sits close to its high, so buying more can feel late. For the business, we think it is probably not too late. The bigger question is what being wrong would cost you, because a stock can be a good one and still be wrong for money you need soon.",
@@ -43,20 +57,6 @@
       "pub_date": "2026-12-31T12:36:00Z",
       "source": "Zacks",
       "url": "https://finance.yahoo.com/markets/stocks/articles/hpe-sustain-operating-margin-expansion-123600157.html"
-    },
-    {
-      "title": "Can SMCI Turn Record AI Revenues Into Positive Cash Flow?",
-      "summary": "Super Micro Computer posts record AI-driven revenues but faces a cash flow challenge as inventory and receivables absorb billions.",
-      "pub_date": "2026-12-31T12:24:00Z",
-      "source": "Zacks",
-      "url": "https://finance.yahoo.com/technology/ai/articles/smci-turn-record-ai-revenues-122400615.html"
-    },
-    {
-      "title": "Is Cisco Stock Priced Right Against Its Peers?",
-      "summary": "If you own Cisco Systems or are weighing it, the real question is what its price pays for. Among the six companies in its peer group, Cisco grew its sales the slowest over the past year. Yet its shares trade at about 36 times earnings, against about 15 times for Dell Technologies. So is that higher price backed by something Cisco's business really delivers.",
-      "pub_date": "2026-12-31T12:05:23Z",
-      "source": "Trefis",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/cisco-stock-priced-against-peers-120523123.html"
     }
   ]
 }

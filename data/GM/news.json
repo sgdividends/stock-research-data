@@ -1,7 +1,14 @@
 {
   "ticker": "GM",
-  "generated_at": "2026-12-31T19:24:13.352278+00:00",
+  "generated_at": "2027-01-01T01:07:04.487249+00:00",
   "items": [
+    {
+      "title": "Sector Update: Consumer Stocks Lower in Late Afternoon Trading",
+      "summary": "Consumer stocks declined late Thursday afternoon with the State Street Consumer Staples Select Secto",
+      "pub_date": "2026-12-31T20:20:26Z",
+      "source": "MT Newswires",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-lower-afternoon-202026899.html"
+    },
     {
       "title": "Ford Cut Its Recalls In 2026 And Still Had More Than Any Other Automaker",
       "summary": "Data from NHTSA show Ford filed 101 recalls in 2026, compared to 53 by Stellantis and 29 by General Motors.",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-31T12:05:01Z",
       "source": "Motley Fool",
       "url": "https://finance.yahoo.com/markets/stocks/articles/detroits-dinosaurs-learning-tricks-time-120501200.html"
-    },
-    {
-      "title": "Wolfe Research Names Its Top Stock Buyback Candidates for 2027. These Are the Top Picks.",
-      "summary": "Walt Disney, General Motors and Crocs are among the companies identified by Wolfe Research as having substantial capacity to repurchase their own shares.",
-      "pub_date": "2026-12-31T11:03:01Z",
-      "source": "International Business Times",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/wolfe-research-names-top-stock-110301812.html"
     }
   ]
 }
