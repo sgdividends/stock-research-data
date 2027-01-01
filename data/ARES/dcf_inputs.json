@@ -1,8 +1,8 @@
 {
   "ticker": "ARES",
-  "price": 137.04,
-  "beta": 1.507,
-  "market_cap": 45491277824,
+  "price": 126.26,
+  "beta": 1.466,
+  "market_cap": 41912795136,
   "ocf_ttm": -514876000.0,
   "capex_ttm": 99695000.0,
   "da_ttm": null,
@@ -12,5 +12,5 @@
   "shares": 331956235,
   "rev_cagr": 0.2239,
   "latest_rev_yoy": -0.187,
-  "last_updated": "2026-12-02 -- auto-refreshed via GitHub Actions (refresh_fundamentals.py); sbc_est needs manual patch from the 10-K before use in enhanced_iv.py"
+  "last_updated": "2027-01-01 -- auto-refreshed via GitHub Actions (refresh_fundamentals.py); sbc_est needs manual patch from the 10-K before use in enhanced_iv.py"
 }

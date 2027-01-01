@@ -1,16 +1,17 @@
 {
   "ticker": "IDXX",
-  "price": 539.365,
-  "beta": 1.549,
-  "market_cap": 42546728960,
-  "ocf_ttm": 1210091000.0,
-  "capex_ttm": 141984000.0,
-  "da_ttm": 148803000.0,
+  "price": 721.82,
+  "beta": 1.42,
+  "market_cap": 56869502976,
+  "ocf_ttm": 1418887000.0,
+  "capex_ttm": 118886000.0,
+  "da_ttm": 158018000.0,
   "sbc_est": null,
-  "cash": 200528000,
-  "debt": 1105451008,
-  "shares": 78882997,
+  "cash": 197536000,
+  "debt": 972963008,
+  "shares": 78786265,
   "rev_cagr": 0.0852,
-  "latest_rev_yoy": 0.143,
-  "last_updated": "2026-07-24 -- auto-refreshed via GitHub Actions (refresh_fundamentals.py); sbc_est needs manual patch from the 10-K before use in enhanced_iv.py"
+  "latest_rev_yoy": 0.099,
+  "last_updated": "2027-01-01 -- auto-refreshed via GitHub Actions (refresh_fundamentals.py); sbc_est needs manual patch from the 10-K before use in enhanced_iv.py"
+}"
 }

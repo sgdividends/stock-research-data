@@ -1,16 +1,16 @@
 {
   "ticker": "URI",
-  "price": 1139.71,
-  "beta": null,
-  "market_cap": 70938386432,
-  "ocf_ttm": 5742000000.0,
-  "capex_ttm": 5110000000.0,
-  "da_ttm": 3213000000.0,
+  "price": 1090.22,
+  "beta": 1.82,
+  "market_cap": 67502702592,
+  "ocf_ttm": 6190000000.0,
+  "capex_ttm": 5298000000.0,
+  "da_ttm": 3273000000.0,
   "sbc_est": null,
-  "cash": 112000000,
-  "debt": 15384999936,
-  "shares": 62242489,
+  "cash": 153000000,
+  "debt": 15866999808,
+  "shares": 61916588,
   "rev_cagr": 0.1141,
-  "latest_rev_yoy": 0.118,
-  "last_updated": "2026-07-24 -- auto-refreshed via GitHub Actions (refresh_fundamentals.py); sbc_est needs manual patch from the 10-K before use in enhanced_iv.py"
+  "latest_rev_yoy": 0.157,
+  "last_updated": "2027-01-01 -- auto-refreshed via GitHub Actions (refresh_fundamentals.py); sbc_est needs manual patch from the 10-K before use in enhanced_iv.py"
 }

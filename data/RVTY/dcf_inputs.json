@@ -1,16 +1,16 @@
 {
   "ticker": "RVTY",
-  "price": 112.52,
-  "beta": 1.091,
-  "market_cap": 12552706048,
-  "ocf_ttm": 570008000.0,
-  "capex_ttm": 77315000.0,
-  "da_ttm": 412974000.0,
+  "price": 156.31,
+  "beta": 1.079,
+  "market_cap": 17450254336,
+  "ocf_ttm": 655837000.0,
+  "capex_ttm": 65365000.0,
+  "da_ttm": 413092000.0,
   "sbc_est": null,
-  "cash": 860320000,
-  "debt": 3350179072,
-  "shares": 111559773,
+  "cash": 592798976,
+  "debt": 2765031936,
+  "shares": 111638757,
   "rev_cagr": -0.0482,
-  "latest_rev_yoy": 0.07,
-  "last_updated": "2026-08-01 -- auto-refreshed via GitHub Actions (refresh_fundamentals.py); sbc_est needs manual patch from the 10-K before use in enhanced_iv.py"
+  "latest_rev_yoy": 0.043,
+  "last_updated": "2027-01-01 -- auto-refreshed via GitHub Actions (refresh_fundamentals.py); sbc_est needs manual patch from the 10-K before use in enhanced_iv.py"
 }

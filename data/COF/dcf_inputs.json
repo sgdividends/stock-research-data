@@ -1,8 +1,8 @@
 {
   "ticker": "COF",
-  "price": 182.54,
-  "beta": 1.088,
-  "market_cap": 109803864064,
+  "price": 166.28,
+  "beta": 1.112,
+  "market_cap": 100022935552,
   "ocf_ttm": 28010000000.0,
   "capex_ttm": 1756000000.0,
   "da_ttm": 6266000000.0,
@@ -10,7 +10,8 @@
   "cash": 52224000000,
   "debt": 55083999232,
   "shares": 601533153,
-  "rev_cagr": 0.1598,
+  "rev_cagr": null,
   "latest_rev_yoy": 0.062,
-  "last_updated": "2026-12-02 -- auto-refreshed via GitHub Actions (refresh_fundamentals.py); sbc_est needs manual patch from the 10-K before use in enhanced_iv.py"
+  "last_updated": "2027-01-01 -- auto-refreshed via GitHub Actions (refresh_fundamentals.py); sbc_est needs manual patch from the 10-K before use in enhanced_iv.py"
+}
 }

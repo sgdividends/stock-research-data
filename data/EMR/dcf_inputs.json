@@ -1,16 +1,16 @@
 {
   "ticker": "EMR",
-  "price": 144.9,
-  "beta": 1.244,
-  "market_cap": 81158479872,
-  "ocf_ttm": 3558000000.0,
-  "capex_ttm": 443000000.0,
-  "da_ttm": 1479000000.0,
+  "price": 159.45,
+  "beta": 1.202,
+  "market_cap": 87543939072,
+  "ocf_ttm": 3564000000.0,
+  "capex_ttm": 509000000.0,
+  "da_ttm": 1480000000.0,
   "sbc_est": null,
-  "cash": 1791000064,
-  "debt": 14056999936,
-  "shares": 560100000,
-  "rev_cagr": 0.0928,
-  "latest_rev_yoy": 0.029,
-  "last_updated": "2026-07-24 -- auto-refreshed via GitHub Actions (refresh_fundamentals.py); sbc_est needs manual patch from the 10-K before use in enhanced_iv.py"
+  "cash": 1806000000,
+  "debt": 12869000192,
+  "shares": 549036956,
+  "rev_cagr": 0.0777,
+  "latest_rev_yoy": 0.071,
+  "last_updated": "2027-01-01 -- auto-refreshed via GitHub Actions (refresh_fundamentals.py); sbc_est needs manual patch from the 10-K before use in enhanced_iv.py"
 }

@@ -1,16 +1,16 @@
 {
   "ticker": "PM",
-  "price": 187.3,
-  "beta": 0.4,
-  "market_cap": 291928276992,
-  "ocf_ttm": 14264000000.0,
-  "capex_ttm": 1542000000.0,
-  "da_ttm": 2049000000.0,
+  "price": 183.75,
+  "beta": 0.392,
+  "market_cap": 286402969600,
+  "ocf_ttm": 15154000000.0,
+  "capex_ttm": 1559000000.0,
+  "da_ttm": 2055000000.0,
   "sbc_est": null,
-  "cash": 6002999808,
-  "debt": 49138999296,
-  "shares": 1558613439,
+  "cash": 6693000192,
+  "debt": 47730999296,
+  "shares": 1558655629,
   "rev_cagr": 0.0857,
-  "latest_rev_yoy": 0.104,
-  "last_updated": "2026-09-01 -- auto-refreshed via GitHub Actions (refresh_fundamentals.py); sbc_est needs manual patch from the 10-K before use in enhanced_iv.py"
+  "latest_rev_yoy": 0.055,
+  "last_updated": "2027-01-01 -- auto-refreshed via GitHub Actions (refresh_fundamentals.py); sbc_est needs manual patch from the 10-K before use in enhanced_iv.py"
 }

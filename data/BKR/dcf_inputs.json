@@ -1,8 +1,8 @@
 {
   "ticker": "BKR",
-  "price": 49.52,
-  "beta": 1.058,
-  "market_cap": 49177247744,
+  "price": 47.83,
+  "beta": 1.095,
+  "market_cap": 47498944512,
   "ocf_ttm": 4512000000.0,
   "capex_ttm": 1284000000.0,
   "da_ttm": 1519000000.0,
@@ -12,5 +12,5 @@
   "shares": 993078473,
   "rev_cagr": 0.0944,
   "latest_rev_yoy": 0.145,
-  "last_updated": "2026-12-02 -- auto-refreshed via GitHub Actions (refresh_fundamentals.py); sbc_est needs manual patch from the 10-K before use in enhanced_iv.py"
+  "last_updated": "2027-01-01 -- auto-refreshed via GitHub Actions (refresh_fundamentals.py); sbc_est needs manual patch from the 10-K before use in enhanced_iv.py"
 }

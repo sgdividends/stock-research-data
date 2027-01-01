@@ -1,16 +1,16 @@
 {
   "ticker": "TPR",
-  "price": 115.04,
-  "beta": 1.432,
-  "market_cap": 22938019840,
-  "ocf_ttm": 1978500000.0,
-  "capex_ttm": 166000000.0,
-  "da_ttm": 217200000.0,
+  "price": 132.15,
+  "beta": 1.408,
+  "market_cap": 25969653760,
+  "ocf_ttm": 2062500000.0,
+  "capex_ttm": 182000000.0,
+  "da_ttm": 220200000.0,
   "sbc_est": null,
-  "cash": 1152000000,
-  "debt": 3956100096,
-  "shares": 199391678,
+  "cash": 782000000,
+  "debt": 4254000128,
+  "shares": 196516496,
   "rev_cagr": 0.0632,
-  "latest_rev_yoy": 0.089,
-  "last_updated": "2026-10-01 -- auto-refreshed via GitHub Actions (refresh_fundamentals.py); sbc_est needs manual patch from the 10-K before use in enhanced_iv.py"
+  "latest_rev_yoy": 0.111,
+  "last_updated": "2027-01-01 -- auto-refreshed via GitHub Actions (refresh_fundamentals.py); sbc_est needs manual patch from the 10-K before use in enhanced_iv.py"
 }

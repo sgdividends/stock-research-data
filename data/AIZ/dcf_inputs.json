@@ -1,16 +1,16 @@
 {
   "ticker": "AIZ",
-  "price": 273.8,
-  "beta": 0.555,
-  "market_cap": 13566142464,
-  "ocf_ttm": 1681800000.0,
-  "capex_ttm": 229800000.0,
-  "da_ttm": 259800000.0,
+  "price": 303.51,
+  "beta": 0.47,
+  "market_cap": 14892280832,
+  "ocf_ttm": 2051600000.0,
+  "capex_ttm": 217800000.0,
+  "da_ttm": 273800000.0,
   "sbc_est": null,
-  "cash": 1921500032,
-  "debt": 2207500032,
-  "shares": 49547637,
+  "cash": 2078599936,
+  "debt": 2208699904,
+  "shares": 49066851,
   "rev_cagr": 0.0793,
-  "latest_rev_yoy": 0.113,
-  "last_updated": "2026-07-24 -- auto-refreshed via GitHub Actions (refresh_fundamentals.py); sbc_est needs manual patch from the 10-K before use in enhanced_iv.py"
-}}
+  "latest_rev_yoy": 0.092,
+  "last_updated": "2027-01-01 -- auto-refreshed via GitHub Actions (refresh_fundamentals.py); sbc_est needs manual patch from the 10-K before use in enhanced_iv.py"
+}

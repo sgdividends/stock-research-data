@@ -1,16 +1,16 @@
 {
   "ticker": "PEP",
-  "price": 140.34,
-  "beta": 0.361,
-  "market_cap": 191704432640,
-  "ocf_ttm": 13456000000.0,
-  "capex_ttm": 4174000000.0,
-  "da_ttm": 4358000000.0,
+  "price": 139.26,
+  "beta": 0.305,
+  "market_cap": 189775314944,
+  "ocf_ttm": 14569000000.0,
+  "capex_ttm": 4098000000.0,
+  "da_ttm": 4436000000.0,
   "sbc_est": null,
-  "cash": 10716000256,
-  "debt": 53213999104,
-  "shares": 1366000000,
+  "cash": 11162999808,
+  "debt": 51881000960,
+  "shares": 1362741092,
   "rev_cagr": 0.0283,
-  "latest_rev_yoy": 0.064,
-  "last_updated": "2026-09-01 -- auto-refreshed via GitHub Actions (refresh_fundamentals.py); sbc_est needs manual patch from the 10-K before use in enhanced_iv.py"
+  "latest_rev_yoy": 0.056,
+  "last_updated": "2027-01-01 -- auto-refreshed via GitHub Actions (refresh_fundamentals.py); sbc_est needs manual patch from the 10-K before use in enhanced_iv.py"
 }

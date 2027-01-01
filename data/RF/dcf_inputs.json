@@ -1,16 +1,16 @@
 {
   "ticker": "RF",
-  "price": 30.95,
-  "beta": 1.012,
-  "market_cap": null,
-  "ocf_ttm": 1982000000.0,
-  "capex_ttm": 29000000.0,
+  "price": 24.04,
+  "beta": 1.02,
+  "market_cap": 20406290432,
+  "ocf_ttm": 902000000.0,
+  "capex_ttm": 187000000.0,
   "da_ttm": 85000000.0,
   "sbc_est": null,
-  "cash": 9925999616,
-  "debt": 7628000256,
-  "shares": null,
-  "rev_cagr": 0.0165,
-  "latest_rev_yoy": 0.034,
-  "last_updated": "2026-08-01 -- auto-refreshed via GitHub Actions (refresh_fundamentals.py); sbc_est needs manual patch from the 10-K before use in enhanced_iv.py"
+  "cash": 3366000128,
+  "debt": 11651000320,
+  "shares": 848847340,
+  "rev_cagr": null,
+  "latest_rev_yoy": 0.052,
+  "last_updated": "2027-01-01 -- auto-refreshed via GitHub Actions (refresh_fundamentals.py); sbc_est needs manual patch from the 10-K before use in enhanced_iv.py"
 }

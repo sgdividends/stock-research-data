@@ -1,8 +1,8 @@
 {
   "ticker": "CDNS",
-  "price": 312.13,
-  "beta": 1.102,
-  "market_cap": 85641920512,
+  "price": 268.19,
+  "beta": 1.114,
+  "market_cap": 73585704960,
   "ocf_ttm": 1967931000.0,
   "capex_ttm": 211270000.0,
   "da_ttm": 386927000.0,
@@ -12,5 +12,5 @@
   "shares": 274379000,
   "rev_cagr": 0.1414,
   "latest_rev_yoy": 0.22,
-  "last_updated": "2026-12-02 -- auto-refreshed via GitHub Actions (refresh_fundamentals.py); sbc_est needs manual patch from the 10-K before use in enhanced_iv.py"
+  "last_updated": "2027-01-01 -- auto-refreshed via GitHub Actions (refresh_fundamentals.py); sbc_est needs manual patch from the 10-K before use in enhanced_iv.py"
 }

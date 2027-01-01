@@ -1,16 +1,16 @@
 {
   "ticker": "DELL",
-  "price": 353.01,
-  "beta": 1.436,
-  "market_cap": 224448266240,
+  "price": 357.6,
+  "beta": 1.509,
+  "market_cap": 222975098880,
   "ocf_ttm": 12152000000.0,
   "capex_ttm": 3592000000.0,
   "da_ttm": 3041000000.0,
   "sbc_est": null,
   "cash": 13553000448,
-  "debt": 37696999424,
-  "shares": 635812750,
+  "debt": 38556999680,
+  "shares": 623532152,
   "rev_cagr": 0.0353,
   "latest_rev_yoy": 1.034,
-  "last_updated": "2026-12-02 -- auto-refreshed via GitHub Actions (refresh_fundamentals.py); sbc_est needs manual patch from the 10-K before use in enhanced_iv.py"
-}
+  "last_updated": "2027-01-01 -- auto-refreshed via GitHub Actions (refresh_fundamentals.py); sbc_est needs manual patch from the 10-K before use in enhanced_iv.py"
+}}

@@ -1,8 +1,8 @@
 {
   "ticker": "C",
-  "price": 119.09,
-  "beta": 1.154,
-  "market_cap": 197118296064,
+  "price": 109.7,
+  "beta": 1.159,
+  "market_cap": 181575925760,
   "ocf_ttm": 4380000000.0,
   "capex_ttm": 6104000000.0,
   "da_ttm": 4567000000.0,
@@ -10,7 +10,8 @@
   "cash": 1172846018560,
   "debt": 888902975488,
   "shares": 1655204519,
-  "rev_cagr": 0.0459,
+  "rev_cagr": 0.042,
   "latest_rev_yoy": 0.08,
-  "last_updated": "2026-12-02 -- auto-refreshed via GitHub Actions (refresh_fundamentals.py); sbc_est needs manual patch from the 10-K before use in enhanced_iv.py"
+  "last_updated": "2027-01-01 -- auto-refreshed via GitHub Actions (refresh_fundamentals.py); sbc_est needs manual patch from the 10-K before use in enhanced_iv.py"
+}
 }

@@ -1,8 +1,8 @@
 {
   "ticker": "CRH",
-  "price": 95.79,
-  "beta": 1.219,
-  "market_cap": 63722450944,
+  "price": 85.27,
+  "beta": 1.186,
+  "market_cap": 56724221952,
   "ocf_ttm": 5186000000.0,
   "capex_ttm": 2646000000.0,
   "da_ttm": 2229000000.0,
@@ -12,5 +12,5 @@
   "shares": 665230751,
   "rev_cagr": 0.046,
   "latest_rev_yoy": 0.03,
-  "last_updated": "2026-12-02 -- auto-refreshed via GitHub Actions (refresh_fundamentals.py); sbc_est needs manual patch from the 10-K before use in enhanced_iv.py"
+  "last_updated": "2027-01-01 -- auto-refreshed via GitHub Actions (refresh_fundamentals.py); sbc_est needs manual patch from the 10-K before use in enhanced_iv.py"
 }

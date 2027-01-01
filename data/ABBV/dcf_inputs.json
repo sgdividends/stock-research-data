@@ -1,8 +1,8 @@
 {
   "ticker": "ABBV",
-  "price": 284.83,
-  "beta": 0.192,
-  "market_cap": 503470129152,
+  "price": 290.78,
+  "beta": 0.199,
+  "market_cap": 513987444736,
   "ocf_ttm": 20089000000.0,
   "capex_ttm": 1217000000.0,
   "da_ttm": 7667000000.0,
@@ -12,5 +12,5 @@
   "shares": 1767616306,
   "rev_cagr": 0.0175,
   "latest_rev_yoy": 0.103,
-  "last_updated": "2026-12-02 -- auto-refreshed via GitHub Actions (refresh_fundamentals.py); sbc_est needs manual patch from the 10-K before use in enhanced_iv.py"
+  "last_updated": "2027-01-01 -- auto-refreshed via GitHub Actions (refresh_fundamentals.py); sbc_est needs manual patch from the 10-K before use in enhanced_iv.py"
 }

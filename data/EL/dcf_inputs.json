@@ -1,16 +1,16 @@
 {
   "ticker": "EL",
-  "price": 83.9,
-  "beta": 1.261,
-  "market_cap": null,
-  "ocf_ttm": 1798000000.0,
-  "capex_ttm": 513000000.0,
-  "da_ttm": 808000000.0,
+  "price": 100.79,
+  "beta": 1.192,
+  "market_cap": 36519288832,
+  "ocf_ttm": 1947000000.0,
+  "capex_ttm": 430000000.0,
+  "da_ttm": 787000000.0,
   "sbc_est": null,
-  "cash": 3126000128,
-  "debt": 9299999744,
-  "shares": null,
-  "rev_cagr": -0.0687,
-  "latest_rev_yoy": 0.046,
-  "last_updated": "2026-08-01 -- auto-refreshed via GitHub Actions (refresh_fundamentals.py); sbc_est needs manual patch from the 10-K before use in enhanced_iv.py"
+  "cash": 3198000128,
+  "debt": 9200000000,
+  "shares": 362330460,
+  "rev_cagr": -0.0184,
+  "latest_rev_yoy": 0.067,
+  "last_updated": "2027-01-01 -- auto-refreshed via GitHub Actions (refresh_fundamentals.py); sbc_est needs manual patch from the 10-K before use in enhanced_iv.py"
 }

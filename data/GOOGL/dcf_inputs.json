@@ -1,16 +1,16 @@
 {
   "ticker": "GOOGL",
-  "price": 317.69,
-  "beta": null,
-  "market_cap": 3876635279360,
-  "ocf_ttm": 185675000000.0,
-  "capex_ttm": 132402000000.0,
-  "da_ttm": 25237000000.0,
+  "price": 281.25,
+  "beta": 1.197,
+  "market_cap": 3457687486464,
+  "ocf_ttm": 179551000000.0,
+  "capex_ttm": 159804000000.0,
+  "da_ttm": 27995000000.0,
   "sbc_est": null,
-  "cash": 242473992192,
-  "debt": 112755998720,
-  "shares": 12202573129,
+  "cash": 265098002432,
+  "debt": 150330998784,
+  "shares": 12294000000,
   "rev_cagr": 0.1251,
-  "latest_rev_yoy": 0.242,
-  "last_updated": "2026-07-23 -- auto-refreshed via GitHub Actions (refresh_fundamentals.py); sbc_est needs manual patch from the 10-K before use in enhanced_iv.py"
+  "latest_rev_yoy": 0.247,
+  "last_updated": "2027-01-01 -- auto-refreshed via GitHub Actions (refresh_fundamentals.py); sbc_est needs manual patch from the 10-K before use in enhanced_iv.py"
 }

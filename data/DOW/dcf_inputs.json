@@ -1,8 +1,8 @@
 {
   "ticker": "DOW",
-  "price": 29.61,
-  "beta": 0.386,
-  "market_cap": 21434144768,
+  "price": 26.39,
+  "beta": 0.426,
+  "market_cap": 19103244288,
   "ocf_ttm": 4577000000.0,
   "capex_ttm": 2409000000.0,
   "da_ttm": 2757000000.0,
@@ -12,5 +12,5 @@
   "shares": 723881907,
   "rev_cagr": -0.1111,
   "latest_rev_yoy": 0.13,
-  "last_updated": "2026-12-02 -- auto-refreshed via GitHub Actions (refresh_fundamentals.py); sbc_est needs manual patch from the 10-K before use in enhanced_iv.py"
+  "last_updated": "2027-01-01 -- auto-refreshed via GitHub Actions (refresh_fundamentals.py); sbc_est needs manual patch from the 10-K before use in enhanced_iv.py"
 }

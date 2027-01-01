@@ -1,16 +1,16 @@
 {
   "ticker": "ZBH",
-  "price": 88.83,
-  "beta": 0.471,
-  "market_cap": 16943229952,
-  "ocf_ttm": 1743300000.0,
-  "capex_ttm": 341500000.0,
-  "da_ttm": 1108400000.0,
+  "price": 103.13,
+  "beta": 0.415,
+  "market_cap": 19517753344,
+  "ocf_ttm": 1884600000.0,
+  "capex_ttm": 377300000.0,
+  "da_ttm": 1106800000.0,
   "sbc_est": null,
-  "cash": 464500000,
-  "debt": 7601699840,
-  "shares": 190737689,
+  "cash": 426900000,
+  "debt": 7657299968,
+  "shares": 189253888,
   "rev_cagr": 0.0585,
-  "latest_rev_yoy": 0.048,
-  "last_updated": "2026-10-01 -- auto-refreshed via GitHub Actions (refresh_fundamentals.py); sbc_est needs manual patch from the 10-K before use in enhanced_iv.py"
+  "latest_rev_yoy": 0.031,
+  "last_updated": "2027-01-01 -- auto-refreshed via GitHub Actions (refresh_fundamentals.py); sbc_est needs manual patch from the 10-K before use in enhanced_iv.py"
 }
