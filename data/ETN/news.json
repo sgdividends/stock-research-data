@@ -1,7 +1,14 @@
 {
   "ticker": "ETN",
-  "generated_at": "2027-01-01T12:03:30.015320+00:00",
+  "generated_at": "2027-01-01T21:55:45.418014+00:00",
   "items": [
+    {
+      "title": "Where Does Your Electric Bill Go?",
+      "summary": "Your winter electric bill is here, and the total is up again. Same house, same lights, same fridge. A bill that was $100 in November 2019 is about $146 now.",
+      "pub_date": "2027-01-01T13:10:55Z",
+      "source": "Trefis",
+      "url": "https://finance.yahoo.com/energy/articles/where-does-electric-bill-131055137.html"
+    },
     {
       "title": "Eaton (ETN) Registers a Bigger Fall Than the Market: Important Facts to Note",
       "summary": "In the most recent trading session, Eaton (ETN) closed at $323.64, indicating a -2.26% shift from the previous trading day.",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-30T21:15:56Z",
       "source": "Motley Fool",
       "url": "https://finance.yahoo.com/markets/stocks/articles/eaton-vs-corning-stock-better-211556082.html"
-    },
-    {
-      "title": "Eaton Has a $20 Billion Backlog and Its Worst Quarter in a Decade",
-      "summary": "Record sales, a raised outlook and orders stacking up faster than ever, yet Eaton's stock keeps sliding. One political shock and a crowded AI trade are testing whether the backlog can protect a premium valuation.",
-      "pub_date": "2026-12-30T18:02:07Z",
-      "source": "24/7 Wall St.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/eaton-20-billion-backlog-worst-180207197.html"
     }
   ]
 }

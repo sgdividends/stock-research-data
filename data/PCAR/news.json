@@ -1,7 +1,14 @@
 {
   "ticker": "PCAR",
-  "generated_at": "2027-01-01T12:04:04.734957+00:00",
+  "generated_at": "2027-01-01T21:56:08.289908+00:00",
   "items": [
+    {
+      "title": "Caterpillar's Drop Made The Stock Fair, Not Cheap",
+      "summary": "If you have wanted to own Caterpillar, a stock about 45% below its June 30 high looks like the chance you were waiting for. Yet sales grew about 20% over the past year, so what fell is the price investors pay for each dollar of profit, and that price is back near where it was a year ago. The question is whether buying at that price is early.",
+      "pub_date": "2027-01-01T12:35:49Z",
+      "source": "Trefis",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/caterpillars-drop-made-stock-fair-123549567.html"
+    },
     {
       "title": "4 S&P 500 Industrial Dividend Stocks That Struggled in 2026 and Can Rebound in 2027",
       "summary": "Four industrial dividend payers lagged the market this year, each for a different reason and each with a dated 2027 trigger. One has a rebound case that doesn't depend on its worst business recovering. Which one gets there first?",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-16T16:25:30Z",
       "source": "FreightWaves",
       "url": "https://finance.yahoo.com/markets/stocks/articles/dana-paccar-form-axle-joint-162530180.html"
-    },
-    {
-      "title": "Paccar (PCAR) Falls More Steeply Than Broader Market: What Investors Need to Know",
-      "summary": "In the latest trading session, Paccar (PCAR) closed at $103.54, marking a -2.66% move from the previous day.",
-      "pub_date": "2026-12-15T22:00:03Z",
-      "source": "Zacks",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/paccar-pcar-falls-more-steeply-220003548.html"
     }
   ]
 }

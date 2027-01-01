@@ -1,7 +1,14 @@
 {
   "ticker": "CSCO",
-  "generated_at": "2027-01-01T12:03:22.840864+00:00",
+  "generated_at": "2027-01-01T21:55:38.994918+00:00",
   "items": [
+    {
+      "title": "Nvidia Or Anthropic? Being Right Can Still Cost You",
+      "summary": "You believe in AI and want shares of Nvidia or Claude's maker, Anthropic. In 2000, people believed in the internet and bought Cisco at its peak. They were right. More than 12 years later, their shares were still down 80.",
+      "pub_date": "2027-01-01T13:31:45Z",
+      "source": "Trefis",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-anthropic-being-still-cost-133145431.html"
+    },
     {
       "title": "These Were the Hottest S&P 500 Stocks of 2026",
       "summary": "Tech names dominate the list of the S&P 500's top 25 stocks of 2026, but some of the winners might surprise you.",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-31T11:23:37Z",
       "source": "Trefis",
       "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-fell-27-time-112337691.html"
-    },
-    {
-      "title": "Cisco Systems (CSCO) Sees Fresh Cybersecurity Demand From AI Security Concerns",
-      "summary": "Cisco Systems (NasdaqGS:CSCO) is seeing stronger cybersecurity inquiries after a Google AI breach exposed sensitive model training data in December 2026. Enterprise clients are requesting combined networking and security reviews from Cisco that cover AI data centers and model access controls. Channel partners report fresh interest in Cisco zero trust and workload protection tools specifically for AI development and inference environments. The surge in cybersecurity demand for Cisco following...",
-      "pub_date": "2026-12-31T00:09:31Z",
-      "source": "Simply Wall St.",
-      "url": "https://finance.yahoo.com/technology/ai/articles/cisco-systems-csco-sees-fresh-000931989.html"
     }
   ]
 }

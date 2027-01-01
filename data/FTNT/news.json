@@ -1,7 +1,14 @@
 {
   "ticker": "FTNT",
-  "generated_at": "2027-01-01T12:03:34.913633+00:00",
+  "generated_at": "2027-01-01T21:55:49.993040+00:00",
   "items": [
+    {
+      "title": "Rubrik Stock Nearly Quadrupled From Its Low. Time to Take Profits?",
+      "summary": "Rubrik closed the year on a 12-session winning streak, and the company never said a word. Behind the rally sits a valuation that asks investors to believe a lot, while slower guidance and two brutal post-earnings drops loom.",
+      "pub_date": "2027-01-01T14:52:44Z",
+      "source": "24/7 Wall St.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/rubrik-stock-nearly-quadrupled-low-145244775.html"
+    },
     {
       "title": "Cyber Budgets Are \u201cGoing to Double\u201d Over the Next 2 or 3 Years, per Dan Ives. That\u2019s Great News for Palo Alto",
       "summary": "Key TakeawaysDan Ives forecasts that cybersecurity budgets will double over the next two or three years, after AI-assisted attacks hit Wyoming\u2019s state systems and hackers reportedly stole code from Google\u2019s Gemini models. Budgets that double in three years grow about 26% a year, well above the roughly 15% a year analysts expect from Palo Alto Networks after fiscal 2027.",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-31T01:09:19Z",
       "source": "Simply Wall St.",
       "url": "https://finance.yahoo.com/technology/ai/articles/fortinet-ftnt-run-too-far-010919458.html"
-    },
-    {
-      "title": "How Wyoming Cyberattack Attention And AI Launch Have Changed The Case For Fortinet Stock",
-      "summary": "Fortinet recently launched FortiAgent, an AI workspace that ties together network and security operations across its AI-Native Security Fabric, while a cyberattack on Wyoming's government systems brought fresh attention to cybersecurity providers including Fortinet. The combination of FortiAgent's AI-driven operations tools and renewed focus on cyber risk from the Wyoming incident highlights how Fortinet's platform is positioned around complex, real world security failures rather than just...",
-      "pub_date": "2026-12-31T00:09:56Z",
-      "source": "Simply Wall St.",
-      "url": "https://finance.yahoo.com/technology/ai/articles/wyoming-cyberattack-attention-ai-launch-000956771.html"
     }
   ]
 }
