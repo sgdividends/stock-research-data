@@ -1,7 +1,14 @@
 {
   "ticker": "NFLX",
-  "generated_at": "2027-01-01T01:07:26.757452+00:00",
+  "generated_at": "2027-01-01T12:03:59.866492+00:00",
   "items": [
+    {
+      "title": "Jim Cramer Warns That Passive Investing Can Punish Great Companies for Problems They Don\u2019t Have",
+      "summary": "Meta and Netflix run completely different businesses, yet they fell almost in unison to close the year. Jim Cramer says an invisible force is dragging strong stocks together, and it changes how you should read your next portfolio drop.",
+      "pub_date": "2027-01-01T11:17:33Z",
+      "source": "24/7 Wall St.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-warns-passive-investing-111733174.html"
+    },
     {
       "title": "Own Netflix Stock? Watch Its Slowing Sales Growth",
       "summary": "Netflix's profits look like the reassuring part of owning the stock. Over the twelve months to September, the company kept about 31% of its sales as operating profit, more than at any other quarter end in ten years. The number that should worry a holder is sales growth, which slowed in each of the last three reported quarters, to about 12% in the quarter that ended in September. For a growth stock, that matters more than the margin.",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-30T22:27:40Z",
       "source": "CorpGov.com",
       "url": "https://finance.yahoo.com/media-advertising/articles/dealmaking-3-top-3-sports-222740618.html"
-    },
-    {
-      "title": "Netflix Stock Fell A Third, Its Business Did Not",
-      "summary": "You might think of Netflix as a streaming business whose fast-growth years are behind it. The shares lost about a third of their value over the past year, the worst result among the five companies in Netflix's peer group. Yet Netflix keeps more of its sales as operating profit than any of the others except Apple, and its shares are the second cheapest of the five on earnings. We think the price treats a slowdown as a decline that Netflix's results don't show.",
-      "pub_date": "2026-12-30T20:17:08Z",
-      "source": "Trefis",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/netflix-stock-fell-third-business-201708378.html"
     }
   ]
 }

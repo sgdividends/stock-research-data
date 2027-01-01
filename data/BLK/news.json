@@ -1,7 +1,21 @@
 {
   "ticker": "BLK",
-  "generated_at": "2027-01-01T01:06:40.211255+00:00",
+  "generated_at": "2027-01-01T12:03:14.831254+00:00",
   "items": [
+    {
+      "title": "Should You Invest in the iShares U.S. Technology ETF (IYW)?",
+      "summary": "Sector ETF report for IYW",
+      "pub_date": "2027-01-01T10:20:03Z",
+      "source": "Zacks",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/invest-ishares-u-technology-etf-102003224.html"
+    },
+    {
+      "title": "Should iShares Russell Top 200 Value ETF (IWX) Be on Your Investing Radar?",
+      "summary": "Style Box ETF report for IWX",
+      "pub_date": "2027-01-01T10:20:02Z",
+      "source": "Zacks",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/ishares-russell-top-200-value-102002807.html"
+    },
     {
       "title": "Here's Why BlackRock (BLK) Fell More Than Broader Market",
       "summary": "The latest trading day saw BlackRock (BLK) settling at $1, representing a -1.55% change from its previous close.",
@@ -43,20 +57,6 @@
       "pub_date": "2026-12-31T09:10:02Z",
       "source": "Motley Fool",
       "url": "https://finance.yahoo.com/markets/stocks/articles/donald-trump-enter-third-second-091002257.html"
-    },
-    {
-      "title": "History Suggests the S&P 500 Could Rise 17% in 2027. Here's What Investors Should Know.",
-      "summary": "Wall Street is bullish on 2027. So is history.",
-      "pub_date": "2026-12-31T07:20:02Z",
-      "source": "Motley Fool",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/history-suggests-p-500-could-072002172.html"
-    },
-    {
-      "title": "Circle Internet vs. Strategy: Which Cryptoccurrency Business Has the Better Revenue Trend?",
-      "summary": "Circle Internet's revenue rose in six of seven sequential quarters, while Strategy's rose in four of seven, with the latest quarter reaching almost $865 million.",
-      "pub_date": "2026-12-30T19:42:00Z",
-      "source": "Motley Fool",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/circle-internet-vs-strategy-cryptoccurrency-194200772.html"
     }
   ]
 }

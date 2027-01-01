@@ -1,14 +1,7 @@
 {
   "ticker": "IBM",
-  "generated_at": "2027-01-01T01:07:09.598659+00:00",
+  "generated_at": "2027-01-01T12:03:41.512262+00:00",
   "items": [
-    {
-      "title": "Nvidia lost the stock market crown. History says that usually ends in a rebound: Chart of the Day",
-      "summary": "Nvidia got knocked off the top of the stock market in 2026. Here's what happened to other top stocks that took similar dives in previous years.",
-      "pub_date": "2026-12-31T11:00:00Z",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/article/nvidia-lost-the-stock-market-crown-history-says-that-usually-ends-in-a-rebound-chart-of-the-day-110000278.html"
-    },
     {
       "title": "IBM (IBM) Declines More Than Market: Some Information for Investors",
       "summary": "In the closing of the recent trading day, IBM (IBM) stood at $279.22, denoting a -2.23% move from the preceding trading day.",
@@ -57,6 +50,13 @@
       "pub_date": "2026-12-31T15:47:35Z",
       "source": "24/7 Wall St.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/inflation-protected-treasuries-now-yield-154735679.html"
+    },
+    {
+      "title": "Nvidia lost the stock market crown. History says that usually ends in a rebound: Chart of the Day",
+      "summary": "Nvidia got knocked off the top of the stock market in 2026. Here's what happened to other top stocks that took similar dives in previous years.",
+      "pub_date": "2026-12-31T11:00:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/article/nvidia-lost-the-stock-market-crown-history-says-that-usually-ends-in-a-rebound-chart-of-the-day-110000278.html"
     }
   ]
 }
