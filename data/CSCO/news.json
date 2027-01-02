@@ -1,7 +1,14 @@
 {
   "ticker": "CSCO",
-  "generated_at": "2027-01-01T21:55:38.994918+00:00",
+  "generated_at": "2027-01-02T04:30:30.755062+00:00",
   "items": [
+    {
+      "title": "Cisco best performing Dow 30 stock of 2026, while Nike is the worst",
+      "summary": "Investing.com -- Wall Street\u2019s Dow Jones Industrial Average on Thursday closed out 2026 with its smallest annual gain since 1994, climbing 3%. The return was a modest performance after three straight years of double-digit percentage gains.",
+      "pub_date": "2027-01-01T18:24:10Z",
+      "source": "Investing.com",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/cisco-best-performing-dow-30-182410410.html"
+    },
     {
       "title": "Nvidia Or Anthropic? Being Right Can Still Cost You",
       "summary": "You believe in AI and want shares of Nvidia or Claude's maker, Anthropic. In 2000, people believed in the internet and bought Cisco at its peak. They were right. More than 12 years later, their shares were still down 80.",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-31T11:56:50Z",
       "source": "TIKR",
       "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-says-ai-bubble-115650194.html"
-    },
-    {
-      "title": "Nvidia Stock Fell 27%. Is It Time To Sell?",
-      "summary": "Say you own Nvidia stock and wonder whether to sell. Its sales doubled in a year, which says stay. Its stock is down about 27% so far in 2026, which says go. Which one should you believe.",
-      "pub_date": "2026-12-31T11:23:37Z",
-      "source": "Trefis",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-fell-27-time-112337691.html"
     }
   ]
 }
