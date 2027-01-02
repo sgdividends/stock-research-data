@@ -1,7 +1,14 @@
 {
   "ticker": "UAL",
-  "generated_at": "2027-01-02T04:31:09.415725+00:00",
+  "generated_at": "2027-01-02T15:00:43.009995+00:00",
   "items": [
+    {
+      "title": "The stock market's biggest blind spot could be geopolitics, not AI",
+      "summary": "Stop ignoring geopolitical risks.",
+      "pub_date": "2027-01-02T13:00:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/article/the-stock-markets-biggest-blind-spot-could-be-geopolitics-not-ai-130000653.html"
+    },
     {
       "title": "Here's Why United Airlines (UAL) Fell More Than Broader Market",
       "summary": "In the latest trading session, United Airlines (UAL) closed at $105.31, marking a -4.21% move from the previous day.",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-31T07:24:00Z",
       "source": "Zacks",
       "url": "https://finance.yahoo.com/markets/stocks/articles/company-news-dec-31-2026-072400777.html"
-    },
-    {
-      "title": "United Airlines (UAL) Rises As Market Takes a Dip: Key Facts",
-      "summary": "In the most recent trading session, United Airlines (UAL) closed at $109.9, indicating a +1.87% shift from the previous trading day.",
-      "pub_date": "2026-12-30T22:15:05Z",
-      "source": "Zacks",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/united-airlines-ual-rises-market-221505359.html"
     }
   ]
 }

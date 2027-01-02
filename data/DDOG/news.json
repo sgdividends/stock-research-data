@@ -1,7 +1,14 @@
 {
   "ticker": "DDOG",
-  "generated_at": "2027-01-02T04:30:32.524129+00:00",
+  "generated_at": "2027-01-02T14:59:57.208147+00:00",
   "items": [
+    {
+      "title": "Datadog (DDOG) Discloses Partner Network Breach Through Stolen API Keys",
+      "summary": "Datadog (NasdaqGS:DDOG) reported a security incident involving its Partner Network system after an intruder used stolen API and application keys. The unauthorized access allowed the attacker to obtain limited organizational data held within Datadog's partner-facing environment. Datadog disclosed the breach as a material security event, highlighting specific exposure around partner integrations and credential management practices. The stolen API and application key breach of Datadog's Partner...",
+      "pub_date": "2027-01-02T09:05:49Z",
+      "source": "Simply Wall St.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/datadog-ddog-discloses-partner-network-090549391.html"
+    },
     {
       "title": "What Makes Datadog (DDOG) a New Buy Stock",
       "summary": "Datadog (DDOG) might move higher on growing optimism about its earnings prospects, which is reflected by its upgrade to a Zacks Rank #2 (Buy).",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-30T11:00:00Z",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/markets/article/crowdstrike-and-datadog-surge-as-saaspocalypse-20-leaves-salesforce-and-servicenow-in-the-dust-chart-of-the-day-160133356.html"
-    },
-    {
-      "title": "What Do Palantir's Contract Liabilities Reveal About Future Growth?",
-      "summary": "PLTR's contract liabilities are rising even as revenues from its opening balance account for a smaller share of sales. What does this mean for growth?",
-      "pub_date": "2026-12-30T17:50:00Z",
-      "source": "Zacks",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/palantirs-contract-liabilities-reveal-future-175000693.html"
     }
   ]
 }

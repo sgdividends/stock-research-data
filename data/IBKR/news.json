@@ -1,7 +1,14 @@
 {
   "ticker": "IBKR",
-  "generated_at": "2027-01-02T04:30:46.823763+00:00",
+  "generated_at": "2027-01-02T15:00:12.487802+00:00",
   "items": [
+    {
+      "title": "Robinhood Stock Fell 38% in 2026, and Its Weekend Trading Still Isn\u2019t Here",
+      "summary": "Robinhood promised weekend stock trading while a rival quietly shipped it, and war headlines keep hitting when markets are shut. Crypto cracked the stock's momentum, but one valuation metric now sits near a seven-year low.",
+      "pub_date": "2027-01-02T13:03:11Z",
+      "source": "24/7 Wall St.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/robinhood-stock-fell-38-2026-130311145.html"
+    },
     {
       "title": "Coinbase Fell By Nearly 60% in 12 Months: This Wainwright Analyst Predicts 190% Gains in The Next 12 Months",
       "summary": "Coinbase is building an Everything Exchange while Bitcoin bleeds, hackers strike, and a judge blocks a product. One bullish analyst's target may already be stale, so what does the recurring revenue floor really protect?",
@@ -50,13 +57,6 @@
       "pub_date": "2026-12-30T22:00:05Z",
       "source": "Zacks",
       "url": "https://finance.yahoo.com/markets/stocks/articles/why-interactive-brokers-group-inc-220005479.html"
-    },
-    {
-      "title": "Interactive Brokers vs. Mastercard: Which Financial Firm Has the Stronger Revenue Trend?",
-      "summary": "Interactive Brokers has been expanding overnight trading and crypto staking, while Mastercard pushed into stablecoin settlement and embedded payments.",
-      "pub_date": "2026-12-30T19:03:51Z",
-      "source": "Motley Fool",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/interactive-brokers-vs-mastercard-financial-190351393.html"
     }
   ]
 }
